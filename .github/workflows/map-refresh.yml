@@ -25,8 +25,18 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.x'
+          cache: pip   # 받은 패키지 재사용(설치 시간 단축, 파일 서버 장애 영향 축소)
       - name: Install deps
-        run: pip install -r requirements.txt
+        run: |
+          # --prefer-binary: 새 버전이 소스만 올라온 직후면 휠 있는 이전 버전을 설치
+          #   (2026-11-29 lxml 6.2.1이 cp315 휠 없이 배포돼 소스 빌드 실패 → 약 9시간 모든 워크플로 실패)
+          # 재시도: PyPI·네트워크 일시 장애 대비(pip 자체 5회 + 단계 최대 3회, 30·60초 대기)
+          for i in 1 2 3; do
+            pip install --prefer-binary --retries 5 --timeout 60 -r requirements.txt && exit 0
+            [ $i -lt 3 ] && { echo "pip install 실패($i/3) — $((i*30))초 후 재시도"; sleep $((i*30)); }
+          done
+          echo "::error title=패키지 설치 실패::3회 재시도 후에도 pip install 실패 — 위 로그의 ERROR 확인"
+          exit 1
       - name: Snapshot RWA + whales + home heatmap
         run: |
           python rwa.py refresh
