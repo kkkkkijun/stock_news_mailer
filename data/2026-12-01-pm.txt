@@ -1,0 +1,308 @@
+2026-12-01T17:03:04.488135+09:00
+
+[오늘의 뉴스 요약] 2026-12-01 17:00 KST
+
+💹 경제 PART
+
+[오늘 한눈에]
+오늘 한국 경제는 증시 상승에 따른 국고채 금리 상승과 환율 변동, 그리고 북한의 급등하는 물가와 환율이 주목받고 있다.
+
+[핵심 뉴스]
+1. (금리) 증시 상승 속 국고채 금리 일제히 올라
+   → 1일 국고채 금리는 3년물이 3.693%, 10년물이 3.860%로 각각 1.9bp 상승하며 마감했다. 이재명 대통령이 금리 조정의 불가피성을 언급하며 채권 시장에 영향을 미쳤다.
+   (연합뉴스 · 12/01 16:54)
+2. (환율) 원/달러 환율 소폭 상승
+   → 1일 원/달러 환율은 1,326.1원으로 소폭 상승하며 마감했고, 11월 수출액이 역대 최대인 1,216억 달러를 기록했다. 원/엔 환율은 100엔당 829.33원으로 19년 만에 최저로 떨어졌다.
+   (연합뉴스 · 12/01 15:47)
+3. (정책) 금융위, AI산업에 매년 10조원 이상 지원
+   → 금융위원회는 AI 산업에 매년 10조원 이상의 지원을 하기로 하였고, 5대 분야의 인프라 육성을 통해 금융권의 AI 전환을 촉진할 계획이다.
+   (연합뉴스 · 12/01 16:00)
+4. (물가) 한은 “북중무역 회복에 외화수요 증가”
+   → 한국은행 보고서에 따르면, 북한의 물가가 2025년 전년 대비 63.1% 상승하며, 달러당 환율도 119.9% 급등할 것으로 예상된다. 이는 임금 인상과 통화량 증가가 주요 원인이다.
+   (매일경제 · 12/01 12:01)
+
+[흐름·전망]
+• 금리 조정에 대한 정부의 발언은 향후 투자 심리에 긍정적이지만, 채권 금리 상승의 지속 여부는 변동성 요인이 될 수 있다.
+• 수출 실적이 양호한 만큼 원화가치가 어떻게 변동할지가 시장의 큰 관심이 될 전망이다.
+• 금융위원회의 AI 산업 지원이 향후 국내 금융 시장에 미칠 영향과 글로벌 AI 산업 경쟁력 강화에 주목할 필요가 있다.
+• 북한의 물가와 환율 불안은 남북한 경제 간의 교류 및 국제 경제에 미치는 영향으로 장기적 관전 포인트가 될 것이다.
+
+📈 해외주식 PART
+🧭 [TSLA] 판매 감소 우려 속 인프라 확장 긍정적
+
+📰 [TSLA] Tesla new registrations in Norway fall 30% year-on-year in November
+   (TradingView · 12/01 16:27)
+🏷 악재 | 노르웨이 테슬라 등록 30% 감소 | 판매 감소로 인한 악재 | 0
+🔗 https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdFBRQnJSaEpnczNDWHdMOTFXblRhb1g0VFdKb2xzWjdEcjJqY1VFNHZ4SW9PZXpmNHZjR2RncTVaS1E4Qm5mb3pWNWt2VTRNZVBIWjVObkVCR1NGTWNjVUlIQTdMSVRuWVFEUWM1clJ0QVk0UGpZZER2MnFDV0hHcVNlaGYxTTNuaklqNFFFd1ZKX1RRdzMxcDk2MFlwVjdrcEhLd3FKTXFXc2owRWlTenVBaHdmZEIyejl3UHlRaEtNdGNQdDVyQ3R3WmZSaXFiMUE?oc=5
+→ 노르웨이에서 테슬라의 새로운 차량 등록이 전년 대비 30% 감소했습니다. 이는 판매 성과에 부정적 영향을 미칠 수 있습니다.
+
+📰 [TSLA] Tesla Superchargers Set A Thanksgiving Record, Yet Drivers Waited Less Than Ever
+   (InsideEVs · 12/01 16:19)
+🏷 호재 | 테슬라 슈퍼차저, 추수감사절 기록 | 인프라 확장과 이용 확대 | 1
+🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ3JLTXJZbnpqSjRpQVlQSjZycW1pVDZCY1ExSjBSV1ByYWJoeGpXX2xXMWsxNFpTTm10QWNSci1XaTgzT3FCZ2Z5MHE3ampDQTZWOWhPVFNXV21XblhKWDFWdTRBZUgwdU5HZ3FtS0dSQ3dieThTXzZBbkI3ZEdNMjhJYUY2ZnQydGxWZQ?oc=5
+→ 추수감사절 동안 테슬라 슈퍼차저가 역대 최대 이용 기록을 세웠고, 운전자가 대기하는 시간은 줄어들었다. 이는 테슬라의 인프라 확장과 고객 만족도를 개선하는 데 긍정적인 영향을 미칠 것으로 보인다.
+
+📰 [TSLA] Tesla new registrations in Denmark rise 40.5% year-on-year in November
+   (Reuters · 12/01 16:16)
+🏷 호재 | 덴마크 테슬라 신규 등록 40.5% 증가 | 신규 등록 증가로 판매 상승 | 1
+🔗 https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWhfbW45N1JXTUdhSkF5SVk1aUY3dEpiN0NQSzlpcU91STBnNjROQUNqN3dxQVhNa3hKS0pfd3hXc1JmQjNrQUM0azJ1QTdaeXpoLWk1eERvVTYyUGNURTgyN2d4VmR4SmlsNTFyb2t4VUNtQ3N6c05EYnRvbmNQWk9pWnpiYl9Qdmh2MTFndWVzejNRWDBKWEpuOG83SUNmcjBvOXdrWQ?oc=5
+→ 테슬라가 덴마크에서 11월 신규 등록이 지난해 대비 40.5% 상승한 것으로 나타났습니다. 이는 테슬라의 판매 증가세를 반영하는 긍정적인 지표입니다.
+
+🧭 [RDW] RDW, 계약 체결 및 CEO 매입으로 긍정적 흐름
+
+📰 [RDW] Does Redwire (RDW) Change Its Growth Outlook With New Contract And CTO?
+   (Yahoo Finance · 11/25 20:13)
+🏷 호재 | RDW, 계약 체결 및 CTO 임명 | 신규 계약 체결 및 리더십 강화 | 0
+🔗 https://finance.yahoo.com/markets/stocks/articles/does-redwire-rdw-change-growth-111344439.html?.tsrc=rss
+→ Redwire가 AscendArc와의 주요 계약을 체결했다. 또한 방위 기술 부문에 새로운 CTO를 임명하여 기술 개발을 이끌 예정이다.
+
+📰 [RDW] Can Redwire's ELSA Contract Expand Its Satellite Power Business?
+   (Yahoo Finance · 11/24 22:52)
+🏷 호재 | RDW, ELSA 계약 소식 | 계약 체결로 사업 확장 기대 | 0
+🔗 https://finance.yahoo.com/technology/articles/redwires-elsa-contract-expand-satellite-135200140.html?.tsrc=rss
+→ RDW의 ELSA 계약이 위성 전력 사업 확장을 도울 것으로 보입니다. 모듈형 태양광 배열 기술이 대량 생산을 지원합니다.
+
+📰 [RDW] RDW Stock Rises Overnight: Redwire CEO Keeps Buying Shares, But Mizuho Sees 22% Downside
+   (Yahoo Finance · 11/24 11:08)
+🏷 호재 | RDW, CEO 개인주식 매입 | CEO 주식 매입 긍정적 신호 | 0
+🔗 https://stocktwits.com/news-articles/markets/equity/rdw-stock-rises-overnight-redwire-ceo-buys-shares-mizuho-downside-underperform/cNbrsg2R9js?.tsrc=rss
+→ RDW의 CEO가 5만 달러 어치의 주식을 추가 매입했습니다. 하지만 Mizuho는 RDW 주가에 22% 하락 여지가 있다고 경고했습니다.
+
+🧭 [IREN] IREN 주가 변동성 우려 속 상승세 이어져
+
+📰 [IREN] Jim Chanos Says IREN’s Higher AI Contract Prices “Never Actually Show Up” in Its Financials
+   (Yahoo Finance · 12/01 01:08)
+🏷 악재 | IREN, AI 계약 가격 논란 | 실적 변동성 우려 | 0
+🔗 https://www.tikr.com/blog/jim-chanos-says-irens-higher-ai-contract-prices-never-actually-show-up-in-its-financials?ref=yahoofinance&tlnk=yf-261130-7x9vgj4v&.tsrc=rss
+→ Jim Chanos는 IREN의 AI 클라우드 계약 가격이 재무제표에 반영되지 않는다고 주장했습니다. 이로 인해 IREN의 미래 실적에 대한 우려가 제기되고 있습니다.
+
+📰 [IREN] IREN Soars 8% as Aschenbrenner Letter Says Market Prices Little Beyond “Contracts Already Signed”
+   (Yahoo Finance · 12/01 01:08)
+🏷 호재 | IREN, 8% 급등 소식 | 계약에 따른 수익 증가 예고 | 0
+🔗 https://www.tikr.com/blog/iren-soars-8-as-aschenbrenner-letter-says-market-prices-little-beyond-contracts-already-signed?ref=yahoofinance&tlnk=yf-261130-wvqg6cqq&.tsrc=rss
+→ IREN의 주가가 8% 상승했으며, 이는 헤지펀드 투자자의 서신에서 GPU 임대 시장에 대한 평가와 관련이 있습니다. IREN은 계약에 따른 수익을 높게 유지하고 있어 긍정적인 소식으로 판단됩니다.
+
+📰 [IREN] Nebius and CoreWeave Gain 6% Despite Nasdaq-100 Removal Risk; IREN Surges 9%
+   (Yahoo Finance · 12/01 01:03)
+🏷 호재 | IREN 9% 급등, 긍정적 소식 | 주가 상승으로 긍정적 영향 | 0
+🔗 https://247wallst.com/investing/2026/11/30/nebius-and-coreweave-gain-6-despite-nasdaq-100-removal-risk-iren-surges-9/?.tsrc=rss
+→ IREN의 주가가 9% 상승하며 긍정적인 신호를 보이고 있습니다. AI 클라우드 기업들이 상승세를 보이는 가운데, IREN도 좋은 흐름을 이어가고 있습니다.
+
+🧭 [RKLB] RKLB, 목표가 상향에도 불구 하락세 지속
+
+📰 [RKLB] Rocket Lab Surges 8% as Cantor Calls It ‘Materially Undervalued,’ Keeps $111 Target; Intuitive Machines Jumps 12%, Planet Labs Rallies 6%
+   (Yahoo Finance · 12/01 02:47)
+🏷 호재 | RKLB, 분석가 목표가 상향 | 목표가 상향 및 계약 기대 | 0
+🔗 https://247wallst.com/investing/2026/11/30/rocket-lab-surges-8-as-cantor-calls-it-materially-undervalued-keeps-111-target-intuitive-machines-jumps-12-planet-labs-rallies-6/?.tsrc=rss
+→ 분석가가 RKLB를 '상당히 저평가되었다'고 평가하며 목표가 111달러를 유지했습니다. 또한, 앞으로의 위성 계약이 회사의 변화를 가져올 수 있다는 전망이 있습니다.
+
+📰 [RKLB] Rocket Lab Plummeted 27% This Year: It Will Double According to This Analyst, Others Close Behind
+   (Yahoo Finance · 12/01 02:45)
+🏷 악재 | RKLB, 올 해 27% 하락 | 로켓 지연, 마진 축소, 목표가 하향 | 0
+🔗 https://247wallst.com/investing/2026/11/30/rocket-lab-plummeted-27-this-year-it-will-double-according-to-this-analyst-others-close-behind/?.tsrc=rss
+→ RKLB는 기록적인 수주 잔고와 증가하는 매출에도 불구하고 로켓 지연과 마진 축소로 주가가 하락했다. 이러한 상황은 투자자들로 하여금 시장이 RKLB의 잠재력을 간과하고 있는지에 대한 질문을 던지게 하고 있다.
+
+📰 [RKLB] Rocket Lab Stock Jumps. Its Next Big Growth Driver Is Still Waiting in the Wings
+   (Yahoo Finance · 12/01 02:35)
+🏷 호재 | RKLB 주가 상승, 네우트론 기대 | 주가 상승, 신제품 기대감 | 0
+🔗 https://finance.yahoo.com/markets/stocks/articles/rocket-lab-stock-jumps-next-173550328.html?.tsrc=rss
+→ 로켓랩이 101번째 발사를 마친 후 주가가 상승했습니다. 다음 성장 동력인 네우트론 로켓의 출시가 기대되고 있습니다.
+
+🧭 [COHR] COHR, AI 기대감과 불안 요소 혼재
+
+📰 [COHR] Coherent (COHR) Stock Looks About Right On Fresh AI Optics News
+   (Yahoo Finance · 12/01 03:08)
+🏷 호재 | COHR, AI 광학 기대감 상승 | 파트너십 및 자사주 매입 소식 | 0
+🔗 https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-stock-looks-fresh-180858390.html?.tsrc=rss
+→ Coherent가 AI 데이터 센터를 위한 고속 광학 분야에서의 역할로 주목받고 있습니다. 파트너십과 자사주 매입에 대한 긍정적인 소식이 이어지고 있어 COHR 보유자에게 좋은 소식입니다.
+
+📰 [COHR] Coherent Cascaded 40% Lower Over 6 Months: This Massive Bank Predicts 96% Gains From Here
+   (Yahoo Finance · 12/01 02:45)
+🏷 악재 | COHR, 6개월간 40% 하락 | 현금 흐름 문제로 투자자 불안 | 0
+🔗 https://247wallst.com/investing/2026/11/30/coherent-cascaded-40-lower-over-6-months-this-massive-bank-predicts-96-gains-from-here/?.tsrc=rss
+→ COHR는 기록적인 수익을 올렸음에도 불구하고 투자자들이 주식을 매도했습니다. 현금 흐름 문제가 시장을 긴장하게 만들었으며, AI 광학 리더의 지출이 주주에게 긍정적 결과를 가져올지 여부가 불확실합니다.
+
+📰 [COHR] Own Coherent Stock? Brace For Marvell's Report Day
+   (Yahoo Finance · 12/01 01:28)
+🏷 중립 | Coherent 주주, Marvell 보고서 주목 | 정확한 정보 없고 영향 작음 | 0
+🔗 https://www.trefis.com/stock/cohr/articles/629630/own-coherent-stock-brace-for-marvell-s-report-day/2026-11-30?.tsrc=rss
+→ Marvell의 보고서가 다가오면서 투자자들이 주목하고 있습니다. NASDAQ의 움직임과 관련하여 COHR 주주들에게도 영향을 미칠 수 있습니다.
+
+🧭 [AAOI] AAOI 주가 상승 원인 불확실해 주의 필요
+
+📰 [AAOI] Applied Optoelectronics (NASDAQ:AAOI) Stock Price Up 2.9% - Here's What Happened
+   (MarketBeat · 12/01 07:46)
+🏷 중립 | AAOI 주가 2.9% 상승 | 주가 상승 원인 불명확 | 0
+🔗 https://news.google.com/rss/articles/CBMizgFBVV95cUxQRzItc1VPZ3JQajJ0bHpfcUhiOVRMU3FMVlZuSjN6ZllxeEUtYXU5N1ctSWM0eXZNclJLbzNwOTc5TG1nTWNIRVNaSXlBRUVYRnZJLURXUnNCWlRFUG9lYzA4b1lkbTRhMC1tajVsQ2JPdVdNMmY5NzFJMi14R0RHOVUxdFlCck1XbTJLRmU1VnBGc1ZVR3RPN0lBRl9UQ0F6SHJnUjJkcnAtYmNZekJMdEVsRzhKcG9MTVozMktyNXBRZEVjMG1fUm1PN29BQQ?oc=5
+→ Applied Optoelectronics의 주가가 2.9% 상승했다는 소식이다. 그러나 주가 상승의 구체적인 원인은 기사에서 다루지 않았다.
+
+📰 [AAOI] Applied Optoelectronics Is Up 31% in a Week. Can AAOI Stock Get Back to $80?
+   (Yahoo Finance · 12/01 00:02)
+🏷 악재 | AAOI 주가 31% 상승, 향후 전망은? | 주식 희석 우려로 판정 | 2
+🔗 https://247wallst.com/investing/2026/11/30/applied-optoelectronics-is-up-31-in-a-week-can-aaoi-stock-get-back-to-80/?.tsrc=rss
+→ AAOI는 하이퍼스케일러와 22억 달러 계약을 체결했지만, 5억 5천만 달러 규모의 주식 매각이 주식 희석 우려를 낳고 있다. 이 두 가지 요소가 주가 반등 여부를 결정하게 될 것이다.
+
+📰 [AAOI] Form 4 Applied Optoelectronics, Inc: Stefan J. Murry (CFO) For: 10 September
+   (Investing.com Canada · 11/30 19:41)
+🏷 악재 | AAOI CFO 변동 소식 | 경영진 이탈 관련 소식 | 0
+🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxOUGdYcXpybE5nbm9qTWxpNVdnZm50Q01VcHNySkU4QWNkeG5PSzVHR2lLU0pJWVdqc19HNlpOd1o0U0RiSnh5WlB5eHpVcnFudjdNS3JsYnR1TTg1U1h3Y1hrSTlIQWxGcmxMS09EbFp2a0E5bVZBYWVxdVlPd2lkVnJCN1BIdGZldWJIeXR4SU13Q1Z6T3BoMU9kUEtpa1ExNUFDX0xNc0dQSTExazRFM2hUM19SQlVkU2l0WFhxMDhHS3lZZlk2aHMzaw?oc=5
+→ AAOI의 CFO인 Stefan J. Murry가 9월 10일자로 변동을 보였습니다. 이러한 경영진 변화는 투자자에게 우려를 초래할 수 있습니다.
+
+
+🪙 코인 PART
+🧭 [BTC-USD] 비트코인 매도와 대량 매수로 혼조세 지속
+
+📰 [BTC-USD] Trump Media uses $450M Bitcoin-backed loan to pay off debt, eyes selling Bitcoin for cash
+   (Anadolu Ajansı · 12/01 16:58)
+🏷 악재 | 트럼프 미디어, BTC 대출로 부채 상환 | 비트코인 매도 계획 발표 | 0
+🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxOTVF3U2lpQ21xZlNJbU1LZUhmXzRVWlBWeERnQThybTFmNFBBQUw1ZVAyQzF3dVFyQklwY0pFbElrLTZPV19vUEY0R0ZxWXZQZS1fSHp0enNITGlQVFRCNmppNmRteDJiYzRDeDNWcVh0YV9zTTBXam03Tkw5U3BpeENTdXlNbmc0WEx1cUZQQy10a0prOWpWaE91UnNWN1FMRnB1b0k4ci1PQ1JXbU1oLUJub0dEM3dnd0l0b3k5dXYyY21xc2Fj?oc=5
+→ 트럼프 미디어가 4억 5천만 달러 규모의 비트코인 담보 대출을 이용해 부채를 상환했습니다. 또한, 현금 유동성을 확보하기 위해 비트코인을 판매할 계획을 세우고 있습니다.
+
+📰 [BTC-USD] Trump Media Retires $883 Million Debt With Bitcoin-Backed Financing, Eyes Cash From Crypto Holdings
+   (Benzinga · 12/01 16:56)
+🏷 호재 | 트럼프 미디어, 비트코인 담보로 부채 상환 | 부채 상환으로 비트코인 가치 상승 가능 | 0
+🔗 https://news.google.com/rss/articles/CBMimwFBVV95cUxOVVFVRTVBYV85ZXpUNDkwZEk1RXdYUm9pZ293V0l2cjlQLVc2U2JvNlhMWHVCa1EyQnpxcElRR0M0WTZSUlRYRXExOVQ4cUdnaERaTndtVmF2bVNYdDg5d1hoYmlLSjBKUDZYRmlkUXJTUkozbzBZT1pLbWx4OGEyaTIySW9weHhkUXZXcGpVcHRoY0xfUzVZYk5BNA?oc=5
+→ 트럼프 미디어가 비트코인을 담보로 8억 8300만 달러의 부채를 상환했습니다. 이는 BTC 보유자들에게 긍정적인 소식으로, 비트코인 자산의 실질적인 활용 사례를 보여줍니다.
+
+📰 [BTC-USD] Strategy Buys $71.5M in Bitcoin Before MSCI Exit as Sygnum Sees Path to $128K
+   (Yahoo Finance · 12/01 16:32)
+🏷 호재 | 전략적 비트코인 대량 매수 | 기관 대량 매수로 신뢰도 상승 | 0
+🔗 https://www.ccn.com/news/crypto/strategy-buys-bitcoin-before-msci-exit-sygnum-sees-path-128k/?.tsrc=rss
+→ 전략적 투자사가 7,150만 달러에 1,195개의 비트코인을 매입했습니다. MSCI 지수에서 제외되기 전의 움직임으로, 비트코인의 시장 신뢰를 높이는 긍정적인 신호로 평가됩니다.
+
+🧭 [ETH-USD] 이더리움 생태계 확장 및 사용자 증가 긍정적
+
+📰 [ETH-USD] Russia’s Sberbank completes first pilot Bitcoin and Ethereum trades
+   (Crypto News · 12/01 16:48)
+🏷 호재 | 러시아 스베르뱅크, BTC 및 ETH 거래 첫 결제 완료 | ETH 거래 확대 가능성 | 0
+🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXJoeWttemkxdGV2N1cwZUVWbjRTWVVLWGNILXhXSzYwYkxfMEM2Y29OV2lEY1FELVBuNF8zUlVadjN1Qjg1VUpjN2d0ZzJCcFhkTXJ5SG9VT2FTbTRIaHJWRGRtMVBIZUtvUy1QZnlGbVNHR2pReHlDeHZZM2h2UkVsdXdNOEJCUndlQTZMbnQ?oc=5
+→ 러시아 스베르뱅크가 비트코인과 이더리움의 첫 번째 파일럿 거래를 완료했습니다. 이는 암호화폐의 사용과 수용을进一步 촉진할 가능성이 있습니다.
+
+📰 [ETH-USD] Zilliqa begins moving ZIL to Ethereum, with con...
+   (Pluang · 12/01 16:47)
+🏷 호재 | 질리카, ZIL을 이더리움으로 이전 | 이더리움 생태계 확장에 기여 | 0
+🔗 https://news.google.com/rss/articles/CBMieEFVX3lxTFBhaUZQQXo5dkppckwtWG03ZENQbHNjODJPZExJN2VFQzZHOUZlQS0zY0hJRzJhd0czZDBiVjZHY3JGVUZxejJEM2pBWWVETkhVX08wQ1NId1l0OU9ncTJ3WDhaVzdYYmJWc3YzSk1vNUVVT01xckVIcQ?oc=5
+→ 질리카가 ZIL 토큰을 이더리움으로 이전하기 시작했습니다. 이는 이더리움 생태계에 긍정적인 영향을 미칠 수 있습니다.
+
+📰 [ETH-USD] Ethereum Adds Nearly 200K Addresses in a Day as Wallets Hit 215M: Can ETH Price Catch Up?
+   (Coinpedia · 12/01 16:42)
+🏷 호재 | 이더리움, 20만 주소 증가 | 사용자 증가로 긍정적 신호 | 0
+🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckVwX3hkMGxKemh2YUVPampYZ1hJV2xGY1g0ZlJfNjlHWGpiRk04aVB4TTVzSHVCZ1VwR1pxd25lYUM1bzNidjU5UlVhWEpFdHE3VElXTkZJWGZCZnBPZzdKUlZGSDNOaWtZLXBLZ1lWaUN3RnhlVi1pTGJGU051NmtBR0EzbVpLWkJRVFQxS3dyZ283WTd4TUZINXVYS3ZUX1NJeDhZWkpYWWhfbXd4bUJBRHo4WWZGd3dINjNYejNFZE3SAcgBQVVfeXFMTXVQUlQxT3BaQWNkMlFtb0xIZnNqYWxDVXVwa2V3ZHVVVlVIMC1hUGFhV0pLdXlOSTUtX1BNQ2RaX29RT3VEU2xTa0plQjRRQWRjSnYxM3RyY1c0T1VzemkwQ1NyM0FFVXhCaDNxUlBCZ3ExSVFtOXhya0N5eExQbkoxXy1CZk9WRGtXRzNURDhtOEdHSmV3WHY0VG45OTdJRDh0MzMwQ2xNcEs5b2N5SGh6bktndVMxX05nVEJEbFhtOTdjdkw0dTI?oc=5
+→ 이더리움 지갑 수가 2억 1500만 개를 넘으며 하루에 20만 개의 주소가 추가되었습니다. 이는 이더리움의 사용 증가와 관심을 나타내는 긍정적인 지표입니다.
+
+🧭 [SOL-USD] 솔라나 인기 상승과 신뢰 강화 중
+
+📰 [SOL-USD] Solana Led Bitcoin in Purchase Count in 15 Markets on Paybis
+   (Global Banking & Finance Review · 12/01 14:09)
+🏷 호재 | 솔라나, 15개 시장서 비트코인 구매 1위 | 솔라나 인기 상승과 수요 증가 | 0
+🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxOemEyVzdEQ1JpTURLSzFhbjZoNGlRV0o4dkZyUmtvZGlGb2hHZXVlVXZVQlVfanNnME4wRjdkcnQ0eHgwTEdMNFlPRjJDUW9pLWNtcHRLWXd0aXNVeU1ocDNaV2tDdkZ0Tkc5YTVnWEZKUlM3X1VBWWlvbE9lMkNOWmpERmVvRkgtVEt1VnNuNmxPUk84NE52UmUybmhYZDM5dlRz?oc=5
+→ 솔라나가 Paybis에서 15개 시장에서 비트코인보다 더 많은 구매 건수를 기록했습니다. 이는 솔라나의 인기가 높아지고 있음을 나타냅니다.
+
+📰 [SOL-USD] Top Altcoins Price Forecast: Ripple, Cardano, and Solana hint at a bullish comeback
+   (FXStreet · 12/01 13:49)
+🏷 호재 | 알트코인 시장 반등 신호 | 강세 반전 신호로 긍정적 | 0
+🔗 https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYi1qTVdZRWwzWGs1eWJmQ09CYll2c2U5S2RnRWo0cHQtdVM1UkY1LVpPSjZMaWZxNHlpNU1hTTJDa21PRTZJVWNXYWZSSVdZSmlueWQwLUo4U2NrbmRTZXhkelhTUUVJQXFBdWN3VG9xblRNYjRCemNxanI3MGtMVkh0WkNJdHQ1em81Ukh0VFlGYldXa2FBWFNkeGM4VlBoR1ZGZEhqM1NZVWVZalBhTnM0RDF1cTVZMHFaUTNzNWl2UGVWNm1oR1dwaTZJZ20zbnA4WDdzdw?oc=5
+→ 리플, 카르다노, 솔라나가 강세 반전에 대한 신호를 보이고 있습니다. 이는 SOL-USD 보유자에게 긍정적인 영향을 미칠 가능성이 큽니다.
+
+📰 [SOL-USD] Solana survived FTX to win over Wall Street. Now Toly wants every market’s stocks onchain
+   (CoinDesk · 12/01 10:45)
+🏷 호재 | 솔라나, FTX 위기 극복 | FTX 위기 극복으로 신뢰 상승 | 0
+🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxNN2V4Y29EX2cxeXNnWVVFdF9kemZUNXpjc1NITV9HNlgwa1M0dTFIVkNBcmRacl8yTnd2bTloeHNfSEM2S3N3cEN2aS1LZllzYmQ4Vk1nMEJDYWQxb0ZYWmlKOEF3ZDZxbjlwN19PaW1JRGxPUU03TklwOWl6cUhvemdqTGMydWhMcEtmRTcxQk5fTUFZa1ZHNmhqR3AwZ2RmQ2lDZ0UxLXl1Rkl4SUMwZ2JjQlVzUXdoRXc?oc=5
+→ 솔라나가 FTX 사태를 극복하고 월가의 주목을 받았습니다. Toly는 모든 시장의 주식을 블록체인에 올리려는 계획을 가지고 있습니다.
+
+🧭 [BMNR] BMNR, 주가 하락에도 ETH 매입으로 긍정적 요소 있음
+
+📰 [BMNR] BMNR : 8-K : Corporate Changes & Voting Matters
+   (Yahoo Finance · 12/01 10:08)
+🏷 중립 | BMNR, 기업 변경 및 투표 사항 발표 | 마케팅 성격의 공시로 판단 | 0
+🔗 https://news.google.com/rss/articles/CBMiekFVX3lxTE1yZEFvRU9EckhhY295VXNtb3BCdnhNVEJUNjh0ZmpSMUF0VDhaQWxGMnA1eFJwSzR0WWM1c0Q4X0FQS3Y1UmJZSUJ1c2hkZENweVhSd1VKR1lIX2Z4aUc1VjJ1QW4yMVZ6a0NYUUVablRyOWE2eTR4cWpn?oc=5
+→ BMNR이 8-K 양식을 통해 기업 변화 및 주주 투표 사항을 발표했습니다. 이러한 정보는 주주들에게 중요한 영향을 미칠 수 있습니다.
+
+📰 [BMNR] BitMine Immersion Technologies Inc (BMNR) Stock Down 3.0% but Still Overvalued -- GF Score: 49/100
+   (GuruFocus · 12/01 09:32)
+🏷 악재 | BMNR 주가 3% 하락, 과대평가 | 주가 하락과 과대평가 지적 | 0
+🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjIyNHpFSC1aQjBGQmZqemxkQ1FBUG5xc2lBZ0xsYXVlSTVZMGdxb1B6TTQ4MW1oQzBoUUdIMVRwNjJaMUlDclM4MjVVWTFCUUhGN1JYMDQ4TGU5cl9PY2ZWWEkxZGtyM0k5ZF91QWhxWWFTak5LbHlGcEUya2xzWmZ0NGNQMWNXYWZCX20wVHlxclQxZG5EckZ4S3pmVkt0TFJ0S0JOQ1h1REZMcHl2MlUzT2ZsODhnMXp6OGlWR01wWUJoaDZv?oc=5
+→ BMNR 주가가 3% 하락했지만 여전히 과대평가된 상태라는 분석이 나왔습니다. 이는 투자자에게 부정적인 신호로 작용할 수 있습니다.
+
+📰 [BMNR] Bitmine Adds 7,640 ETH as Tom Lee Says AI Security Fears Could Speed Move to Blockchain
+   (Yahoo Finance · 12/01 07:57)
+🏷 호재 | BMNR, 7,640 ETH 매입 소식 | ETH 매입으로 자산 증가 | 0
+🔗 https://www.cryptoprowl.com/releases/bitmine-adds-7640-eth-as-tom-lee-says-ai-security-fears-could-speed-move-to-blockchain-8151?.tsrc=rss
+→ Bitmine Immersion은 7,640 ETH를 매입했다고 발표했다. 이는 블록체인으로의 전환을 가속화할 수 있는 AI 보안 우려와 관련이 있다.
+
+
+🌐 코인시장 PART
+
+[오늘 한눈에]
+오늘 가상자산 시장은 범위가 좁아진 비트코인 거래와 함께 안정세를 유지하려는 모습이다. 비트코인 ETF와 관련한 자금 유출이 지속되고 있으며, 규제에 대한 우려가 커지고 있다.
+
+[핵심 뉴스]
+1. (시세) 비트코인 가격 8000만원대에서 하락
+   → 비트코인이 금리 인상 우려로 인해 8000만원대에서 거래되고 있으며, 자금 이탈 현상이 나타나고 있다.
+   (한국경제 · 12/01 15:53)
+2. (시세) 비트코인 11월 24% 하락
+   → 비트코인은 11월 한 달 동안 24% 하락하며 월간 낙폭이 4년 5개월 만에 최대치를 기록했다.
+   (이코노미블록 · 12/01 11:51)
+3. (ETF) 비트코인 ETF에서 57억8000만달러 순유출
+   → 비트코인 ETF에서 11월 동안 총 57억8000만달러가 순유출되었으며, 상장 자산이 27% 감소했다.
+   (토큰포스트 · 12/01 15:07)
+4. (규제) 코인 거래소 지분 규제에 대한 우려
+   → 여당에서도 코인 거래소 지분 규제가 디지털자산법 통과에 부정적인 영향을 미칠 수 있다는 우려를 표명하고 있다.
+   (지디넷코리아 · 12/01 11:02)
+5. (규제) 한국 기업들, 디지털 자산 법안 재검토 촉구
+   → 한국의 여러 기업들이 안정적인 스테이블코인 생태계 조성을 위해 디지털 자산 관련 법안의 재검토를 촉구하고 있다.
+   (Chosunbiz · 12/01 16:44)
+
+[흐름·전망]
+• 비트코인 가격이 안정세를 유지하기 위해서는 외부 자금 유입이 필수적이며, 이는 ETF 자금 유출과 관련이 있다.
+• 규제가 가상자산 산업에 미치는 영향이 계속 논의되고 있으며, 이로 인해 시장의 변동성이 확대될 수 있다.
+• 스테이블코인에 대한 법적 불확실성이 해소되지 않으면, 기업들이 새로운 프로젝트를 진행하는 데 어려움을 겪을 가능성이 있다.
+
+📊 공포탐욕지수
+  - CNN 기준: 29 (Fear)
+  - 크립토 기준: 12 (Extreme Fear)
+
+
+🏘️ 부동산 PART
+
+[오늘의 부동산 한눈에]
+오늘 부동산 시장은 내년 수도권 매매가의 상승과 전세가 예측이 발표되며 긍정적인 분위기를 보이고 있다. 그러나 부정 청약 사건이 적발되면서 시장의 투명성에 대한 우려가 커지고 있다.
+
+[핵심 뉴스]
+1. (매매) 내년 수도권 매매가 2∼3% 상승 전망
+   → 건설정책연구원에 따르면 내년 수도권 주택 매매가격은 2∼3% 상승할 것이며, 전셋값은 3∼4% 오를 것으로 예상된다. 특히 서울은 입주 물량 감소로 인해 상승세가 지속될 전망이다.
+   (연합뉴스 · 12/01 15:00)
+2. (정책) 이재명, 부동산 등기 전면 공개 지시
+   → 이재명 대통령은 부동산 등기 데이터를 전면 공개하라는 지시를 내리며, AI를 활용한 부동산 통계 분석의 필요성을 강조했다. 이는 부동산 시장의 투명성을 높이기 위한 정책으로 풀이된다.
+   (매일경제 · 12/01 14:42)
+3. (청약) 다자녀 청약통장 사들인 브로커 검거
+   → 경찰은 다자녀 청약통장을 판매한 브로커 일당을 검거했고, 이들은 부정한 청약으로 39채의 아파트를 획득하며 총 419억 원 규모의 분양권을 얻었다.
+   (매일경제 · 12/01 14:07)
+4. (정책) 정부, 집값 하락 경계...건설업계 전망
+   → 정부는 집값 하락을 우려하며 건설업계에서 내년 수도권 주택 가격이 2~3% 상승할 것으로 전망하고 있다.
+   (뉴스1 · 12/01 16:31)
+5. (매매) 내년 수도권 집값 2~3% 상승과 전셋값 3~4% 오를 것
+   → 내년 수도권 주택의 집값이 2~3% 상승하고 전셋값은 3~4% 오를 것이라는 예상이 나왔다.
+   (뉴시스 · 12/01 16:49)
+
+[흐름·전망]
+• 내년 매매가 상승은 입주 물량 감소와 맞물려 진행되므로, 수도권 내 공급 부족 현상도 지속될 것으로 보인다.
+• 부동산 등기 데이터의 전면 공개가 이루어진다면, 시장 투명성이 제고되고 투자자의 신뢰가 높아질 수 있다.
+• 부정청약 사건의 적발은 청약 시스템 개선의 필요성을 더욱 부각시키고 있으며, 이는 정책적 대응을 촉구할 수 있는 계기가 될 것이다.
+• 향후 금리 인상과 같은 외부 변수가 부동산 시장에 미치는 영향을 면밀히 관찰해야 한다.
+
+💬 트럼프 PART
+
+[오늘 한눈에]
+트럼프는 이란 경제가 미국의 제재로 심각한 어려움을 겪고 있다고 언급하며, 이란에서의 긴장이 고조되고 있음을 강조했다. 또한, 여러 사건들이 미국과 이란 간의 관계에 영향을 미칠 것으로 예상했다.
+
+[주요 발언]
+1. (외교) 트럼프는 이란에서의 경제적 긴장이 심화되고 있으며, 미국의 제재가 그 원인이라고 주장했다.
+   (Truth Social · 12/01 00:15)
+2. (기타) 이란의 상황에 대한 우려가 커지고 있으며, 이는 중동 지역의 안정성과 관련이 있다고 덧붙였다.
+
+[흐름·전망]
+• 트럼프의 발언은 미국과 이란 간의 긴장이 앞으로 어떻게 전개될지 주목할 필요성을 제기한다.
+• 이란 경제 상황의 악화가 중동 지역의 정치적 불안정에 미칠 영향을 지켜볼 필요가 있다.
+
+※ 트럼프 본인의 소셜미디어 발언으로, 사실 여부는 별도 확인이 필요합니다.
