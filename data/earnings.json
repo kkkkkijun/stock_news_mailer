@@ -110,14 +110,14 @@
    ],
    "target": {
     "price": "$152.55",
-    "mean": "$242.26",
-    "range": "$130~$425",
-    "upside": "+59%",
+    "mean": "$239.11",
+    "range": "$130~$369",
+    "upside": "+57%",
     "upside_pos": true
    },
    "rec": {
     "label": "매수",
-    "count": 59,
+    "count": 58,
     "buy": 49,
     "hold": 12,
     "sell": 2
@@ -1116,7 +1116,7 @@
   "name": "아이렌",
   "date": "2027-02-05",
   "ts": 1801774800,
-  "est": false,
+  "est": true,
   "detail": {
    "prev": {
     "period": "26.09",
@@ -1275,9 +1275,9 @@
    "cur": {
     "period": "26.12",
     "eps": "$0.52",
-    "eps_range": "$0.50~$0.57",
+    "eps_range": "$0.50~$0.59",
     "rev": "$2.67B",
-    "growth": "+108.09%",
+    "growth": "+109.16%",
     "growth_pos": true
    },
    "rev": {
@@ -1289,7 +1289,7 @@
     "eps": "$0.52",
     "eps_range": "$0.45~$0.59",
     "rev": "$2.72B",
-    "growth": "+57.40%",
+    "growth": "+57.56%",
     "growth_pos": true
    },
    "quarters": [
@@ -1347,15 +1347,15 @@
    ],
    "target": {
     "price": "$168.39",
-    "mean": "$221.93",
-    "range": "$80~$273",
+    "mean": "$223.06",
+    "range": "$80~$274",
     "upside": "+32%",
     "upside_pos": true
    },
    "rec": {
     "label": "매수",
-    "count": 29,
-    "buy": 24,
+    "count": 31,
+    "buy": 26,
     "hold": 8,
     "sell": 2
    }
