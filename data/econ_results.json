@@ -848,20 +848,20 @@
 "c06b7892-e635-4827-ac1a-b153aab0eb9b": {
 "name": "ADP Employment Change",
 "dt": "2026-12-02T13:15:00Z",
-"act": null,
+"act": "76K",
 "cons": "80K",
-"prev": "86K",
-"act_n": null,
+"prev": "67K",
+"act_n": 76.0,
 "cons_n": 80.0
 },
 "5181b7e1-326c-4e28-9636-3fbaf38279d1": {
 "name": "ISM Services PMI",
 "dt": "2026-12-03T15:00:00Z",
 "act": null,
-"cons": "54.6",
+"cons": "54.5",
 "prev": "54.5",
 "act_n": null,
-"cons_n": 54.6
+"cons_n": 54.5
 },
 "b49ee1fa-42a0-4273-995b-2eb1f7d68f3e": {
 "name": "Average Hourly Earnings (MoM)",
@@ -894,10 +894,10 @@
 "name": "Michigan Consumer Sentiment Index",
 "dt": "2026-12-04T15:00:00Z",
 "act": null,
-"cons": "52.5",
+"cons": "53",
 "prev": "51.5",
 "act_n": null,
-"cons_n": 52.5
+"cons_n": 53.0
 },
 "1541d767-5d09-46fa-a80f-b6f33a7cd1a4": {
 "name": "Gross Domestic Product (QoQ)",
@@ -1210,7 +1210,7 @@
 "dt": "2027-01-06T13:15:00Z",
 "act": null,
 "cons": null,
-"prev": null,
+"prev": "76K",
 "act_n": null,
 "cons_n": null
 },
