@@ -51,8 +51,8 @@
     "period": "27.04",
     "eps": "$3.32",
     "eps_range": "$2.98~$3.63",
-    "rev": "$147.66B",
-    "growth": "+77.80%",
+    "rev": "$147.32B",
+    "growth": "+77.32%",
     "growth_pos": true
    },
    "quarters": [
@@ -105,7 +105,7 @@
      "label": "2027 1Q",
      "reported": false,
      "eps_est": "$3.32",
-     "rev": "$147.66B"
+     "rev": "$147.32B"
     }
    ],
    "target": {
@@ -537,10 +537,10 @@
    ],
    "cur": {
     "period": "26.12",
-    "eps": "$2.40",
+    "eps": "$2.39",
     "eps_range": "$2.13~$2.67",
-    "rev": "$244.98B",
-    "growth": "+27.75%",
+    "rev": "$244.95B",
+    "growth": "+27.88%",
     "growth_pos": true
    },
    "rev": {
@@ -551,8 +551,8 @@
     "period": "27.03",
     "eps": "$2.30",
     "eps_range": "$1.98~$2.52",
-    "rev": "$210.36B",
-    "growth": "+47.90%",
+    "rev": "$210.37B",
+    "growth": "+49.00%",
     "growth_pos": true
    },
    "quarters": [
@@ -596,8 +596,8 @@
      "cq": "2026-4",
      "label": "2026 4Q",
      "reported": false,
-     "eps_est": "$2.40",
-     "rev": "$244.98B",
+     "eps_est": "$2.39",
+     "rev": "$244.95B",
      "date": "2027-02-05"
     },
     {
@@ -605,20 +605,20 @@
      "label": "2027 1Q",
      "reported": false,
      "eps_est": "$2.30",
-     "rev": "$210.36B"
+     "rev": "$210.37B"
     }
    ],
    "target": {
     "price": "$262.48",
-    "mean": "$326.34",
+    "mean": "$326.50",
     "range": "$230~$405",
     "upside": "+24%",
     "upside_pos": true
    },
    "rec": {
     "label": "적극 매수",
-    "count": 60,
-    "buy": 59,
+    "count": 59,
+    "buy": 58,
     "hold": 3,
     "sell": 0
    }
@@ -1116,7 +1116,7 @@
   "name": "아이렌",
   "date": "2027-02-05",
   "ts": 1801774800,
-  "est": false,
+  "est": true,
   "detail": {
    "prev": {
     "period": "26.09",
@@ -1151,7 +1151,7 @@
     "period": "26.12",
     "eps": "$-0.71",
     "eps_range": "$-0.71~$-0.71",
-    "rev": "$289.71M",
+    "rev": "$288.73M",
     "growth": "-2,356.75%",
     "growth_pos": false
    },
@@ -1163,7 +1163,7 @@
     "period": "27.03",
     "eps": "$-0.15",
     "eps_range": "$-0.15~$-0.15",
-    "rev": "$725.77M",
+    "rev": "$715.85M",
     "growth": "+6.31%",
     "growth_pos": true
    },
@@ -1209,7 +1209,7 @@
      "label": "2026 4Q",
      "reported": false,
      "eps_est": "$-0.71",
-     "rev": "$289.71M",
+     "rev": "$288.73M",
      "date": "2027-02-05"
     },
     {
@@ -1217,14 +1217,14 @@
      "label": "2027 1Q",
      "reported": false,
      "eps_est": "$-0.15",
-     "rev": "$725.77M"
+     "rev": "$715.85M"
     }
    ],
    "target": {
     "price": "$15.78",
-    "mean": "$52.74",
+    "mean": "$52.00",
     "range": "$23~$80",
-    "upside": "+234%",
+    "upside": "+230%",
     "upside_pos": true
    },
    "rec": {
@@ -1277,7 +1277,7 @@
     "eps": "$0.52",
     "eps_range": "$0.50~$0.59",
     "rev": "$2.67B",
-    "growth": "+109.16%",
+    "growth": "+109.18%",
     "growth_pos": true
    },
    "rev": {
@@ -1289,7 +1289,7 @@
     "eps": "$0.52",
     "eps_range": "$0.45~$0.59",
     "rev": "$2.72B",
-    "growth": "+57.56%",
+    "growth": "+57.98%",
     "growth_pos": true
    },
    "quarters": [

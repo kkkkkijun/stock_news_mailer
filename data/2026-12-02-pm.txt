@@ -1,0 +1,300 @@
+2026-12-02T17:03:06.569999+09:00
+
+[오늘의 뉴스 요약] 2026-12-02 17:00 KST
+
+💹 경제 PART
+
+[오늘 한눈에]
+오늘은 미국 국채 금리 상승과 국제 유가 상승에 따라 한국의 국고채 금리가 전반적으로 상승세를 보이고 있다. 외국인의 국채선물 순매도가 발생하며 시장에 불확실성을 주고 있는 가운데, 주식 시장인 코스피는 다섯 번째 날 연속 상승세를 기록했다.
+
+[핵심 뉴스]
+1. (금리) 美국채·유가 상승에 국고채 금리 일제히↑
+   → 코스피가 1.22% 상승하며 5,348.86에 거래를 마쳤고, 3년물 국고채 금리는 3.739%로 4.6bp 상승했다. 외국인은 3년 국채선물을 1만2천957계약 순매도하여 두달여 만에 대규모 매도를 기록했다.
+   (연합뉴스 · 12/02 16:48)
+2. (환율) 엔화 약세 어디까지…원·엔 환율 19년 만에 최저
+   → 원·엔 환율이 100엔당 824.49원으로 떨어지며 19년 만의 최저치를 경신했다. 이는 미국의 기준금리 인하 기대가 약화되면서 달러 강세의 영향을 받았다.
+   (매일경제 · 12/02 16:39)
+3. (환율) 달러 강세에도 원/달러 환율 보합권
+   → 원/달러 환율은 1,326.2원으로 보합세를 유지하였고, 외국인의 9,540억원 순매수가 환율 하락의 요인으로 작용했다. 반면, 원/엔 재정환율은 19년 만에 최저치를 기록했다.
+   (연합뉴스 · 12/02 15:51)
+4. (정책) 주택금융공사, 12월 보금자리론 금리 동결
+   → 한국주택금융공사는 12월 보금자리론 금리를 동결하며, 기준금리를 연 5.00%에서 5.30%로 유지하기로 했다. 저소득층 등 특정 계층에 대한 우대금리도 적용된다.
+   (연합뉴스 · 12/02 14:55)
+5. (성장) 반등하는 한국경제 기초체력
+   → 한국은행은 한국의 잠재성장률이 2026년까지 2.4%로 소폭 반등할 것으로 예상하고 있으며, 긍정적인 구조개혁과 IT 부문의 비중 증가가 주요 요인으로 꼽혔다.
+   (연합뉴스 · 12/02 12:00)
+
+[흐름·전망]
+• 미국 국채 금리 인상으로 인한 한국 국고채 금리의 향후 움직임이 중요하다.
+• 한미 금리 차이에 따른 원화와 엔화의 변동성이 커질 가능성이 있으며, 환율 안정성에 주의가 필요하다.
+• 한국의 잠재성장률 추정치를 바탕으로 한 경제 구조의 개선 필요성이 대두되고 있다.
+• 코스피의 상승세가 앞으로도 지속될지 여부와 외국인의 투자행태가 주요 관전 포인트가 될 것이다.
+
+📈 해외주식 PART
+🧭 [TSLA] 테슬라 주가는 혼조세, 전망 긍정적 신호
+
+📰 [TSLA] Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal.
+   (Yahoo Finance · 12/02 16:07)
+🏷 중립 | 테슬라와 스페이스X 합병 협상 소식 | 추후 주가 영향 불확실 | 0
+🔗 https://www.fool.com/investing/2026/12/02/tesla-and-spacex-are-reportedly-in-merger-talks-here-s-which-stock-i-d-rather-own-ahead-of-a-deal/?.tsrc=rss
+→ 테슬라와 스페이스X가 합병을 논의 중이며, 이는 두 회사 주주에게 중요한 영향을 미칠 수 있다. 합병 조건에 따라 주가 전망이 달라질 수 있다.
+
+📰 [TSLA] Cathie Wood’s ARK Sells Tesla And Buys SpaceX — Tesla Influencer Says A Merger Could Put 5 Musk Bets In One Stock
+   (Yahoo Finance · 12/02 14:52)
+🏷 악재 | ARK, 테슬라 매도 후 스페이스X 매입 | 주식 매도는 부정적 신호 | 0
+🔗 https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-sells-tesla-buys-spacex-influencer-merger-5-musk-bets-one-stock/cN5TIoYR9Yo?.tsrc=rss
+→ ARK가 테슬라 주식을 매도하고 스페이스X에 투자했다. 이는 테슬라의 비중이 10%를 초과했기 때문으로 보인다.
+
+📰 [TSLA] Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me
+   (Yahoo Finance · 12/02 12:33)
+🏷 호재 | 테슬라 주식 구매 권장 | 투자 전망이 긍정적임 | 0
+🔗 https://www.fool.com/investing/2026/12/01/tesla-spacex-and-rocket-lab-stock-only-1-is-a-buy-to-me/?.tsrc=rss
+→ 기사에서는 테슬라와 다른 두 주식의 현재 가치에 대해 분석하며, 테슬라가 향후 투자에 적합하다고 언급했습니다. 이는 TSLA 보유자에게 긍정적인 신호로 해석될 수 있습니다.
+
+🧭 [RDW] RDW, 캐나다 방산 수주로 긍정적 흐름 보여
+
+📰 [RDW] Following Canada Defence Win And Space Rally, Is Redwire (RDW) Still Undervalued?
+   (Simply Wall St · 12/02 16:10)
+🏷 호재 | RDW, 캐나다 방산 수주 호재 | 방산 계약 체결과 우주 산업 상승 | 0
+🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxOR0lxbktsbDA3S1VSdkpSRWZUMC1hUVUxY0xHTmwyUTZxSHN4ZEFnOUdfMzU1eUkzSUZCa0ZXX0dYdVRPUzA2Q1h0Rzk2TzBaQngwWmx6UlA2QW94UFJaTnJwTmxmUUN0X1pHUS1EZjlaR2xvYXVUM2dqZDN3OGtkYmVxbU5NdUUyN0RfVlZwcG9rQ3Y4aE14Q0dveFFQSllMbm5tQndldGtOTU8zaHJ2T2toN2RLMGZZS2pCeVk0Vm1uNTRsM2fSAcsBQVVfeXFMTmVlY00yYzZXWVhDZGc2OVRRN2ppNDZ2VDBNV2lvUEtINGtibzBzV3hDNVJmajhhckdRUjg3R0JwaDduQkFWVTZGTTFpZEwxSDcxcUt4Wi0xVHBrY3Q5eVBsaGxuc3JkRGtvSHVwaV9PNWdmLUc2d1IteUZpNElaeVEtWTA4cUQ0QWNacUZheDB1Y1kwUlJhX2tORUVhdEU1T2xKYjBHS292blgxUUJXYW9MUlFzRHhJdUF5c2ZMaEFKTlZMcmZTaGdMRkE?oc=5
+→ RDW가 캐나다 방산 계약을 따내며 긍정적인 결과를 보이고 있습니다. 또한 우주 산업의 상승세도 RDW의 가치에 긍정적인 영향을 미칠 것으로 기대됩니다.
+
+📰 [RDW] T-REX 2X LONG RDW DAILY TARGET ETF (RDWU) options chain
+   (Yahoo Finance Australia · 12/02 09:42)
+🏷 제외 | RDW 관련 옵션 체인 뉴스 | RDW에 직접 영향이 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxQcW9iTWt2My1oOWd0T1BVWW1MZVhzc2ZsaGh0TTZZNkxPX0JJMEZ6ZjFicEtvSy1JaDdUbjBYVDkwWVo4MG1OaHY5bDVzczIyVnpOTFdXOWc2TWstTjNaYzJMdHQtNjlMQ1NoYlA0SXJsaENYRGpTS0VES1pQQVU5NXFyRWtxME5XYnVPaTVoYjV3UQ?oc=5
+→ T-REX 2X LONG RDW DAILY TARGET ETF(RDWU)의 옵션 체인에 대한 정보가 발표되었습니다. 이는 RDW 투자자들에게 관심을 끌 수 있는 내용입니다.
+
+📰 [RDW] Redwire (NYSE:RDW) Stock Price Up 4.8% - Time to Buy?
+   (MarketBeat · 12/02 07:45)
+🏷 제외 | RDW 주가 4.8% 상승 | 주가 상승 원인 미제공 | 0
+🔗 https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnplc21vT3NhM2VfZllKNmNhaVFSSEJ2dG04c0twWWJHZTBCN0xzTDZXVHVCWHlVekpqMlpvS1ZIREV2b3R0UlhieEU0WENjczhLM1czVklPVzdRLU5qQWxPdEpzTEZLb0xTbUdpUGx5OURvQldrSDRVaEdnWGlPcV9tZVZZdVlUX3FyOEdob3FXNk5JVlV4WlB3QTNnVmVJWTFKUW5iV0hldw?oc=5
+→ Redwire의 주가가 4.8% 상승했습니다. 이는 투자자들이 회사에 대한 긍정적인 전망을 가지게 되는 계기가 될 수 있습니다.
+
+🧭 [IREN] 인재 영입과 부정적 전망 완화 기대감
+
+📰 [IREN] Palisade head of Americas follows ex-colleague to Nasdaq listed Iren
+   (AFR · 12/02 15:37)
+🏷 호재 | 팔리세이드 임원, IREN 합류 | 인재 영입으로 성장 기대감 | 0
+🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxQemZKNlNneDNQczJfNHZrVTlnX1liX2ZWYms0V1RnWU9QOWFJTHg3U2N3dVNCa0NpV0lWUXRGaE9Ua0RkdUlUM3ZGZWRWZkFXOG0wcndPRzkwMWh3dWVyeGVQMnluQ1gyTWJiUmRzTzFJMWphS256XzhyMzV4V0U5a1IwdXgyY0pfZm8wUTRwYlhGNC1LejRhYnRSTVF4aE1sWDdiU21ZX2pqaUdNd2k4YjJEck5xY2s?oc=5
+→ 팔리세이드 아메리카스의 임원이 IREN에 합류했다. 이는 인재 영입을 통한 기업의 성장 가능성을 반영한다.
+
+📰 [IREN] IREN 8-K & SEC Filings
+   (Yahoo Finance · 12/02 13:16)
+🏷 중립 | IREN 8-K 및 SEC 보고서 업데이트 | 기타 기업 정보 제공 | 0
+🔗 https://news.google.com/rss/articles/CBMiekFVX3lxTE9FN1BxMVRxUVVid1lsYW1ncllhQnVZQTIwLXNuVFo1N0NNUnpobXFGYkdPVnhPb0c5aTZmc19sLWRfR2UzNEk1UnlKNkFWdXliSWtaakI2cTVycFprcjZSbFI0N3l6dHBOLTBfX1hkYkRzVmtaTWZlRlpR?oc=5
+→ IREN이 8-K 보고서 및 SEC 제출서를 업데이트했습니다. 이는 기업의 재무 상태와 운영에 대한 중요한 정보를 포함하고 있을 수 있습니다.
+
+📰 [IREN] Why Does Serenity Believe Negative Sentiment Toward IREN Is Overstated?
+   (KuCoin · 12/02 11:36)
+🏷 호재 | IREN 부정적 전망 과장된 이유 | 부정적 감정 완화 가능성 | 0
+🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxQT1I0UlVFTjVpZ01kdS1WQVRNcVZBN1dQcjlQMHhtQl9QeVctRldnTTNjN1Q2VGpWajFVY0xqQjd2TzFEWXRUTTBKZlpJWEdzMndLVDFZemF5c25XYmhQbkFEQ052b0tVUDBTWXlRaXB4MjRpRjZKQXZEdXhncVpLWEUtZVNXMklad1RxVW1LY2kwZw?oc=5
+→ Serenity는 IREN에 대한 부정적인 감정이 과장되어 있다고 주장하고 있습니다. 이는 투자자들에게 비관적인 인식을 줄일 수 있다는 점에서 긍정적인 신호로 해석될 수 있습니다.
+
+🧭 [RKLB] 주식 매각 소식에도 긍정적 신호가 있어
+
+📰 [RKLB] Form 144 ROCKET LAB CORPORATION For: 2 December By Investing.com
+   (Investing.com Canada · 12/02 15:50)
+🏷 중립 | 로켓랩, Form 144 제출 소식 | 주식 매각 관련 소식이므로 | 0
+🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxORV8yOXhaek5LamRpMEZBWGpHb1NJNW96Zm90WTNleFZsRUhRakd2bGhqd2RiYlljaGZic1V5Rzk3RVI5SlUzcnpPbHY3MkQ2eWpvZW1mcUdIZ1VSQ3FqQXJmZXF1amlUSEFZQnNNZGxNX0VSWFFEYUlYcHBiT3YtbkczTjUyM2RxY19CQ09MdVktODBjMks4Z3NwbEY4WU1xNml6V0F1QnJRaFk?oc=5
+→ 로켓랩이 Form 144를 제출했다는 소식이 전해졌다. 이는 주식 매각이나 발행과 관련된 정보로, 추가적인 사항은 검토가 필요하다.
+
+📰 [RKLB] The author says Rocket Lab is the only one of T...
+   (Pluang · 12/02 13:14)
+🏷 호재 | RKLB, T채널에서 독보적 존재 | 경쟁력 강화 긍정 신호 | 0
+🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenRlVVlzVEFFajYzbmU1LTAxdzE1ZjR2UnFKQ2R2RVY0Zl9rSW9QMnZ0U09xWXR1SWNEVEI5bXZpU2xpV1hkLTRLdDFibDJpb0tUYzBMb0RwdXhZa1Y5UTU5UTVCdTFmRlRlYzBfX3A0d2dKWGgtTU96RXN2RTRXcEVXNDNYYWdw?oc=5
+→ RKLB가 T채널에서 유일한 존재로 평가되며, 이는 회사의 시장 경쟁력을 강화할 수 있는 긍정적인 신호로 해석될 수 있다.
+
+📰 [RKLB] The author favors Rocket Lab over Tesla and Spa...
+   (Pluang · 12/02 12:34)
+🏷 호재 | RKLB, 테슬라보다 유망하다는 평가 | 전문가의 긍정적인 평가 | 0
+🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxPcG1EZ09fVzQ0YjFmT25iSHlTUTJPU1Bic1BOMjhITHlLai1fOGViRFJqMVVNbVo1YXZVZHBiWllzSWxucnNIdlNEOU5CdjkxSTktYW9GQU1PRGR5emJHQ1pESWh4dUtmcTU2a1RSdXk3b3BucmpIMjdLU3B3WklxRkxlcUhrQQ?oc=5
+→ 작성자가 테슬라 대신 로켓랩을 선호하고 있다는 내용의 기사입니다. 이는 RKLB 보유자에게 긍정적인 신호가 될 수 있습니다.
+
+🧭 [COHR] 경영진 이탈로 심리 약화에도 매출 증가 기대
+
+📰 [COHR] Form 4 Coherent Inc: James Robert Anderson (Director, CEO) For: 28 November
+   (Investing.com India · 12/02 13:48)
+🏷 중립 | COHR CEO, 11월 28일 주식 거래 | 주식 거래의 신뢰 관념 | 0
+🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxQWFl1V3U5ZnNaaGdMTldHT0hVQmtyUlBPaUYyckdpRFpmbzNKYTFROWFoUEtTRW9sZUR2SGVRQS1zT3hTYzhuWFpkNHdZLVhKemZyVFZpalZiZ25XWVBTSWx2d3V2UzRLNmttVmdwT3NlTGJKLWJhcF9mR2NzOEdOYnJlc0dsSjFfRnpodXZwa3RXamlrREsxOFo2U1M0ckQ2aXUzNTN5S3JIZGJPbUFscjBfbnBoZUpIVUwwUTNGNTQwcGd5OTlTbFljTQ?oc=5
+→ COHR의 CEO인 제임스 앤더슨이 11월 28일 주식을 거래한 보고서가 공개되었습니다. 이는 경영진의 주식 거래로, 보유 주식에 대한 신뢰를 나타낼 수 있습니다.
+
+📰 [COHR] Form 4 Coherent Inc: Ilaria Mocciaro (Chief Accounting Officer) For: 28 November
+   (Investing.com India · 12/02 12:53)
+🏷 악재 | COHR 경영진 이탈 소식 | 경영진 이탈로 투자 심리 약화 | 0
+🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdl9QQXYyeWxaUGZPVFpvRFdKdEppUnloRnpBV2dyYVdGbXBpZTl5MW51YW9BaWVyVEh6czBSWmg4Z0ZRQWNsSTZWQmt2RjhEYzJHUXliak83MkpVY20yMFJ3MHkzV0lHTXRKNWJPbFhtQ3VjcDY0NUw5Z0h5X2RyU1FMYmxLeXAxaDVUUUtWeWJGUmRGbmZadzh1X3pWUlBiNUxvVk5ob3FOMjFVajk2dDNUWFp6eTJBRnJOUVE2MVNNQ3NPRzk5LUJ0aVM4emtkb3hn?oc=5
+→ COHR의 회계 책임자인 Ilaria Mocciaro가 이탈했습니다. 경영진의 변화는 투자자에게 불안감을 줄 수 있습니다.
+
+📰 [COHR] Coherent fell 43% from its high while revenue grew 50%, and the board is buying
+   (Quantisnow · 12/02 11:31)
+🏷 호재 | Coherent, 43% 하락 속 매입 | 매출 증가와 이사회 매입 | 0
+🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxNT1dfZktmby1Gam5IQVZZWDNDQ0RBd1VXVTc0Y0pCVW1rSGx6TDhVY1QxU2drUFZzTE9YR3lFX216b0pZTjJGdFZ2cEctY1RmOUlUS25NQmlqTm1VeWRKbFdya3RKVWJtejJJQTIwTkNhUnk2SUJkRU1jMDFqWldFb2dCazRLb3BnY2Jncnl5cmk3VlZ4SUxERXBGaWtGQQ?oc=5
+→ Coherent의 매출은 50% 증가했으나 주가는 43% 하락했습니다. 이럴 때에도 이사회가 주식을 매입하고 있다는 소식이 전해졌습니다.
+
+🧭 [AAOI] AAOI 주가 상승하나 비관적 우려 남아
+
+📰 [AAOI] Applied Optoelectronics Inc (AAOI) Stock Up 4.1% but GF Value Says Overvalued -- GF Score: 71/100
+   (GuruFocus · 12/02 10:08)
+🏷 중립 | AAOI 주가 4.1% 상승 | 주가 상승, 그러나 과대평가 우려 | 0
+🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxPMnh5OVJLMEdzaFN1MUNZRjBKWGxYT2dERmtpdVdGaVBBNnoxWFYyU0JmZWpVaWVwYjNlcm82SGNrRnpJOTZ2LTdxZVFUMUdpb005RDlHZlREQTVCS20tTE5GWVlNZG1sUzZFMXJ4TTVSLWVmUmVIckpMODRkZ1d3bWM4WmpLNlVncHMtXzJRbC1tRFA5ZUVfUXotQ2pyRmd4UHVUcnhDYlBWd3FQM0ota0JERkxhZWUtU056b3JzZnl6Nmd5Snc?oc=5
+→ Applied Optoelectronics 주가가 4.1% 올랐으나, GF 가치 평가에서는 과대평가로 평가되고 있습니다. 이 지표는 투자자들에게 신중한 접근을 시사합니다.
+
+📰 [AAOI] Will $2.2b Supply Deal Change Applied Optoelectronics Stock Narrative
+   (Simply Wall St · 12/02 07:08)
+🏷 호재 | 2.2억 달러 공급 계약 논의 | 공급 계약 체결 가능성 | 0
+🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY25PeGZPVWJ2dVpoakJmQWVjRUFjYmZndzlFVzczSjJFTXRvb0ZZZXlGcDNfcTFwLVY5TnkxZEktWmxMZ3BPSFJCYjhCRnJURTdISzQzcjA0OXBidmVESDl5RE41N3JCOXY5UUttYWNDU0g4SlRYa0s3SFhNM2wwUkl0ckt5TFM4alhoandELUdYQUV4YnltWkJzbjhieVJURHdpaHh6VERwcmpBSnVPRUdmTUtsVGxoWHdPU3ItNktWc0YxR2UyV1BHaFREMThiSW9sRdIB2gFBVV95cUxPWVRpeGhESHZIMWFEY0tBaWdzY1IzbC03ZEowYXFSc0pCMHQwb1M4YmRpcHVBTUJSMFF3TEREWTg4Yk04aHZtMmVwVzlTdU9Kb3h6N25Oak9nMlJYSXBaMzJPREZxTXNlUDhvYnFhV1BsZUQ5MW1nVndpaVA2S1NZckVkdllhU2ZxeWRPX24tM3ptSDVvTWRDY1J1emM3eEI2WW8yaWtiYTBXY0I4YTh3TkNvV3lfOUYxZkxDbFNCNHRPeDdRQ2szeXlIaFZKNi05eGVnbjcxT01HUQ?oc=5
+→ Applied Optoelectronics가 22억 달러 규모의 공급 계약을 체결할 가능성이 논의되고 있습니다. 이 계약은 AAOI의 주식 내러티브에 긍정적인 영향을 미칠 수 있습니다.
+
+📰 [AAOI] How Long Can Applied Optoelectronics Keep Burning Cash?
+   (Yahoo Finance · 12/02 01:27)
+🏷 악재 | AAOI, 현금 소모 지속 우려 | 지속적인 현금 소모 우려 | 0
+🔗 https://www.trefis.com/stock/aaoi/articles/630108/how-long-can-applied-optoelectronics-keep-burning-cash/2026-12-01?.tsrc=rss
+→ AAOI는 매출이 증가하고 있지만, 최근 분기 동안 3억 6100만 달러의 현금을 소모했습니다. 지속적인 현금 소모는 AAOI의 재정 상태에 대한 우려를 불러일으키고 있습니다.
+
+
+🪙 코인 PART
+🧭 [BTC-USD] 비트코인 수요 증가 가능성에 긍정적 요소 많아
+
+📰 [BTC-USD] ‘Unlike Anything Bitcoin’s Seen Before’: Can 401 (k) Access Unlock Next $100 Billion Opportunity for BTC?
+   (Benzinga · 12/02 16:29)
+🏷 호재 | 401(k) 접근, BTC에 기회? | 비트코인 수요 증가 예상 | 0
+🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxONTNiMXBqYU1jWlpLTE9sbUJpaW9rSTQzSEtfUmpwSFR2OFd5Vm16ZEpOeUh6T3Y0Y1lwMmhxRW9hWmttMTdpOTBaR0FCQVJJOGNvUENfX0lfdjZqeGd0OWJJWnZISjlkRGVxQzRBa3o4VVZjQVlWSk1HMFBFd1JFTHRfV3VRZVlKWURndHplU3p0NXlub3B2aWJZRDUzVkNoYlNMbXUwT1ZlY3JxZTN5WHNKOWoyMU9tTWJTV3BhT1lxN080eVE?oc=5
+→ 401(k) 계좌에 비트코인 접근이 가능해지면, BTC의 다음 1천억 달러 기회를 열 수 있다는 전망이 제기되고 있습니다. 이로 인해 비트코인의 수요가 급증할 가능성이 있습니다.
+
+📰 [BTC-USD] Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead
+   (Yahoo Finance · 12/02 16:23)
+🏷 호재 | 비트코인, 양자 위협 대비 중 | 양자 위협 대비 연구 진전 | 1
+🔗 https://stocktwits.com/news-articles/markets/cryptocurrency/coinbase-bitcoin-and-ethereum-quantum-threat/cN5T9daR9Yu?.tsrc=rss
+→ 코인베이스는 비트코인과 이더리움이 양자 컴퓨터의 위협에 대비하고 있다고 밝혔습니다. 비트코인은 SHRINCS라는 제안을 통해 한 걸음 더 나아갔으나, 추가 제안이 필요하다고 합니다.
+
+📰 [BTC-USD] Bitcoin Has Always Been Highly Cyclical. History Says This Will Happen Next.
+   (Yahoo Finance · 12/02 16:20)
+🏷 호재 | 비트코인, 과거 사이클 분석 | 현재 가격 저평가 분석 | 2
+🔗 https://www.fool.com/investing/2026/12/02/bitcoin-has-always-been-highly-cyclical-history-says-this-will-happen-next/?.tsrc=rss
+→ 비트코인은 역사적으로 매우 주기적이며, 현재 시세가 60,000달러로 저평가되어 있다고 분석된다. 이러한 관점은 BTC-USD 보유자에게 긍정적인 신호가 될 수 있다.
+
+🧭 [ETH-USD] 양자 위협 대응 소식이 긍정적임
+
+📰 [ETH-USD] Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead
+   (Yahoo Finance · 12/02 16:23)
+🏷 호재 | ETH, 양자 위협 대비 중 | 양자 위협 대응이 긍정적 | 1
+🔗 https://stocktwits.com/news-articles/markets/cryptocurrency/coinbase-bitcoin-and-ethereum-quantum-threat/cN5T9daR9Yu?.tsrc=rss
+→ Coinbase는 비트코인과 이더리움이 양자 위협에 대비하고 있다고 전했다. 그러나 이더리움이 더 앞서 있다는 점이 주목받고 있다.
+
+📰 [ETH-USD] Ethereum (ETH) 15-Minute Prediction: Live Up or Down Odds
+   (DeFi Rate · 12/02 14:58)
+🏷 제외 | 이더리움 15분 예측 기사 | 예측 내용이 실질적이지 않음 | 0
+🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTFBza2dLOURVd1dqOHRMVkhYaGxYRC1wNi1qQW1JWlhqdmRnT3YtV2ZOdHJEdm0xTmpodFNlYXpfNXNPYVZIekZmTDJ3ajBrYjFzckpGVFhRYXo?oc=5
+→ 이 기사는 이더리움의 단기 가격 예측에 대한 내용을 다루고 있습니다. 하지만 특정한 실적이나 뉴스에서 발생한 사건이 없으므로 ETH-USD 보유자에게 직접적인 영향이 없습니다.
+
+📰 [ETH-USD] Who Is Justin Drake? Ethereum Foundation Researcher
+   (Phemex · 12/02 14:44)
+🏷 중립 | 저스틴 드레이크: 이더리움 연구자 | ETH-USD에 직접 영향 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qR2dDZzNKM01kOGVDbDN5WHB4Wkx4SHQ1NWQ2RG9lVUV0WC1NdlAyd1p5NTdkVV9DT194MGNCQXU0dWp0X3JFMHl5VGJROU5VWEE4WkpwNW8yUQ?oc=5
+→ 이더리움 재단의 연구원 저스틴 드레이크에 대한 소개 기사입니다. 그의 연구가 이더리움 생태계에 미치는 영향을 탐구합니다.
+
+📰 [SOL-USD] 수집된 뉴스가 없습니다.
+
+🧭 [BMNR] BMNR 회장 매입과 투자자 관심 상승 중
+
+📰 [BMNR] BitMine Immersion Technologies (NYSE:BMNR) Chairman Acquires 6,944 Shares of Stock
+   (MarketBeat · 12/02 09:11)
+🏷 호재 | BMNR 회장, 주식 6,944주 매입 | 회장의 주식 매입은 신뢰 표시 | 0
+🔗 https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZGtfWnRJQXVjVkh3RExoVVNPeUg5cXp0Vm5vdlBqM1NMQzlFZnhCQjdsUnlFN2MwNVZyX3l2N3NXZERRdjBNRGhJSjBXaTZoOWFpMzl4cFVxTFk4TTl4cXMzZVNFb09TaFcxUEJSUW9DZU10NE1xZGViQVZaYUp4YmM0R3BvMVZXUU1pN1k1UUJGaGdXcU1YeWtEdkFwSFBlYkcyV3hPcWZ1Q2hUamZjNjR1MVZOdmNrNlkzTUMwbkFxcWlpem9rRExHM24zZVU1WE8yMTdPYmc?oc=5
+→ BMNR의 회장이 6,944주의 주식을 매입했습니다. 이는 회장이 회사의 성장 가능성을 믿고 있다는 신호로 해석될 수 있습니다.
+
+📰 [BMNR] BitMine Immersion Technologies (NYSE:BMNR) Shares Gap Up - Here's What Happened
+   (MarketBeat · 12/02 03:12)
+🏷 호재 | BMNR 주가 급등 이유는? | 투자자 관심 증가로 인한 주가 상승 | 0
+🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxQZWMwVFBxLTg1M2d5V0JmMXY4S2FLQ0RBb2ZiT01Vc1VvTzRsZ3pUVEdVZXhIRmtERjloaVhWN2tRcmh3VVhSSi1IMjJvUmhra2l3RUF1X3pNWklBa0VXeExmdWNPSjhuWEp6T09nTnNEdWI1TnZhR19nVk83ZUs4cVBrVW9uUWhNYS1Leld5czdFbWYwWk5qaUp0UmVrbDZkajdFQXVqZHlxUmFZbXlBZTlBQ2Y3a0lZNHU0NEJ5aFBKLVdHelNBbjVyTHpCZU0?oc=5
+→ BMNR의 주가가 크게 상승했습니다. 이는 투자자들의 관심이 집중된 결과로 보이며, 앞으로의 성장 가능성이 기대됩니다.
+
+📰 [BMNR] Bitmine Immersion Technologies (BMNR) Stock Dropped, What Is Driving Attention Now?
+   (Simply Wall St · 12/02 01:13)
+🏷 중립 | BMNR 주가 하락, 주목 요인 | BMNR 관련 새로운 사실 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMi4AFBVV95cUxOamg1TTlJb29vOHhUaldfRTdEMUZUdHZIVENGcGFJWlNJQk5Hak5Fa0RhRWhqU2ZQdXIyRkxmVEJzSWNnUTlQZGlRRjVpbVd5Z0kwNzRCVTBndG1NMjByUlBDRTkzbTE2REFMbnJZeTVUSWh4RFlBMFhxUnUxcWNtSkUwS05yNnpmb2NhQ29JaUNSLWdJbjZZU3U4TU42aVl4TUJ3bkMyS0MzWUYtUEZXVG1LSDhwbkstR0U0T0lKN0hMZl9iWDFVQ3B3ZlN6RmpXdnZWbkJxRDY0Y3UyY3RkNtIB5gFBVV95cUxQNm15NnhoSkdEeFlPR1JyN1FPemlkTi1mUHQ4elc3QUh6R3Mwb0J3dkhtRW9rdGU4UUowcWt4UjJPanlZZU16c3FYUWxtenpDMjdXYi1td3hFQU5zUFVidG5yRGVhN183dko3YWdmWm9SYW1UYUdFTjZaNFIyamxyLURQYURydF9lUTZJSy1KTXY4MENjSFlOcm9sLWZZX1lDMnl3UHhtc3UtdjBudWhWS2tMcnpGdkEtLTQ3OU5KaWo0dGEtQU9menNEbDJuZ3NoLV8wNXNJQmVpRzlmOTZXRlktZWZQZw?oc=5
+→ BMNR 주가가 하락세를 보이고 있으며, 이로 인해 투자자들의 관심이 집중되고 있다. 주가 하락의 원인과 관련된 다양한 요인들이 분석되고 있다.
+
+
+🌐 코인시장 PART
+
+[오늘 한눈에]
+현재 비트코인이 6만 달러 아래로 떨어지며 시장의 부정적인 분위기가 감지되고 있습니다. 기관 자금 이탈과 유동성 위축으로 인해 투자자들은 조심스러운 모습을 보이고 있습니다.
+
+[핵심 뉴스]
+1. (시세) 비트코인 6만달러 벽에 갇혔다…기관 자금 이탈·유동성 위축에 ‘안갯속’
+   → 비트코인이 6만 달러선 아래로 내려가고 있으며, 기관 자금의 유출과 유동성 감소가 원인으로 지목되고 있습니다.
+   (아시아투데이 · 12/02 16:09)
+2. (시세) 비트코인 6만달러선 붕괴…공포·탐욕 지수 12점 '극단적 공포'
+   → 비트코인이 6만 달러 아래로 떨어지면서 공포·탐욕 지수가 12점에 달해 극단적인 공포 시장 상태에 진입했습니다.
+   (더퍼블릭 · 12/02 15:58)
+3. (시세) 비트코인(BTC), '여기' 지켜야 내년 강세장?...버추얼비콘 "1월엔 상승 추세"
+   → 비트코인이 특정 지점을 지켜야 내년의 강세장을 기대할 수 있다는 분석이 나왔습니다.
+   (코인리더스 · 12/02 15:30)
+4. (시세) 비트코인, 금리 인상 우려에 6만 달러 아래로…12월 반등 주춤
+   → 금리 인상 우려로 비트코인이 6만 달러 아래로 내려갔으며, 12월 반등 가능성이 낮아진 상황입니다.
+   (Investing.com 한국어 · 12/02 15:28)
+5. (규제) 금융위, 가상자산 시세 조정 핀플루언서 수사기관 통보
+   → 금융위가 가상자산 시세 조정에 관여한 핀플루언서에 대한 수사기관 통보를 진행했습니다.
+   (Chosunbiz · 12/02 15:18)
+
+[흐름·전망]
+• 비트코인이 6만 달러를 회복할 수 있을지 주목해야 한다.
+• 기관 자금 이탈과 공포 심리가 시장에 미치는 영향을 면밀히 살펴봐야 한다.
+• 금리 인상 우려가 비트코인 및 전체 암호화폐 시장에 어떠한 추가적인 변화를 가져올지 지켜봐야 한다.
+
+📊 공포탐욕지수
+  - CNN 기준: 35 (Fear)
+  - 크립토 기준: 12 (Extreme Fear)
+
+
+🏘️ 부동산 PART
+
+[오늘의 부동산 한눈에]
+오늘은 한국 부동산 시장에서 탈세 조사 강화와 미분양 주택 증가가 주요 이슈로 부각되고 있다.
+
+[핵심 뉴스]
+1. (정책) 자본시장·부동산 탈세에 대한 세무 조사 강화
+   → 안덕수 국세청장은 자본시장과 투기성 부동산의 탈세 행위에 대해 조사 역량을 집중할 것이라고 발표하며 성실 납세자에 대한 세무조사 부담을 줄이겠다고 밝혔다.
+   (연합뉴스 · 12/02 16:30)
+2. (공급) 지방 미분양 다시 5만 가구 넘어
+   → 10월 말 기준으로 지방 미분양 주택은 5만222가구에 달하며, 수도권 미분양은 감소한 반면 지방 미분양은 증가했다.
+   (매일경제 · 12/02 15:28)
+3. (정책) 정부, 집값 띄우기 제재 강화 시사
+   → 이재명 대통령은 아파트 고가 허위 거래에 대한 제재를 강화할 필요성을 언급하며 보완책을 추진하겠다고 밝혔다.
+   (매일경제 · 12/02 14:28)
+4. (매매) 금리 인상에도 10억 이하 매수세 증가
+   → 기준금리 인상에도 불구하고 서울과 경기 지역에서 10억원 이하 아파트 거래량이 14% 증가한 것으로 나타났다.
+   (매일경제 · 12/02 14:46)
+5. (금리) 12월 보금자리론 금리 동결
+   → 한국주택금융공사는 12월 보금자리론 금리를 동결하며, 취약층에 대해 최저 4%대의 우대금리를 적용하겠다고 발표했다.
+   (연합뉴스 · 12/02 14:55)
+6. (정책) 부동산 허위거래 제재 강화 필요성 대두
+   → 정부의 부동산 허위거래에 대해 보다 강력한 제재가 필요하다는 목소리가 커지며, 시장의 신뢰성을 높여야 한다는 의견이 제기되고 있다.
+   (아시아투데이 · 12/02 16:22)
+
+[흐름·전망]
+• 탈세 조사 강화는 부동산 시장의 투명성을 높일 수 있으나, 불법 거래를 감추려는 움직임이 있을 것으로 예상된다.
+• 지방 미분양 주택 문제는 공급 과잉과 수요 약세가 지속되는 한 해소가 어려울 것으로 전망되며, 정부의 특례 정책 마련이 절실하다.
+• 고가 허위 거래에 대한 제재 강화는 시장 질서 개선에 기여할 수 있으나, 실행 여부와 시장 반응이 주목된다.
+• 10억원 이하 아파트의 매수세 증가는 중저가 주택에 대한 실수요자 선호를 반영하는 것으로, 향후 안정적인 가격 방어를 시사한다.
+
+💬 트럼프 PART
+
+[오늘 한눈에]
+오늘 트럼프는 미국의 고율 관세가 외국 기업의 현지 투자로 이어지고 있다고 주장하며, 이는 미국 경제에 긍정적인 영향을 미치고 있다고 강조했다. 또한, 미 의회의 양당이 통과시킨 법안이 투자와 일자리 창출에 기여할 것이라고 언급했다.
+
+[주요 발언]
+1. (경제) 트럼프는 고율의 관세 덕분에 외국 기업들이 미국에 공장을 세우고 있으며, 이는 미국 내에서의 자금 유입 증가와 관련이 있다고 주장했다.
+   (Truth Social · 12/02 08:17)
+2. (경제) 양당의 협력으로 통과된 '미국의 경제 적합성 및 일자리 법안'이 투자 증가와 수백만 개의 고급 일자리 창출에 기여할 것이라고 밝혔다.
+   (Truth Social · 12/02 06:12)
+3. (외교) 트럼프는 이라크의 알-자이디 총리를 지원하며, 그의 국가 권위 강화와 부패 척결의 노력을 지지한다고 전했다.
+   (Truth Social · 12/02 03:09)
+
+[흐름·전망]
+• 트럼프의 관세 정책이 외국 투자를 촉진하고 있다는 주장에 따라 기업들의 추가 투자 결정에 주목할 필요가 있다.
+• 양당 협력이 이루어진 법안이 실제로 투자와 일자리 창출에 어떤 영향을 미칠지 지켜보아야 할 것이다.
+• 트럼프가 지지하는 이라크 내 정치적 안정 노력의 성과가 중동의 정세에 미치는 영향이 주목된다.
+
+※ 트럼프 본인의 소셜미디어 발언으로, 사실 여부는 별도 확인이 필요합니다.
