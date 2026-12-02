@@ -921,10 +921,10 @@
 "name": "Fed Interest Rate Decision",
 "dt": "2026-12-09T19:00:00Z",
 "act": null,
-"cons": null,
+"cons": "4.25%",
 "prev": "4%",
 "act_n": null,
-"cons_n": null
+"cons_n": 4.25
 },
 "aaa8dbe3-191c-4112-bc06-658211f04879": {
 "name": "Fed Monetary Policy Statement",

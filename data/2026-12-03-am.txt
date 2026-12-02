@@ -1,0 +1,319 @@
+2026-12-03T06:33:13.008089+09:00
+
+[오늘의 뉴스 요약] 2026-12-03 06:30 KST
+
+💹 경제 PART
+
+[오늘 한눈에]
+오늘 한국의 경제 지표들은 다소 긍정적인 신호를 보이고 있으나, 여전히 물가 상승압력과 고용률 감소 문제를 안고 있는 상황이다.
+
+[핵심 뉴스]
+1. (기타) 외환보유액 최대치 회복
+   → 한국의 11월 외환보유액이 4492억6000만달러로 4년 7개월 만에 최대치를 기록하며, 두 달 연속 증가세를 이어갔다.
+   (매일경제 · 12/03 06:13)
+2. (환율) 원화 회복 vs 엔화 약세
+   → 올해 하반기 원화의 실질 가치가 상승하면서 원/엔 환율이 19년 만에 최저치를 기록했으며, 한일 실질실효환율 격차는 통계 집계 이후 최대 수준에 도달했다.
+   (연합뉴스 · 12/03 06:11)
+3. (물가) 소비자물가 상승률 둔화
+   → 11월 소비자물가 상승률이 2.7%로 3개월 연속 둔화세를 보였지만, 근원물가는 2.9%로 오히려 증가하여 물가 압력이 여전함을 시사했다.
+   (매일경제 · 12/02 20:12)
+4. (고용) 대기업 장애인 고용 증가
+   → 50대 그룹 계열사 장애인 고용이 2년 연속 증가하여 지난해 2만404명으로 집계됐으나, 증가율은 둔화된 것으로 나타났다.
+   (연합뉴스 · 12/03 06:00)
+5. (고용) 충북 고용률 하락 원인
+   → 충북의 고용률이 4개월 연속 하락하여 10월에 66.7%로 나타났으며, 비경제활동인구가 증가한 것이 주요 원인으로 분석됐다.
+   (연합뉴스 · 12/02 17:33)
+
+[흐름·전망]
+• 외환보유액 증가와 원화 강세는 긍정적인 신호이나 글로벌 경제 변동에 따른 외부 리스크를 지속적으로 주목해야 한다.
+• 물가 상승 압력이 여전히 남아있어 향후 금리 정책 및 인플레이션 대응 전략이 중요해질 것이다.
+• 장애인 고용 증가의 둔화는 기업의 지속 가능한 성장 모델 구축에 대한 새로운 통찰을 제공할 수 있으며, 사회적 책임을 다하는 기업의 중요성이 강조되고 있다.
+• 충북 지역의 고용률 하락 문제는 구조적 원인에 기인하고 있으며, 이를 해결하기 위한 정책적 노력이 필요하다.
+
+📈 해외주식 PART
+🧭 [TSLA] 테슬라, 배터리와 로보택시로 성능 향상 기대
+
+📰 [TSLA] Tesla Holiday Update 2026.44.3.2 Rolls Out With Manual Battery Preconditioning
+   (BASENOR - Tesla Accessories · 12/03 06:07)
+🏷 호재 | 테슬라, 배터리 업데이트 출시 | 신기능 추가로 차량 성능 향상 | 0
+🔗 https://news.google.com/rss/articles/CBMia0FVX3lxTE05bVBUdWttZUozeWdORE94a2k4eU1tQmVNbFMyN1RuUURPSDBSQzRvb2RSd0dRVGtDWGh3OUs0QWZKcUpsbEY2aUViZ3FJNzVCOVhiNUxaQzdZbWZ6eTRTVEFwclJqTlRuRkw4?oc=5
+→ 테슬라가 수동 배터리 사전 가열 기능을 포함한 2026.44.3.2 버전의 홀리데이 업데이트를 출시했습니다. 이 기능은 차량 성능 향상에 기여할 것으로 기대됩니다.
+
+📰 [TSLA] Tesla Expands Austin Robotaxi Zone 56% to 690 Square Miles
+   (BASENOR - Tesla Accessories · 12/03 06:05)
+🏷 호재 | 테슬라, 오스틴 로보택시 구역 확대 | 서비스 확장은 수익성 증가 가능 | 0
+🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3VwUWF6T2Z4akZDalZzZ3l4RTZ2Mk9lZE52TGhqQTVIWnRqWXNCRmVnS1RncktsWlVPZzlhUlAxWmZxdTVjYmNJeDZERXcwZHJMVDBDcGVCNDdiZHpyNmk0TjV1X0FjamllT0Q5cEkzeFpfSmlLUmlqZDItSU5RNTIyYmpXMmtPTUhSVncxSERjZW9hSHln?oc=5
+→ 테슬라가 오스틴 지역의 로보택시 구역을 56% 확대하여 690제곱마일로 늘렸습니다. 이는 자율주행 서비스의 확장을 의미하며, 향후 수익성 강화를 기대할 수 있습니다.
+
+📰 [TSLA] Tesla Robotaxi Crosses 10 Million Autonomous Miles
+   (BASENOR - Tesla Accessories · 12/03 06:04)
+🏷 호재 | 테슬라 로보택시 1000만 마일 돌파 | 자율주행 기술 진전 | 0
+🔗 https://news.google.com/rss/articles/CBMijgFBVV95cUxNaDJ1amhtOGJCQzlXRVRrTXZDU19EZnNFTFNpWFNtcE84VnJYZGttRVhKVGN6UHdGN3dMa0JNSHpPYkN4c2kxYUtMb2lMODdQdU8zNzJoWmkyWE9BWGJIdXk1WnNOQTd0cEpEbURfY09YV1B0UUVFR0RFYlRkU1NnOGs1dmdwN1BkYWpHZnlR?oc=5
+→ 테슬라 로보택시가 자율주행에서 1000만 마일을 초과한 것으로 보고되었습니다. 이는 테슬라의 자율주행 기술이 진전하고 있음을 나타냅니다.
+
+🧭 [RDW] RDW, 테슬라 FSD 승인 및 군사 드론 기회 증가
+
+📰 [RDW] RDW confirms Tesla FSD 14.3 is the latest version approved in Europe
+   (Pasquale Pillitteri · 12/03 06:18)
+🏷 호재 | RDW, 테슬라 FSD 14.3 승인 | 유럽 내 기술 승인 소식 | 0
+🔗 https://news.google.com/rss/articles/CBMipAFBVV95cUxOMzdPcnctYUM1SWdFeHF4S1dpcmdsUFJ4a21weTJoZnpTN1BNYVYydXNGZGpUSGxtQ1JYamV0ZzZRLVNVZTVZeDRSMEIzQ05DbnZpVDZ4WVVqNDM4TGt5bHdJQW9DakxMeWZvV0hzQ081NXFiNUdXY21IZVNfN29oaVMwd3VSRU5wZGJVWG9SU2kyRXdzRVk1RHRrbXB0cXVBVXR4Ug?oc=5
+→ RDW가 유럽에서 테슬라 FSD 14.3 버전의 승인을 확인했습니다. 이는 RDW의 기술력이 인정받는 긍정적인 소식입니다.
+
+📰 [RDW] Will RDW's Canadian Supplier Status Boost Its Military Drone Business?
+   (Yahoo Finance · 12/02 23:39)
+🏷 호재 | RDW, 캐나다 공급자 자격 확보 | 군사 드론 조달 기회 증가 | 1
+🔗 https://finance.yahoo.com/technology/articles/rdws-canadian-supplier-status-boost-143900163.html?.tsrc=rss
+→ RDW가 캐나다 공급자 자격을 획득하면서 군사 드론 사업 확대에 기여할 것으로 보입니다. 이는 우크라이나에 대한 이미 검증된 플랫폼을 기반으로 한 것입니다.
+
+📰 [RDW] Tesla Begins Rolling Out Assisted Driving v14.3 in Europe After RDW Nod
+   (Electric Vehicles · 12/02 19:18)
+🏷 호재 | 테슬라, RDW 승인 후 운전 보조 출시 | RDW의 기술 인정 및 활용 | 0
+🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1gxTVRfV1ZTaUlxUzEwd1lNQmtxY2RmWWZqd19IbHBOTUZnZG1JTHBNaWs1aTJ2ZG00ZHFEUHVWMXZUakZZbWU3NnlrcC1acGhpVWxmOHQzWFg1YmI5ZFBBTFZlcWw2RlpiOV9qUDlhVW1lbGVPZFc0QUZmZEpFZWZ3QWJXaklMRFVUcnd0cXhINVFWQnBYQ2trLTJVbGF4UElaRUVPckxJM28?oc=5
+→ 테슬라가 RDW의 승인을 받은 후 유럽에서 운전 보조 기능 v14.3을 출시하기 시작했습니다. 이는 RDW의 기술이 테슬라의 발전에 기여하고 있음을 보여줍니다.
+
+🧭 [IREN] 불확실성 증대로 인해 투자 기대치 하향 조정
+
+📰 [IREN] How Trump’s GPU ban could impact Nebius, IREN, other neoclouds
+   (Blockspace Media · 12/03 06:25)
+🏷 악재 | 트럼프의 GPU 금지 조치 영향 | 불확실성 증가로 인한 부정적 영향 | 0
+🔗 https://news.google.com/rss/articles/CBMilgFBVV95cUxQZWdJZmFQcXdaenJ0RUdpMnVwVTJUV2N0QjRDdW4tcm1aUm42YlZBUFVXSlM2Slk1SVJSR1Q5MWtxS0xhRXhyVU9aUnlrRE44ZUhJaDc0TTR6NDMxN1N5VTJxOFBoNVRjaGNEQ0JVVlBDWTh2SUZFYUlLVFFjYnRGRVgxTjlrc0M4ZEVvYk95b1YydzFJLVE?oc=5
+→ 트럼프의 GPU 금지 조치가 IREN 및 기타 네오클라우드 기업에 미칠 영향에 대한 분석 기사가 게재되었습니다. 이로 인해 IREN의 사업 운영에 대한 불확실성이 커질 수 있습니다.
+
+📰 [IREN] NBIS, CRWV, or IREN: The Neocloud Winner May Not Be the One Wall Street Expects
+   (Barchart.com · 12/03 03:37)
+🏷 중립 | IREN, 월가 기대와 다르게 | 기대가 하락했지만 직접 영향 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxNeWh5UFhYR3BBWWFXN045YUJ6XzNJZ1BvU25Nd0dKSFFPRnlCZW5hVklITUJkOUtFbU1rSjE1b190Z21Pc19ETC1LenM4Vm5CaVR2Nm1rVHJucmhqQnRfZkx2MW1VbUhVd2VPMnlyd1VPU0plWVpjSmdHYjJuM0Rpbm4zQU56SXVsbmpYSlRIRmpHV1hjcV83SFdObEp2MDllOXhLeW9NaEg1Z010MHNaOWpMbUJvZU0zOEpJRQ?oc=5
+→ IREN에 대한 시장의 기대가 다소 낮아지고 있는 것으로 보입니다. 이러한 시장 전망이 주가에 미치는 영향은 불확실합니다.
+
+📰 [IREN] IREN stock gets a tough reality check from Wall Street
+   (Yahoo Finance · 12/03 01:57)
+🏷 악재 | IREN, 투자자 꿈꿔놓고 | 수익 기대치 하향 조정 | 1
+🔗 https://finance.yahoo.com/markets/stocks/articles/iren-stock-gets-tough-reality-165742524.html?.tsrc=rss
+→ 분석가가 IREN의 Microsoft 데이터 센터 프로젝트 지연으로 인해 수익 기대치를 하향 조정했습니다. 그러나 투자의견은 '매수'를 유지하고 있어 희망적인 신호로 보입니다.
+
+🧭 [RKLB] CFO 주식 매각으로 신뢰 하락 우려 커져
+
+📰 [RKLB] Form 4 Rocket Lab Corp: Adam C. Spice (CFO) For: 1 December
+   (Investing.com Canada · 12/03 06:29)
+🏷 중립 | Rocket Lab CFO 관련 공시 | 관리자 거래 정보 제공 | 0
+🔗 https://news.google.com/rss/articles/CBMitgFBVV95cUxPMkZWZTB2ZVBjSmNoREk0dktWOU44VWFXdVhKUG5rY0ZxSDNKUVczUVVXVm5FeUdNN3Bsck1DeGVHWml5THlDVWJkRzYtcG9oMnRzekpJR0VwcG5lcG5tamdoc0tNUENld0x2S3hqeWxDUHdmMTN5NzFIamlraDdoOTRpdTl2TTdXUE41U1l3bVFlWDhSZks0eXZ3S2dpRVNnd2FsdGNfN3JCQTEzaUx0dGxDZ3pqdw?oc=5
+→ Rocket Lab의 CFO인 아담 스파이스가 12월 1일자 Form 4를 제출했습니다. 해당 공시는 관리자 주식 거래와 관련된 정보를 포함하고 있습니다.
+
+📰 [RKLB] Rocket Lab CFO Adam Spice sells $8.09M in company stock
+   (Investing.com Canada · 12/03 06:24)
+🏷 악재 | 로켓랩 CFO 주식 8백만 달러 매각 | 경영진 이탈 우려 | 0
+🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxOTElrdVZkNUpPdEFtdFRwcUx6TEh2UEdhQm9RX2VfRjEtOWlNV2Q5aEJwMjEteWoxYWJEVEV2T2dRQTZtY0JtY3NaZ3h1b3ZRd0hHRzNWMnc0V0pscGp1WjBtZzAyNVFnZTNRcXo3c1N1VDZOcVFJSFFGcEdSTkJ1NmpRbUdKTDBpTHBuWkJUZFhkc0xIbTFIN1JXMEpKZWxITnFBVnNiS3hxd2JiTkZQM1AzMzk?oc=5
+→ 로켓랩의 CFO 아담 스파이스가 809만 달러 상당의 주식을 매각했습니다. 이 소식은 투자자들 사이에서 경영진 이탈 우려를 불러일으킬 수 있습니다.
+
+📰 [RKLB] At $1.09 a share, Rocket Lab (RKLB) CFO Adam Spice exercised options. He also sold shares under a trading plan.
+   (Stock Titan · 12/03 06:07)
+🏷 악재 | RKLB CFO 주식 매도 소식 | 경영진 주식 매도는 신뢰도 하락 | 0
+🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxOVEkxRmpyYTMxaG5NRkhjTTJ6MFNaUC04bG0tTzRDa0pqRko2OVdlclZlSnJSZjJyOHBWV19DUEFxbUV4bUZpWWp0c2EwTXBQaFdfNjhSMGdTRjJUV19iX1NfMG9ndE5PelhELVZxdmcyblpsZV9lVVdyNFA0MWVDdGJITlB1UzJhZjBuX1NXeDlLbTZLOVl2NVRZR2lqamQ2SXUtbjFrSHF5bWR5ckE?oc=5
+→ Rocket Lab CFO 아담 스파이스가 옵션을 행사하고 주식을 매도했다는 소식이 전해졌다. 이 같은 움직임은 투자자들에게 불안 요소로 작용할 수 있다.
+
+🧭 [COHR] COHR, AI 옵틱스 기대감으로 긍정적 흐름 지속
+
+📰 [COHR] Coherent (COHR) Could Be 29% Undervalued On Its AI Optics Narrative
+   (Simply Wall St · 12/03 05:13)
+🏷 호재 | COHR, AI 옵틱스 가치 undervalued | AI 옵틱스 기대감 호재 | 0
+🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3R5Vms0QXAybVhJbXU3MkJFeDF2SnlGLTlZYXIxVVRsUlk3dW00VGdzamhoaVdqQ1RrYThuUm1vYXJ0M1FHRjZWRjQ5ZUpBR2dzZWw5OWF5a2VCT0lIQTZKZzMxMDVlc195R0dmaWVnTlQ5ZHNnWW54MVk4dkJEWlQ3U2hQbmNjY25BMS15clNoS2tFaUIxVl9qNGJZOUlYZnlkbDdkMzRZaG5MUHhwMXBwaF9lWnhDektpM0d30gHDAUFVX3lxTE5SVHVpNU5mUEd5SzRWcnlrWUpBblBqamdxVHoxRU8xQm85eFFHZzV0Q1JkVjl6akhJM0EzN1Fuc2F1eXlZM0pFZ21pVUwxazR5WnRnVXVZZlRHRk40bmFGUmFGVVNBeTJ0YVlwWDN0VERNNFp6SlRHc2FPSjdLcHVRSXBGUTBzVkthNDRadS1DMFBiVXU4MmtZNDU4OTE4Q3NZZXdtMFVZNmVzZFJaQWVxclV6WXRFbkZsV3VBQ2dWM0FIWQ?oc=5
+→ COHR가 AI 옵틱스에 대한 기대감으로 29% undervalued하다는 분석이 나왔습니다. 이는 투자자들에게 긍정적인 신호로 해석될 수 있습니다.
+
+📰 [COHR] Quantum Model Shows Driven Superconducting Circuit Prepares Nearly Coherent Mechanical States
+   (Bioengineer.org · 12/03 04:25)
+🏷 호재 | 퀀텀 모델, 초전도 회로 연구 | 기술 발전 및 연구 진전 | 0
+🔗 https://news.google.com/rss/articles/CBMiugFBVV95cUxQS1R5eXZ3Vy1ua2JDMW1mYklqR3hKY2FYWjBYX29mTjJ5SHZLQVF4OUd3cFU2cmRWZE12UlBkWGcwWnZwSFZJdEV4d0lvdmZCUFlIT0xhM1RDN2VfY2NaMDloOVpJaGJyYktPbGVPdEo2Y0xiUGdsQ3hVdk1odzV1bmlmZjR5cmkzSDZRellvNXotcVVybHQ2RG5mZW5feFNiRmtfNy1wR0N5TENlTl8yZlFtSVBLZjFqZ3c?oc=5
+→ 새로운 퀀텀 모델이 초전도 회로의 거의 일관된 기계 상태를 준비하는 데 기여할 수 있다고 발표했습니다. 이는 COHR의 광학 기술 발전에 긍정적인 영향을 미칠 수 있습니다.
+
+📰 [COHR] A $52 million director buy at Coherent, and why I'm still waiting on the price
+   (Quantisnow · 12/03 02:32)
+🏷 호재 | COHR 임원 5200만 달러 매입 | 대량 매입으로 신뢰도 증가 | 0
+🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxNeEhiX3VadWh1c2ptREtJdUh2V0FKNTRGSW1lZ1Z4Qnh3aFhYUy1IQ0lHVFpQMUFPQ2toSFJMRHJULVZQMnVVVUZ4eHRZMlVJYWpPNmF6U2FVeVYxWnBqdTVEb2hEWTl2RWFKUFBHeEpLWnB2dnpkVURhcURSbWFFVU53R3M5SS1GSFZYS3A2R0VFMzZrdjY5S0ZQZ3I4VEx2LXJpR0w5akVKTDNpUEE?oc=5
+→ COHR의 이사 한명이 5200만 달러 규모의 주식을 매입했습니다. 이는 회사에 대한 신뢰를 나타내는 긍정적인 신호로 해석될 수 있습니다.
+
+🧭 [AAOI] AAOI 주가 하락 불확실성 증가 중
+
+📰 [AAOI] Applied Optoelectronics (NASDAQ:AAOI) Shares Gap Down - What's Next?
+   (MarketBeat · 12/03 01:43)
+🏷 중립 | AAOI 주가 하락 원인은? | 주가 하락 원인 명시 안됨 | 0
+🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxPOC1EejM4bmVhSTVHczNsTEZEeDhoQmJhRnBsbzEyQm94YTRGYmlGa1NPLXNmTHpvRlZ1WFcxNkpkQmdseldROGIyZUNpanMtUUVHcjZ4SFNDZ05lZUhhWkRsZThfWTRXdkxPZDVyWDNmZGg4UUcyejJkd2hnV0tiUFE5NzhLY2Y5S3V2T00xdk8yTFhZZ0ZmMGF5VE9GM2lWcS1IalZiZnlOR2t4WU5RdGREN2d1WjFyTzdPcTNWbw?oc=5
+→ AAOI의 주가가 하락세를 보이며 투자자들의 우려가 커지고 있다. 향후 전망에 대한 불확실성이 존재하므로 주의가 필요하다.
+
+📰 [AAOI] Applied Optoelectronics Falls 6% as Marvell’s Report Hits Optics and Networking Stocks; Coherent Drops 3%, Lumentum Slides 2%
+   (Yahoo Finance · 12/03 00:53)
+🏷 악재 | AAOI 주가 하락 원인 보도 | 주가 하락 및 불확실성 증가 | 1
+🔗 https://247wallst.com/investing/2026/12/02/applied-optoelectronics-falls-6-as-marvells-report-hits-optics-and-networking-stocks-coherent-drops-3-lumentum-slides-2/?.tsrc=rss
+→ Marvell의 긍정적인 실적 전망에도 불구하고 오프틱스 및 네트워킹 주식이 하락하고 있으며, AAOI도 영향을 받아 6% 하락했습니다. 시장에서는 미국 증시에 대한 불안감이 커지고 있습니다.
+
+📰 [AAOI] How Marvell’s Merger Plan Is Rattling AI Chip and Networking Stocks
+   (Yahoo Finance · 12/03 00:15)
+🏷 악재 | Marvell 합병 계획이 AAOI에 미치는 영향 | Marvell 실적 발표로 주가 하락 | 1
+🔗 https://finance.yahoo.com/m/089125ae-5a7f-33a6-91ad-ff1ac8881866/how-marvell%E2%80%99s-merger-plan-is.html?.tsrc=rss
+→ Marvell의 실적 발표가 네트워킹 분야에 긴장을 일으키며 AAOI의 주가에 부정적인 영향을 미치고 있습니다. AAOI 주가는 Astera Labs와 Coherent와 함께 하락하고 있습니다.
+
+
+🪙 코인 PART
+🧭 [BTC-USD] 비트코인 보유자에 긍정적 기대감 형성
+
+📰 [BTC-USD] Warren Buffett's Top 5 Lessons for Bitcoin Holders
+   (Cryptonews.net · 12/03 06:23)
+🏷 호재 | 워런 버핏의 BTC 보유자 조언 | 투자 철학이 긍정적 영향 | 0
+🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEY3haSUllT1Q0UnlzZnV5azg3c2FkSEhlSVl5bkctei1VeXR0ZFFPUEZoRjVFa2tmVWFuS2NiN3lDaEVCUXdyMDBvQXk0Ykw4YVQ2ck91MWE?oc=5
+→ 워런 버핏이 비트코인 보유자를 위한 다섯 가지 조언을 제시했습니다. 그의 투자 철학은 장기적인 관점을 중요시하며, 신뢰할 수 있는 자산으로 비트코인을 바라보는 시각을 강조합니다.
+
+📰 [BTC-USD] Bitcoin could attract unprecedented retirement inflows through 401(k) plans, says Bitcoin IRA co-founder
+   (Cryptonews.net · 12/03 06:23)
+🏷 호재 | 비트코인, 퇴직연금 유입 기대 | 퇴직연금 유입 기대감 | 0
+🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ubjRFR1JRWXoyeUhjdFJvZ2J0ODd5anRYckFnRlZ2WnpjV3FsSXVpaDIzWDh1RjdCM05DVGRjWm1xTFRJRDdUdGJ1RTV5TThkbEprU3JKeTk?oc=5
+→ 비트코인 IRA 공동 설립자가 비트코인이 401(k) 계획을 통해 전례 없는 퇴직연금 유입을 촉진할 수 있다고 언급했습니다. 이는 BTC-USD 보유자에게 긍정적인 신호로 작용할 수 있습니다.
+
+📰 [BTC-USD] The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say
+   (Yahoo Finance · 12/03 06:16)
+🏷 중립 | 비트코인 ETF 대규모 유출 분석 | 기계적 디레버리징 영향 | 1
+🔗 https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts?.tsrc=rss
+→ 전문가들은 최근 비트코인 ETF의 대규모 유출이 헤지 펀드의 기계적 디레버리징 때문이라고 분석하고 있습니다. 이는 비트코인에 대한 베어리시 베팅이 아님을 시사합니다.
+
+🧭 [ETH-USD] 이더리움 보안 점검 기대와 주요 보유 매각 우려 혼재
+
+📰 [ETH-USD] Ethereum Price Forecast: Is ETH near a bottom after 40% decline?
+   (FXStreet · 12/03 05:59)
+🏷 제외 | ETH, 40% 하락 후 바닥인가? | 가격 전망에 대한 의견 공개 | 0
+🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxQdUZpbWRocVNFeVdBWDg5UGNHZVpReDc3cWpXUnZma2NxUnJsc2x2ODFTT0NtZGNFUXR0TWVUOTZHQjBnZG1vZTQ0cDZFQTFSa0RTM1ZpZTBXSkxGeTl2VE9yanRVaVdPU1paRkxZQjVhLUNBMnhHaHRSX0NVMzNURG9maEJZU21qQkItSHAzYVdrc3BuSzU1c1hNS0F4VlJQUGhHNElEY0xLM2R3ZzlQSXNXRHltcHMwYmF1aXJ3?oc=5
+→ ETH 가격이 40% 하락한 후 바닥을 다지고 있는지에 대한 분석이 진행 중입니다. 이 기사는 시장의 변동성과 관련된 전망을 제공합니다.
+
+📰 [ETH-USD] Ethereum Developers Propose New Lighthouse Security Checks Amid Network Validation Concerns
+   (Cryptonews.net · 12/03 05:58)
+🏷 호재 | 이더리움 보안 점검 제안 | 네트워크 안정성 향상 기대 | 1
+🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEWFdfVkhYeGROb2t0N0RJTkVzODNIQnJCcTZ2RXZQeERMdFc2dWpOdl9sekZaSEZCaDNENHVxdENHVnJkdnhkcDY4RFVMTE1mLVZ4SURYaWpIdw?oc=5
+→ 이더리움 개발자들이 네트워크 검증 문제를 해결하기 위해 새로운 라이트하우스 보안 점검을 제안했습니다. 이는 네트워크 안정성을 높이고 보안을 강화하는 데 기여할 것으로 기대됩니다.
+
+📰 [ETH-USD] Ethereum Treasury Firm Sells 97% of Its Holding After Just 18 Months
+   (Yahoo Finance · 12/03 05:58)
+🏷 악재 | 이더리움 재무 회사, 97% 매각 | 주요 보유 매각으로 인한 불안정 | 2
+🔗 https://beincrypto.com/gamesquare-sells-97-percent-ethereum-holdings/?.tsrc=rss
+→ GameSquare가 18개월 만에 이더리움 보유량의 97%를 매각했습니다. 이는 ETH 재무 회사들이 매각하는 이유에 대한 논의를 불러일으킬 수 있습니다.
+
+🧭 [SOL-USD] 솔라나 긍정적 신호와 확장성 기대감 증가
+
+📰 [SOL-USD] Solana Stock Token Wallets Jump 25x to 2.2M, xStocks Volume Hits $11B
+   (Cryptonews.net · 12/03 05:12)
+🏷 호재 | 솔라나 지갑 25배 증가, 긍정적인 신호 | 지갑 증가와 거래량 상승 | 0
+🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MRnZpVEY0SkNwVUpNRlFmN0ZzYTdOMHhYSGZYMUE4VXBQQ0RmR3BpWEZaMzFFcTJ5UXJkNGxfaVlPM2NQUTNUbGZaVHc4WUY4QkN4bTBra0pWUQ?oc=5
+→ 솔라나 스톡 토큰 지갑 수가 25배 증가하여 220만 개에 도달했습니다. 또한, xStocks 거래량이 110억 달러에 달하며 시장의 관심이 높아지고 있습니다.
+
+📰 [SOL-USD] Solana hosts 251 tokenized stocks worth at least $100,000 each
+   (Yahoo Finance · 12/03 05:00)
+🏷 호재 | 솔라나 251개 토큰화 주식 보유 | 주식 다양화로 플랫폼 확장 | 0
+🔗 https://www.thestreet.com/crypto/markets/solana-hosts-251-tokenized-stocks-worth-at-least-100000-each?.tsrc=rss
+→ 솔라나에서 현재 251개의 토큰화 주식이 각각 최소 10만 달러의 가치로 거래되고 있습니다. 특히, 엔비디아의 토큰이 가장 많은 보유자를 기록하고 있습니다.
+
+📰 [SOL-USD] Solana Meme Coin Warren Briefly Tops $3M Market Cap After Buffett’s Death
+   (Cryptonews.net · 12/03 04:13)
+🏷 호재 | 솔라나 밈코인, 버핏 사망 후 상승 | 밈코인 관심 증가로 인한 수혜 | 1
+🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CMzlmQl9kNmdBeDdDNUdHVEJPcDNfODhoNEdPclNrLVJFMjU5dXM1Y0tWejRfUkJlS0g5V3JPQkQwb3BmWnoxS1U4M0Eycy1EUDJ4SmthWldwdw?oc=5
+→ 버핏 사망 소식에 솔라나 기반의 밈코인 워렌이 300만 달러의 시가총액을 기록했습니다. 이는 솔라나 생태계에 긍정적인 관심을 불러일으킬 가능성이 있습니다.
+
+🧭 [BMNR] BMNR, 기관 투자 신호와 손실 우려 혼재
+
+📰 [BMNR] Bitmine's Tom Lee Buys 6,944 BMNR Shares, First Open-Market Purchase Since July 2025
+   (Cryptonews.net · 12/03 04:58)
+🏷 호재 | 톰 리, BMNR 주식 매입 소식 | 기관 투자자의 매입 신호 | 0
+🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBdlNKZDBBQl9ZUDFEV0wwOHgtYnptRHBQcTV3WnZsM0tVeV9nZW10Tk9CLXJDZFhsbUZnT09keWlEWVlDaVN6LWhON3VJUGE0MXZWb1h5Yi0?oc=5
+→ 톰 리가 6,944주 BMNR를 공개시장서 매입했습니다. 이는 2025년 7월 이후 첫 번째 매입으로, BMNR 보유자에게 긍정적인 신호로 해석될 수 있습니다.
+
+📰 [BMNR] Bitmine Immersion Technologies (NASDAQ: BMNR) Adds ETH Holdings But Loses $200 Million In A Week As Ether Price Slides
+   (Foreign Policy Journal · 12/03 04:33)
+🏷 악재 | BMNR, ETH 보유 증가에도 손실 | 손실 확대와 이더 가격 하락 | 0
+🔗 https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ1V1OGE1RWd5enRKckNubEdoWFZMOFRyVFItdU52X01Eb0RwWE5VY3NEMWJJSm1TWjN3MDEwNGg3X2JTMmpseEpzTHJMeGpEcnV5cU1mdjJpOENqbGFlS05CWlliaU1iQmJUUnplMW5vMEtEQlJhT2JoVk1IZ3dKUk1neV9ZRzdieVVkUExOeHRUOFo5WEREUFdYUU5kTjZEZ0YzRHpVRVdlRjlGNW1sTndxY3RCYjR1d3FzSGFtRVBPYkdSblNnNnh0bVN5TVg3d1AwMU5lb1hmSm14MUsyVGtrbmhkVDRZaVNKZk5pUXFwRmE5Z0E?oc=5
+→ BMNR이 이더리움(ETH) 보유를 늘렸지만, 지난 주 동안 2억 달러의 손실을 입었습니다. 이더 가격 하락이 주요 원인으로 작용하며 투자자들의 우려가 커지고 있습니다.
+
+📰 [BMNR] Tom Lee Buys $99K in Bitmine Shares as BMNR Stock Nears Yearly Lows
+   (Yahoo Finance · 12/03 01:59)
+🏷 호재 | 톰 리, BMNR 주식 99,000달러 매입 | 투자 신뢰를 보여줌 | 1
+🔗 https://www.cryptoprowl.com/releases/tom-lee-buys-99k-in-bitmine-shares-as-bmnr-stock-nears-yearly-lows-8178?.tsrc=rss
+→ 톰 리가 BMNR 주식에 99,000달러를 투자했습니다. 이는 회사에 대한 신뢰를 나타내며, 보유자들에게 긍정적인 신호로 해석될 수 있습니다.
+
+
+🌐 코인시장 PART
+
+[오늘 한눈에]
+현재 비트코인 가격이 6만 달러 아래로 하락하며 시장에 우려가 커지고 있다. 또한, 스테이블코인 관련 규제 논의가 활발히 진행되고 있다.
+
+[핵심 뉴스]
+1. (시세) 비트코인, 6만 달러 아래로 하락
+   → 비트코인 가격이 6만 달러 아래로 떨어지며 시장에 극심한 불안이 감돌고 있다.
+   (Decrypt · 12/03 02:06)
+2. (규제) 미국 스테이블코인 규제, GENIUS 법안 마감일 앞둬
+   → 미국에서 스테이블코인 규제를 위한 GENIUS 법안이 2027년 마감일을 앞두고 조속한 제정이 요구되고 있다.
+   (FF News · 12/03 06:14)
+3. (기타) 이더리움 재무 회사, 18개월 만에 97% 보유분 매각
+   → 이더리움 관련 재무 회사가 18개월 만에 보유하고 있던 97%의 자산을 매각했다.
+   (Yahoo Finance · 12/03 05:58)
+4. (규제) 코인베이스, 스테이블코인 보상 사건을 연준에 제소
+   → 코인베이스가 스테이블코인 보상 관련 사건을 연방준비제도(Fed)에 제소하며 규제 환경에 대한 논쟁이 이어지고 있다.
+   (TradingView · 12/03 05:18)
+5. (ETF) 비트코인 ETF, 대규모 유출에도 그 중요성 여전해
+   → 분석가들은 최근 비트코인 ETF의 대규모 유출에도 불구하고, ETF의 중요성과 성장 가능성은 여전히 상당하다고 평가하고 있다.
+   (Decrypt · 12/03 06:16)
+
+[흐름·전망]
+• 비트코인 가격 하락이 이어짐에 따라 투자자들의 심리가 위축될 가능성이 있다.
+• 스테이블코인 규제 논의는 향후 시장 안정성에 중요한 영향을 미칠 것으로 보인다.
+• ETF 시장의 변동성을 감안할 때, 향후 기관투자자의 결정이 시장에 미치는 영향에 주목해야 한다.
+
+📊 공포탐욕지수
+  - CNN 기준: 32 (Fear)
+  - 크립토 기준: 12 (Extreme Fear)
+
+
+🏘️ 부동산 PART
+
+[오늘의 부동산 한눈에]
+오늘 한국 부동산 시장은 정비사업과 부동산 세제 개편의 영향으로 변화의 흐름을 보이고 있으며, 전반적으로 부동산 가격 안정과 공급 확대에 대한 노력이 강화되고 있다.
+
+[핵심 뉴스]
+1. (재건축) 서울시, 정비사업 앞당긴 자치구·조합 선정…송파구 최우수
+   → 서울시는 정비사업 자치구 종합평가에서 송파구를 최우수 자치구로 선정하고, 2031년까지 31만호 착공 추진 계획을 밝혔다.
+   (연합뉴스 · 12/03 06:00)
+2. (정책) 미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과
+   → 2026년부터 종합부동산세의 부담이 증가할 것으로 예상되는 가운데, 신규 납세자와 세금 부담이 모두 상승할 전망이다.
+   (매일경제 · 12/03 05:30)
+3. (기타) 안 팔리는 세 낀 집, 공공임대로 돌린다…무주택자에 최장 20년
+   → 정부가 공공임대 추진 방안을 발표하며, 세입자가 거주 중인 주택을 공공이 매입하여 무주택자에게 장기 임대할 계획을 밝혔다.
+   (매일경제 · 12/02 17:59)
+4. (매매) 지방 미분양 다시 5만 가구 넘어
+   → 전국 미분양 주택이 6만 가구 이상으로 저조한 청약 경쟁률과 높은 분양가로 인해 지방에서의 미분양이 다시 증가세를 보이고 있다.
+   (매일경제 · 12/02 15:28)
+5. (금리) 금리 인상에도 10억 이하 매수세 증가할까?
+   → 금리 인상에도 불구하고 10억원 이하 아파트의 거래량이 증가하며 투자 수요가 계속되고 있다는 긍정적인 신호가 보이고 있다.
+   (매일경제 · 12/02 14:46)
+6. (기타) 정부, ‘집값 띄우기’ 의심 거래 정조준
+   → 정부는 집값 띄우기를 방지하기 위해 미등기 아파트 거래 1518건을 전수 조사하고, 위법 확인 시 과태료를 부과할 예정이다.
+   (매일경제 · 12/02 14:09)
+
+[흐름·전망]
+• 정비사업의 성과가 곧바로 부동산 시장에 긍정적 영향을 미칠 것으로 보이며, 신속한 인허가가 공급 측면에서 중요하게 작용할 것이다.
+• 종부세 부담이 증가할 것으로 예상되는 2026년에는 매물 거래가 위축될 가능성도 있으니 시장의 반응을 주의 깊게 살펴봐야 한다.
+• 정기적으로 임대 공급이 늘어나면 전세 가격 안정화에 기여할 수 있지만, 실제 수요와 공급의 매칭이 중요할 것이다.
+• 지방 미분양 문제는 지속적인 공급 과잉의 원인이 될 수 있으므로, 이에 대한 정책적 대응이 필요할 것이다.
+
+💬 트럼프 PART
+
+[오늘 한눈에]
+트럼프는 미국의 군사 예산 요청과 외교적 문제에 대해 언급하며, 중국의 군사 지출 증가에 대한 우려를 표명했다. 동시에, 미국 내 경제적 성장과 일자리 창출을 강조했다.
+
+[주요 발언]
+1. (외교) 트럼프는 중국이 4조 달러를 군사에 지출하고 있다며, 미국 군부가 요청한 1.5조 달러의 예산을 승인이 반드시 필요하다고 주장했다.
+   (Truth Social · 12/03 00:30)
+2. (경제) 트럼프는 관세 덕분에 미국으로 유입되는 자금이 역사상 가장 많아지고 있으며, 외국 기업들이 미국 내에서 공장을 세우고 있다고 언급했다.
+   (Truth Social · 12/02 13:51)
+3. (기타) 트럼프는 오렌지 카운티가 항공기 이름에서 존 웨인을 제거한 것에 대해 연방 정부가 강력히 반대하고 있다고 말했다.
+   (Truth Social · 12/02 08:17)
+4. (기타) 그는 미국의 양당이 2026년 미국 가격 적정성과 일자리 법안을 통과시킨 것을 칭찬하며, 이는 투자와 고급 일자리를 창출할 것이라고 강조했다.
+
+[흐름·전망]
+• 트럼프의 군사 예산 요청이 향후 의회 논의에서 중요한 이슈가 될 가능성이 있다.
+• 관세 효과로 미국 내 제조업 및 일자리 증가가 지속될지 주목할 필요가 있다.
+• 트럼프의 외교적 발언이 향후 미국과 중국 간의 관계에 미칠 영향에 대해 지켜봐야 한다.
+
+※ 트럼프 본인의 소셜미디어 발언으로, 사실 여부는 별도 확인이 필요합니다.
