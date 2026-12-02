@@ -109,7 +109,7 @@
     }
    ],
    "target": {
-    "price": "$152.12",
+    "price": "$152.68",
     "mean": "$239.11",
     "range": "$130~$369",
     "upside": "+57%",
@@ -163,9 +163,9 @@
    "cur": {
     "period": "26.12",
     "eps": "$4.85",
-    "eps_range": "$4.82~$4.97",
-    "rev": "$96.7B",
-    "growth": "+17.27%",
+    "eps_range": "$4.78~$4.97",
+    "rev": "$96.68B",
+    "growth": "+17.22%",
     "growth_pos": true
    },
    "rev": {
@@ -177,7 +177,7 @@
     "eps": "$4.94",
     "eps_range": "$4.82~$5.19",
     "rev": "$99.27B",
-    "growth": "+15.62%",
+    "growth": "+15.71%",
     "growth_pos": true
    },
    "quarters": [
@@ -222,7 +222,7 @@
      "label": "2026 4Q",
      "reported": false,
      "eps_est": "$4.85",
-     "rev": "$96.7B",
+     "rev": "$96.68B",
      "date": "2027-01-28"
     },
     {
@@ -234,7 +234,7 @@
     }
    ],
    "target": {
-    "price": "$474.69",
+    "price": "$474.28",
     "mean": "$636.18",
     "range": "$440~$870",
     "upside": "+34%",
@@ -359,7 +359,7 @@
     }
    ],
    "target": {
-    "price": "$351.70",
+    "price": "$351.14",
     "mean": "$347.36",
     "range": "$250~$425",
     "upside": "-1%",
@@ -484,7 +484,7 @@
     }
    ],
    "target": {
-    "price": "$293.71",
+    "price": "$293.36",
     "mean": "$394.33",
     "range": "$300~$500",
     "upside": "+34%",
@@ -609,10 +609,10 @@
     }
    ],
    "target": {
-    "price": "$262.43",
+    "price": "$262.07",
     "mean": "$326.50",
     "range": "$230~$405",
-    "upside": "+24%",
+    "upside": "+25%",
     "upside_pos": true
    },
    "rec": {
@@ -734,10 +734,10 @@
     }
    ],
    "target": {
-    "price": "$646.95",
+    "price": "$645.38",
     "mean": "$844.26",
     "range": "$685~$1,050",
-    "upside": "+30%",
+    "upside": "+31%",
     "upside_pos": true
    },
    "rec": {
@@ -859,11 +859,11 @@
     }
    ],
    "target": {
-    "price": "$423.52",
+    "price": "$425.00",
     "mean": "$421.98",
     "range": "$128~$600",
-    "upside": "+0%",
-    "upside_pos": true
+    "upside": "-1%",
+    "upside_pos": false
    },
    "rec": {
     "label": "매수",
@@ -971,7 +971,7 @@
     }
    ],
    "target": {
-    "price": "$15.07",
+    "price": "$15.06",
     "mean": "$26.15",
     "range": "$18~$40",
     "upside": "+74%",
@@ -1096,7 +1096,7 @@
     }
    ],
    "target": {
-    "price": "$7.01",
+    "price": "$7.03",
     "mean": "$11.60",
     "range": "$5~$15",
     "upside": "+65%",
@@ -1116,7 +1116,7 @@
   "name": "아이렌",
   "date": "2027-02-05",
   "ts": 1801774800,
-  "est": false,
+  "est": true,
   "detail": {
    "prev": {
     "period": "26.09",
@@ -1221,10 +1221,10 @@
     }
    ],
    "target": {
-    "price": "$16.48",
+    "price": "$16.28",
     "mean": "$52.00",
     "range": "$23~$80",
-    "upside": "+216%",
+    "upside": "+219%",
     "upside_pos": true
    },
    "rec": {
@@ -1346,10 +1346,10 @@
     }
    ],
    "target": {
-    "price": "$183.65",
+    "price": "$182.68",
     "mean": "$223.06",
     "range": "$80~$274",
-    "upside": "+21%",
+    "upside": "+22%",
     "upside_pos": true
    },
    "rec": {
@@ -1450,10 +1450,10 @@
     }
    ],
    "target": {
-    "price": "$58.10",
+    "price": "$58.68",
     "mean": "$90.32",
     "range": "$40~$127",
-    "upside": "+55%",
+    "upside": "+54%",
     "upside_pos": true
    },
    "rec": {
