@@ -44,7 +44,7 @@
     "growth_pos": true
    },
    "rev": {
-    "up": 0,
+    "up": 5,
     "down": 1
    },
    "next": {
@@ -1116,7 +1116,7 @@
   "name": "아이렌",
   "date": "2027-02-05",
   "ts": 1801774800,
-  "est": true,
+  "est": false,
   "detail": {
    "prev": {
     "period": "26.09",
@@ -1387,6 +1387,11 @@
      "pos": true
     },
     {
+     "fmt": "-4.34%",
+     "v": -4.34,
+     "pos": false
+    },
+    {
      "fmt": "-80.59%",
      "v": -80.59,
      "pos": false
@@ -1394,22 +1399,22 @@
    ],
    "cur": {
     "period": "26.12",
-    "eps": "-",
-    "eps_range": "",
+    "eps": "$-0.03",
+    "eps_range": "$-0.07~$0.03",
     "rev": "$282.67M",
-    "growth": "+70.61%",
+    "growth": "+134.66%",
     "growth_pos": true
    },
    "rev": {
-    "up": null,
-    "down": null
+    "up": 8,
+    "down": 0
    },
    "next": {
-    "period": "26.12",
-    "eps": "$-0.03",
-    "eps_range": "$-0.07~$0.03",
+    "period": "27.03",
+    "eps": "$-0.04",
+    "eps_range": "$-0.07~$-0.01",
     "rev": "$284.38M",
-    "growth": "+134.66%",
+    "growth": "+154.69%",
     "growth_pos": true
    },
    "quarters": [
@@ -1432,6 +1437,15 @@
      "surprise_pos": true
     },
     {
+     "cq": "2026-2",
+     "label": "2026 2Q",
+     "reported": true,
+     "eps_act": "$-0.08",
+     "eps_est": "$-0.08",
+     "surprise": "-4.34%",
+     "surprise_pos": false
+    },
+    {
      "cq": "2026-3",
      "label": "2026 3Q",
      "reported": true,
@@ -1444,9 +1458,16 @@
      "cq": "2026-4",
      "label": "2026 4Q",
      "reported": false,
-     "eps_est": "-",
+     "eps_est": "$-0.03",
      "rev": "$282.67M",
      "date": "2027-02-26"
+    },
+    {
+     "cq": "2027-1",
+     "label": "2027 1Q",
+     "reported": false,
+     "eps_est": "$-0.04",
+     "rev": "$284.38M"
     }
    ],
    "target": {
