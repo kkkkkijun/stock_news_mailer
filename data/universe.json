@@ -1,811 +1,811 @@
 {
- "asof": "Dec 3, 2026 10:10 AM",
+ "asof": "Dec 3, 2026",
  "rows": [
   {
    "t": "AAPL",
    "name": "Apple",
-   "px": 346.045,
-   "mcap_nq": 5016945.19186,
+   "px": 346.55,
+   "mcap_nq": 5039252.09123,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "AMAT",
    "name": "Applied Materials",
-   "px": 336.92,
-   "mcap_nq": 264529.835675,
+   "px": 345.3,
+   "mcap_nq": 273037.200264,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "AMGN",
    "name": "Amgen",
-   "px": 482.37,
-   "mcap_nq": 261985.071067,
+   "px": 475.03,
+   "mcap_nq": 258371.782313,
    "sector": "헬스케어",
    "sector_src": "GICS"
   },
   {
    "t": "CMCSA",
    "name": "Comcast Corporation",
-   "px": 24.735,
-   "mcap_nq": 87958.426918,
+   "px": 24.76,
+   "mcap_nq": 88420.057742,
    "sector": "커뮤니케이션",
    "sector_src": "GICS"
   },
   {
    "t": "INTC",
    "name": "Intel Corporation",
-   "px": 61.78,
-   "mcap_nq": 325862.65,
+   "px": 63.0101,
+   "mcap_nq": 335323.35,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "KLAC",
    "name": "KLA Corporation",
-   "px": 151.77,
-   "mcap_nq": 194597.439667,
+   "px": 155.0,
+   "mcap_nq": 201333.755456,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "PCAR",
    "name": "PACCAR",
-   "px": 114.705,
-   "mcap_nq": 59658.318829,
+   "px": 113.11,
+   "mcap_nq": 59563.54787,
    "sector": "산업재",
    "sector_src": "GICS"
   },
   {
    "t": "CTAS",
    "name": "Cintas Corporation",
-   "px": 217.705,
-   "mcap_nq": 86836.352088,
+   "px": 218.39,
+   "mcap_nq": 86745.024817,
    "sector": "산업재",
    "sector_src": "GICS"
   },
   {
    "t": "PAYX",
    "name": "Paychex",
-   "px": 113.525,
-   "mcap_nq": 40311.228763,
+   "px": 115.3,
+   "mcap_nq": 41044.548537,
    "sector": "산업재",
    "sector_src": "GICS"
   },
   {
    "t": "LRCX",
    "name": "Lam Research Corporation",
-   "px": 205.67,
-   "mcap_nq": 252594.86791,
+   "px": 212.7,
+   "mcap_nq": 263650.03126,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "ADSK",
    "name": "Autodesk",
-   "px": 237.715,
-   "mcap_nq": 49518.56,
+   "px": 237.1,
+   "mcap_nq": 49335.52,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "ROST",
    "name": "Ross Stores",
-   "px": 207.2299,
-   "mcap_nq": 66126.79377,
+   "px": 241.27,
+   "mcap_nq": 66056.514086,
    "sector": "경기소비재",
    "sector_src": "GICS"
   },
   {
    "t": "MNST",
    "name": "Monster Beverage Corporation",
-   "px": 43.73,
-   "mcap_nq": 84956.017415,
+   "px": 43.76,
+   "mcap_nq": 85680.296826,
    "sector": "필수소비재",
    "sector_src": "GICS"
   },
   {
    "t": "MSFT",
    "name": "Microsoft Corporation",
-   "px": 467.44,
-   "mcap_nq": 3471040.464578,
+   "px": 467.4,
+   "mcap_nq": 3468552.689403,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "ADBE",
    "name": "Adobe",
-   "px": 217.34,
-   "mcap_nq": 83837.572,
+   "px": 217.9897,
+   "mcap_nq": 84763.868,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "FAST",
    "name": "Fastenal Company",
-   "px": 53.69,
-   "mcap_nq": 61449.467697,
+   "px": 53.62,
+   "mcap_nq": 61518.305787,
    "sector": "산업재",
    "sector_src": "GICS"
   },
   {
    "t": "CSCO",
    "name": "Cisco Systems",
-   "px": 107.94,
-   "mcap_nq": 426770.015918,
+   "px": 109.37,
+   "mcap_nq": 430042.247911,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "REGN",
    "name": "Regeneron Pharmaceuticals",
-   "px": 995.94,
-   "mcap_nq": 102944.585166,
+   "px": 997.8947,
+   "mcap_nq": 103581.306738,
    "sector": "헬스케어",
    "sector_src": "GICS"
   },
   {
    "t": "IDXX",
    "name": "IDEXX Laboratories",
-   "px": 705.61,
-   "mcap_nq": 55861.431542,
+   "px": 716.49,
+   "mcap_nq": 56129.698774,
    "sector": "헬스케어",
    "sector_src": "GICS"
   },
   {
    "t": "VRTX",
    "name": "Vertex Pharmaceuticals Incorporated",
-   "px": 534.7701,
-   "mcap_nq": 135879.713315,
+   "px": 532.0032,
+   "mcap_nq": 135074.7312,
    "sector": "헬스케어",
    "sector_src": "GICS"
   },
   {
    "t": "ODFL",
    "name": "Old Dominion Freight Line",
-   "px": 179.44,
-   "mcap_nq": 37301.460961,
+   "px": 185.43,
+   "mcap_nq": 38199.794864,
    "sector": "산업재",
    "sector_src": "GICS"
   },
   {
    "t": "QCOM",
    "name": "QUALCOMM Incorporated",
-   "px": 165.305,
-   "mcap_nq": 176496.5,
+   "px": 169.02,
+   "mcap_nq": 180840.7,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "GILD",
    "name": "Gilead Sciences",
-   "px": 174.485,
-   "mcap_nq": 214938.27842,
+   "px": 171.8,
+   "mcap_nq": 213065.367113,
    "sector": "헬스케어",
    "sector_src": "GICS"
   },
   {
    "t": "SNPS",
    "name": "Synopsys",
-   "px": 428.2319,
-   "mcap_nq": 81987.906258,
+   "px": 425.78,
+   "mcap_nq": 81621.880264,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "SBUX",
    "name": "Starbucks Corporation",
-   "px": 110.31,
-   "mcap_nq": 125296.99,
+   "px": 109.4,
+   "mcap_nq": 124692.737,
    "sector": "경기소비재",
    "sector_src": "GICS"
   },
   {
    "t": "INTU",
    "name": "Intuit",
-   "px": 267.735,
-   "mcap_nq": 69562.6722,
+   "px": 273.0,
+   "mcap_nq": 71973.12915,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "MCHP",
    "name": "Microchip Technology Incorporated",
-   "px": 64.17,
-   "mcap_nq": 34526.199965,
+   "px": 67.23,
+   "mcap_nq": 36375.907229,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "ORLY",
    "name": "O'Reilly Automotive",
-   "px": 92.51,
-   "mcap_nq": 74029.098056,
+   "px": 90.85,
+   "mcap_nq": 72866.127393,
    "sector": "경기소비재",
    "sector_src": "GICS"
   },
   {
    "t": "COST",
    "name": "Costco Wholesale Corporation",
-   "px": 1103.38,
-   "mcap_nq": 488539.029039,
+   "px": 1095.8132,
+   "mcap_nq": 485439.339243,
    "sector": "필수소비재",
    "sector_src": "GICS"
   },
   {
    "t": "CPRT",
    "name": "Copart (DE)",
-   "px": 28.1355,
-   "mcap_nq": 26221.129743,
+   "px": 27.7999,
+   "mcap_nq": 25734.781284,
    "sector": "산업재",
    "sector_src": "GICS"
   },
   {
    "t": "ASML",
    "name": "ASML Holding N.V. New York Registry Shares",
-   "px": 1349.165,
-   "mcap_nq": 517296.027433,
+   "px": 1375.0,
+   "mcap_nq": 527683.033505,
    "sector": "산업재",
    "sector_src": "SIC 3559 Special Industry Machinery, NEC"
   },
   {
    "t": "TTWO",
    "name": "Take-Two Interactive Software",
-   "px": 231.155,
-   "mcap_nq": 43789.234843,
+   "px": 229.3,
+   "mcap_nq": 42909.33145,
    "sector": "커뮤니케이션",
    "sector_src": "GICS"
   },
   {
    "t": "AMZN",
    "name": "Amazon.com",
-   "px": 256.955,
-   "mcap_nq": 2776597.654215,
+   "px": 259.16,
+   "mcap_nq": 2797791.405294,
    "sector": "경기소비재",
    "sector_src": "GICS"
   },
   {
    "t": "MSTR",
    "name": "Strategy Inc",
-   "px": 71.34,
-   "mcap_nq": 29809.830398,
+   "px": 73.67,
+   "mcap_nq": 29957.612275,
    "sector": "금융",
    "sector_src": "SIC 6199 Finance Services"
   },
   {
    "t": "NVDA",
    "name": "NVIDIA Corporation",
-   "px": 148.035,
-   "mcap_nq": 3564872.0,
+   "px": 150.9,
+   "mcap_nq": 3626327.0,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "BKNG",
    "name": "Booking Holdings",
-   "px": 148.31,
-   "mcap_nq": 109978.541885,
+   "px": 148.01,
+   "mcap_nq": 110008.289935,
    "sector": "경기소비재",
    "sector_src": "GICS"
   },
   {
    "t": "ISRG",
    "name": "Intuitive Surgical",
-   "px": 415.685,
-   "mcap_nq": 144592.027652,
+   "px": 419.0,
+   "mcap_nq": 145250.650716,
    "sector": "헬스케어",
    "sector_src": "GICS"
   },
   {
    "t": "MRVL",
    "name": "Marvell Technology",
-   "px": 161.68,
-   "mcap_nq": 141305.522216,
+   "px": 162.4,
+   "mcap_nq": 141784.136987,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "ADI",
    "name": "Analog Devices",
-   "px": 353.73,
-   "mcap_nq": 169541.296757,
+   "px": 367.3797,
+   "mcap_nq": 176466.496593,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "AEP",
    "name": "American Electric Power Company",
-   "px": 130.925,
-   "mcap_nq": 71224.043964,
+   "px": 130.3,
+   "mcap_nq": 70962.671326,
    "sector": "유틸리티",
    "sector_src": "GICS"
   },
   {
    "t": "AMD",
    "name": "Advanced Micro Devices",
-   "px": 476.13,
-   "mcap_nq": 785690.773569,
+   "px": 492.07,
+   "mcap_nq": 812075.911488,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "ADP",
    "name": "Automatic Data Processing",
-   "px": 312.42,
-   "mcap_nq": 123003.091417,
+   "px": 315.21,
+   "mcap_nq": 124436.068155,
    "sector": "산업재",
    "sector_src": "GICS"
   },
   {
    "t": "CDNS",
    "name": "Cadence Design Systems",
-   "px": 306.355,
-   "mcap_nq": 83658.1571,
+   "px": 306.2,
+   "mcap_nq": 84031.31254,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "CSX",
    "name": "CSX Corporation",
-   "px": 52.16,
-   "mcap_nq": 96529.547267,
+   "px": 52.75,
+   "mcap_nq": 97110.217703,
    "sector": "산업재",
    "sector_src": "GICS"
   },
   {
    "t": "HON",
    "name": "Honeywell International",
-   "px": 235.455,
-   "mcap_nq": 74537.995123,
+   "px": 237.32,
+   "mcap_nq": 75309.176321,
    "sector": "산업재",
    "sector_src": "GICS"
   },
   {
    "t": "MAR",
    "name": "Marriott International",
-   "px": 427.155,
-   "mcap_nq": 109568.120924,
+   "px": 424.05,
+   "mcap_nq": 109156.113888,
    "sector": "경기소비재",
    "sector_src": "GICS"
   },
   {
    "t": "MU",
    "name": "Micron Technology",
-   "px": 746.92,
-   "mcap_nq": 837068.856792,
+   "px": 769.1076,
+   "mcap_nq": 861795.407246,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "XEL",
    "name": "Xcel Energy",
-   "px": 82.375,
-   "mcap_nq": 52867.98891,
+   "px": 82.41,
+   "mcap_nq": 52884.035771,
    "sector": "유틸리티",
    "sector_src": "GICS"
   },
   {
    "t": "EXC",
    "name": "Exelon Corporation",
-   "px": 46.31,
-   "mcap_nq": 47998.508297,
+   "px": 46.29,
+   "mcap_nq": 47843.273794,
    "sector": "유틸리티",
    "sector_src": "GICS"
   },
   {
    "t": "PEP",
    "name": "PepsiCo",
-   "px": 140.41,
-   "mcap_nq": 193411.18381,
+   "px": 139.4,
+   "mcap_nq": 192253.280635,
    "sector": "필수소비재",
    "sector_src": "GICS"
   },
   {
    "t": "ROP",
    "name": "Roper Technologies",
-   "px": 482.99,
-   "mcap_nq": 47845.489214,
+   "px": 483.6,
+   "mcap_nq": 48084.167008,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "TER",
    "name": "Teradyne",
-   "px": 245.1222,
-   "mcap_nq": 38128.786689,
+   "px": 256.83,
+   "mcap_nq": 39807.127762,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "TXN",
    "name": "Texas Instruments Incorporated",
-   "px": 288.985,
-   "mcap_nq": 262775.214198,
+   "px": 296.16,
+   "mcap_nq": 269215.0105,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "WDC",
    "name": "Western Digital Corporation",
-   "px": 328.01,
-   "mcap_nq": 122768.67415,
+   "px": 331.29,
+   "mcap_nq": 123444.327651,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "WMT",
    "name": "Walmart",
-   "px": 125.965,
-   "mcap_nq": 993530.418102,
+   "px": 126.09,
+   "mcap_nq": 997806.391847,
    "sector": "필수소비재",
    "sector_src": "GICS"
   },
   {
    "t": "AXON",
    "name": "Axon Enterprise",
-   "px": 340.375,
-   "mcap_nq": 27897.218477,
+   "px": 361.0,
+   "mcap_nq": 29356.492676,
    "sector": "산업재",
    "sector_src": "GICS"
   },
   {
    "t": "MDLZ",
    "name": "Mondelez International",
-   "px": 66.41,
-   "mcap_nq": 83988.376447,
+   "px": 66.46,
+   "mcap_nq": 84114.960285,
    "sector": "필수소비재",
    "sector_src": "GICS"
   },
   {
    "t": "NFLX",
    "name": "Netflix",
-   "px": 59.235,
-   "mcap_nq": 243032.898569,
+   "px": 59.6023,
+   "mcap_nq": 245394.035963,
    "sector": "커뮤니케이션",
    "sector_src": "GICS"
   },
   {
    "t": "STX",
    "name": "Seagate Technology Holdings PLC",
-   "px": 577.34,
-   "mcap_nq": 130915.257046,
+   "px": 585.75,
+   "mcap_nq": 133549.470772,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "ALNY",
    "name": "Alnylam Pharmaceuticals",
-   "px": 172.2525,
-   "mcap_nq": 22644.825974,
+   "px": 176.94,
+   "mcap_nq": 23702.932825,
    "sector": "헬스케어",
    "sector_src": "SIC 2834 Pharmaceutical Preparations"
   },
   {
    "t": "GOOGL",
    "name": "Alphabet",
-   "px": 289.8599,
-   "mcap_nq": 3563108.55,
+   "px": 291.89,
+   "mcap_nq": 3585149.2332,
    "sector": "커뮤니케이션",
    "sector_src": "GICS"
   },
   {
    "t": "MPWR",
    "name": "Monolithic Power Systems",
-   "px": 1408.385,
-   "mcap_nq": 67987.4688,
+   "px": 1458.0,
+   "mcap_nq": 71131.54176,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "DXCM",
    "name": "DexCom",
-   "px": 71.665,
-   "mcap_nq": 27096.749238,
+   "px": 71.0001,
+   "mcap_nq": 26680.90896,
    "sector": "헬스케어",
    "sector_src": "GICS"
   },
   {
    "t": "TMUS",
    "name": "T-Mobile US",
-   "px": 170.96,
-   "mcap_nq": 180910.090511,
+   "px": 169.0,
+   "mcap_nq": 178741.653631,
    "sector": "커뮤니케이션",
    "sector_src": "GICS"
   },
   {
    "t": "MELI",
    "name": "MercadoLibre",
-   "px": 1495.65,
-   "mcap_nq": 75984.873806,
+   "px": 1515.72,
+   "mcap_nq": 75863.201481,
    "sector": "경기소비재",
    "sector_src": "수동 보정"
   },
   {
    "t": "KDP",
    "name": "Keurig Dr Pepper",
-   "px": 35.175,
-   "mcap_nq": 49987.93982,
+   "px": 34.89,
+   "mcap_nq": 49945.11137,
    "sector": "필수소비재",
    "sector_src": "GICS"
   },
   {
    "t": "NBIS",
    "name": "Nebius Group N.V.",
-   "px": 108.58,
-   "mcap_nq": 31164.815892,
+   "px": 115.3001,
+   "mcap_nq": 33654.486335,
    "sector": "정보기술",
    "sector_src": "SIC 7370 Services-Computer Programming, Data Processing, Etc."
   },
   {
    "t": "AVGO",
    "name": "Broadcom",
-   "px": 339.75,
-   "mcap_nq": 1630910.643377,
+   "px": 344.9,
+   "mcap_nq": 1642462.827651,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "FTNT",
    "name": "Fortinet",
-   "px": 162.81,
-   "mcap_nq": 119735.646491,
+   "px": 164.58,
+   "mcap_nq": 120830.364005,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "TSLA",
    "name": "Tesla",
-   "px": 423.025,
-   "mcap_nq": 1673261.729911,
+   "px": 424.8686,
+   "mcap_nq": 1678558.425559,
    "sector": "경기소비재",
    "sector_src": "GICS"
   },
   {
    "t": "NXPI",
    "name": "NXP Semiconductors N.V.",
-   "px": 270.255,
-   "mcap_nq": 67532.557075,
+   "px": 286.82,
+   "mcap_nq": 72316.522787,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "FANG",
    "name": "Diamondback Energy",
-   "px": 184.74,
-   "mcap_nq": 51775.863631,
+   "px": 181.5,
+   "mcap_nq": 50691.296569,
    "sector": "에너지",
    "sector_src": "GICS"
   },
   {
    "t": "META",
    "name": "Meta Platforms",
-   "px": 626.31,
-   "mcap_nq": 1611205.252369,
+   "px": 627.07,
+   "mcap_nq": 1604066.94867,
    "sector": "커뮤니케이션",
    "sector_src": "GICS"
   },
   {
    "t": "PANW",
    "name": "Palo Alto Networks",
-   "px": 462.05,
-   "mcap_nq": 375931.795,
+   "px": 463.8,
+   "mcap_nq": 379273.265,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "WDAY",
    "name": "Workday",
-   "px": 168.45,
-   "mcap_nq": 40214.86,
+   "px": 170.55,
+   "mcap_nq": 40586.14,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "GOOG",
    "name": "Alphabet Class C Capital Stock",
-   "px": 286.41,
-   "mcap_nq": 3521247.48,
+   "px": 288.3497,
+   "mcap_nq": 3538950.84,
    "sector": "커뮤니케이션",
    "sector_src": "GICS"
   },
   {
    "t": "PYPL",
    "name": "PayPal Holdings",
-   "px": 57.99,
-   "mcap_nq": 48036.969373,
+   "px": 57.5,
+   "mcap_nq": 48190.641158,
    "sector": "금융",
    "sector_src": "GICS"
   },
   {
    "t": "SHOP",
    "name": "Shopify Class A Subordinate Voting Shares",
-   "px": 139.2125,
-   "mcap_nq": 178337.681442,
+   "px": 141.09,
+   "mcap_nq": 181309.547292,
    "sector": "정보기술",
    "sector_src": "SIC 7372 Services-Prepackaged Software"
   },
   {
    "t": "LITE",
    "name": "Lumentum Holdings",
-   "px": 619.959,
-   "mcap_nq": 56073.461,
+   "px": 617.85,
+   "mcap_nq": 55645.357,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "CCEP",
    "name": "Coca-Cola Europacific Partners plc",
-   "px": 119.12,
-   "mcap_nq": 51978.236119,
+   "px": 121.1,
+   "mcap_nq": 53043.669386,
    "sector": "필수소비재",
    "sector_src": "SIC 2086 Bottled & Canned Soft Drinks & Carbonated Waters"
   },
   {
    "t": "BKR",
    "name": "Baker Hughes Company",
-   "px": 49.195,
-   "mcap_nq": 48650.914392,
+   "px": 49.1,
+   "mcap_nq": 49058.076566,
    "sector": "에너지",
    "sector_src": "GICS"
   },
   {
    "t": "PDD",
    "name": "PDD Holdings",
-   "px": 85.07,
-   "mcap_nq": 120696.618316,
+   "px": 85.33,
+   "mcap_nq": 121444.186138,
    "sector": "기타",
    "sector_src": "SIC 7389 Services-Business Services, NEC"
   },
   {
    "t": "MRNA",
    "name": "Moderna",
-   "px": 238.705,
-   "mcap_nq": 96441.409391,
+   "px": 245.0,
+   "mcap_nq": 99544.85227,
    "sector": "헬스케어",
    "sector_src": "GICS"
   },
   {
    "t": "CRWD",
    "name": "CrowdStrike Holdings",
-   "px": 265.33,
-   "mcap_nq": 274138.674586,
+   "px": 272.5,
+   "mcap_nq": 279889.403173,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "DDOG",
    "name": "Datadog",
-   "px": 191.48,
-   "mcap_nq": 68836.37163,
+   "px": 190.53,
+   "mcap_nq": 68821.929928,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "RKLB",
    "name": "Rocket Lab Corporation",
-   "px": 59.495,
-   "mcap_nq": 36963.743214,
+   "px": 60.32,
+   "mcap_nq": 37997.09741,
    "sector": "산업재",
    "sector_src": "SIC 3760 Guided Missiles & Space Vehicles & Parts"
   },
   {
    "t": "PLTR",
    "name": "Palantir Technologies",
-   "px": 182.68,
-   "mcap_nq": 437516.551329,
+   "px": 182.4,
+   "mcap_nq": 437757.501076,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "ABNB",
    "name": "Airbnb",
-   "px": 181.4875,
-   "mcap_nq": 107188.26071,
+   "px": 182.18,
+   "mcap_nq": 107038.437449,
    "sector": "경기소비재",
    "sector_src": "GICS"
   },
   {
    "t": "DASH",
    "name": "DoorDash",
-   "px": 173.875,
-   "mcap_nq": 75833.723014,
+   "px": 174.99,
+   "mcap_nq": 76125.827156,
    "sector": "경기소비재",
    "sector_src": "GICS"
   },
   {
    "t": "APP",
    "name": "Applovin Corporation",
-   "px": 402.045,
-   "mcap_nq": 134339.502302,
+   "px": 400.9399,
+   "mcap_nq": 132807.137737,
    "sector": "커뮤니케이션",
    "sector_src": "GICS"
   },
   {
    "t": "CEG",
    "name": "Constellation Energy Corporation",
-   "px": 265.13,
-   "mcap_nq": 93313.380877,
+   "px": 265.2452,
+   "mcap_nq": 92645.324719,
    "sector": "유틸리티",
    "sector_src": "GICS"
   },
   {
    "t": "GEHC",
    "name": "GE HealthCare Technologies",
-   "px": 82.79,
-   "mcap_nq": 37319.456571,
+   "px": 82.72,
+   "mcap_nq": 37396.320002,
    "sector": "헬스케어",
    "sector_src": "GICS"
   },
   {
    "t": "LIN",
    "name": "Linde plc",
-   "px": 528.95,
-   "mcap_nq": 241305.911337,
+   "px": 528.14,
+   "mcap_nq": 242589.050499,
    "sector": "소재",
    "sector_src": "GICS"
   },
   {
    "t": "ARM",
    "name": "Arm Holdings plc",
-   "px": 176.1325,
-   "mcap_nq": 189167.742701,
+   "px": 180.72,
+   "mcap_nq": 191338.415415,
    "sector": "정보기술",
    "sector_src": "SIC 3674 Semiconductors & Related Devices"
   },
   {
    "t": "TRI",
    "name": "Thomson Reuters Corporation Common Shares",
-   "px": 107.285,
-   "mcap_nq": 46133.027002,
+   "px": 107.47,
+   "mcap_nq": 46570.820456,
    "sector": "커뮤니케이션",
    "sector_src": "SIC 2741 Miscellaneous Publishing"
   },
   {
    "t": "FER",
    "name": "Ferrovial N.V.",
-   "px": 62.525,
-   "mcap_nq": 44987.693233,
+   "px": 61.07,
+   "mcap_nq": 44836.607105,
    "sector": "기타",
    "sector_src": "SIC 1600 Heavy Construction Other Than Bldg Const - Contractors"
   },
   {
    "t": "ALAB",
    "name": "Astera Labs",
-   "px": 213.15,
-   "mcap_nq": 36504.984185,
+   "px": 218.5,
+   "mcap_nq": 38095.501067,
    "sector": "정보기술",
    "sector_src": "SIC 3674 Semiconductors & Related Devices"
   },
   {
    "t": "SNDK",
    "name": "Sandisk Corporation",
-   "px": 97.7587,
-   "mcap_nq": 123456.77959,
+   "px": 105.3,
+   "mcap_nq": 129558.865112,
    "sector": "정보기술",
    "sector_src": "GICS"
   },
   {
    "t": "CRWV",
    "name": "CoreWeave",
-   "px": 52.655,
-   "mcap_nq": 29263.335597,
+   "px": 54.9001,
+   "mcap_nq": 30370.025788,
    "sector": "정보기술",
    "sector_src": "SIC 7372 Services-Prepackaged Software"
   },
   {
    "t": "SPCX",
    "name": "Space Exploration Technologies Corp.",
-   "px": 139.36,
-   "mcap_nq": 1891977.985301,
+   "px": 139.0,
+   "mcap_nq": 1883557.725801,
    "sector": "산업재",
    "sector_src": "수동 보정"
   },
   {
    "t": "HONA",
    "name": "Honeywell Aerospace",
-   "px": 168.85,
-   "mcap_nq": 52674.839551,
+   "px": 172.26,
+   "mcap_nq": 54608.733751,
    "sector": "산업재",
    "sector_src": "GICS"
   }
