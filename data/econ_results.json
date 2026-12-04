@@ -866,28 +866,28 @@
 "b49ee1fa-42a0-4273-995b-2eb1f7d68f3e": {
 "name": "Average Hourly Earnings (MoM)",
 "dt": "2026-12-04T13:30:00Z",
-"act": null,
+"act": "0.2%",
 "cons": "0.3%",
 "prev": "0.4%",
-"act_n": null,
+"act_n": 0.2,
 "cons_n": 0.3
 },
 "09a8ce2f-ea31-434b-9c97-68e820b28eac": {
 "name": "Average Hourly Earnings (YoY)",
 "dt": "2026-12-04T13:30:00Z",
-"act": null,
+"act": "3%",
 "cons": "3%",
-"prev": "3.1%",
-"act_n": null,
+"prev": "3.2%",
+"act_n": 3,
 "cons_n": 3.0
 },
 "eec79d54-dcef-4c18-9314-ea051fefd13f": {
 "name": "Nonfarm Payrolls",
 "dt": "2026-12-04T13:30:00Z",
-"act": null,
+"act": "-6K",
 "cons": "90K",
-"prev": "165K",
-"act_n": null,
+"prev": "144K",
+"act_n": -6,
 "cons_n": 90.0
 },
 "37382c85-1bad-4245-85f5-5a26a196507e": {
@@ -1325,6 +1325,15 @@
 "8433253b-360d-455f-83a7-6bf4dabb3ed4": {
 "name": "Retail Sales Control Group",
 "dt": "2027-01-15T13:30:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
+},
+"f78e4046-819e-4add-9fd6-c2561aaaff16": {
+"name": "BoJ Governor Ueda speech",
+"dt": "2026-12-24T06:00:00Z",
 "act": null,
 "cons": null,
 "prev": null,
