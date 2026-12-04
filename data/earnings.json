@@ -9,8 +9,8 @@
    "prev": {
     "period": "26.10",
     "eps_act": "$2.68",
-    "eps_est": "$2.47",
-    "surprise": "+8.36%",
+    "eps_est": "$2.48",
+    "surprise": "+8.27%",
     "surprise_pos": true
    },
    "surprises": [
@@ -30,8 +30,8 @@
      "pos": true
     },
     {
-     "fmt": "+8.36%",
-     "v": 8.36,
+     "fmt": "+8.27%",
+     "v": 8.27,
      "pos": true
     }
    ],
@@ -44,8 +44,8 @@
     "growth_pos": true
    },
    "rev": {
-    "up": 5,
-    "down": 1
+    "up": 33,
+    "down": 5
    },
    "next": {
     "period": "27.04",
@@ -88,8 +88,8 @@
      "label": "2026 3Q",
      "reported": true,
      "eps_act": "$2.68",
-     "eps_est": "$2.47",
-     "surprise": "+8.36%",
+     "eps_est": "$2.48",
+     "surprise": "+8.27%",
      "surprise_pos": true
     },
     {
@@ -169,7 +169,7 @@
     "growth_pos": true
    },
    "rev": {
-    "up": 15,
+    "up": 16,
     "down": 5
    },
    "next": {
@@ -1124,7 +1124,7 @@
   "name": "아이렌",
   "date": "2027-02-05",
   "ts": 1801774800,
-  "est": true,
+  "est": false,
   "detail": {
    "prev": {
     "period": "26.09",
