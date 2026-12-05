@@ -915,7 +915,7 @@
    },
    "rev": {
     "up": 0,
-    "down": 5
+    "down": 11
    },
    "next": {
     "period": "27.03",
@@ -1124,7 +1124,7 @@
   "name": "아이렌",
   "date": "2027-02-05",
   "ts": 1801774800,
-  "est": true,
+  "est": false,
   "detail": {
    "prev": {
     "period": "26.09",
