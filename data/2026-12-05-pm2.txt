@@ -1,0 +1,322 @@
+2026-12-05T22:32:43.395624+09:00
+
+[오늘의 뉴스 요약] 2026-12-05 22:30 KST
+
+💹 경제 PART
+
+[오늘 한눈에]
+오늘 한국 경제는 OECD의 성장률 전망 상향 조정과 함께 경상수지 흑자의 지속 가능성에 대한 기대감이 커지고 있다.
+
+[핵심 뉴스]
+1. (성장) OECD, 한국 성장률 전망 상향 조정
+   → OECD는 한국의 올해 성장률을 3.8%로, 내년은 3.1%로 각각 상향 조정하며, 잠재성장률도 상승할 것으로 전망했다.
+   (연합뉴스 · 12/04 19:00)
+2. (기타) 경상흑자 신기록 이어질까
+   → 10월 경상수지 잠정치는 반도체 수출 호조에 힘입어 사상 최대의 흑자를 기록할 것으로 보이며, 한국은행은 경상수지 흑자 전망치를 5천억 달러로 상향했다.
+   (연합뉴스 · 12/05 07:57)
+3. (환율) 씨티, 원/달러 환율 전망
+   → 한국씨티은행은 경상수지 흑자가 지속됨에 따라 향후 6~12개월 내 원/달러 환율이 1,270원까지 하락할 것으로 예상했다.
+   (연합뉴스 · 12/04 16:15)
+4. (금리) 트럼프, 연준 금리 인하 촉구
+   → 트럼프 대통령은 연준에 대해 금리 인하를 촉구하며, 금리를 낮출 경우 미국의 경제 성장률이 15%에서 20%에 이를 수 있다고 주장했다.
+   (연합뉴스 · 12/05 06:06)
+
+[흐름·전망]
+• OECD의 경제 성장률 전망 상향 조정은 내수 회복과 반도체 산업의 지속적인 성장 가능성을 반영한다.
+• 경상수지 흑자의 기록적인 성장은 한국 경제의 외환 안정성을 높일 것이며, 이는 환율 및 재정적자 개선에 긍정적 영향을 줄 것으로 기대된다.
+• 원화 강세가 이어질 경우 수출 기업들의 경쟁력에 미치는 영향과 동시에 국내 물가 상승압력에 대한 경계가 필요하다.
+• 미 연준의 금리 결정이 글로벌 경제에 중요한 변수로 작용할 것이며, 금리 변화가 한국 경제에 미치는 영향을 주의 깊게 살펴봐야 한다.
+
+📈 해외주식 PART
+🧭 [TSLA] FSD 고객 증가 소식 있지만 새 재료는 아님
+
+📰 [TSLA] Tesla Has “1.7 Million Customers” Paying for FSD as China Gives a Partial Nod. Jim Chanos Isn’t Impressed
+   (Yahoo Finance · 12/05 22:11)
+🏷 호재 | TSLA, FSD 고객 170만 명 확보 | FSD 고객 증가와 중국 승인 | 0
+🔗 https://www.tikr.com/blog/tesla-has-1-7-million-customers-paying-for-fsd-as-china-gives-a-partial-nod-jim-chanos-isnt-impressed?ref=yahoofinance&tlnk=yf-261205-mx83j2mg&.tsrc=rss
+→ 테슬라는 170만 명이 FSD에 가입했다고 발표했으며, 중국에서 고급 운전 보조 기능에 대한 부분 승인을 받았습니다. 이는 테슬라에 긍정적인 발전으로 평가됩니다.
+
+📰 [TSLA] Tesla Says Terafab Will Produce “1 Million Wafers a Month” After 2032. First Comes the Capex Bill
+   (Yahoo Finance · 12/05 22:02)
+🏷 중립 | 테슬라, 테라팹 반도체 계획 발표 | 대규모 투자 필요, 직접적 영향 미미 | 0
+🔗 https://www.tikr.com/blog/tesla-says-terafab-will-produce-1-million-wafers-a-month-after-2032-first-comes-the-capex-bill?ref=yahoofinance&tlnk=yf-261205-gcxc52m6&.tsrc=rss
+→ 테슬라는 테라팹이 2027년부터 첫 테스트 칩을 생산하고 2032년 이후로 월 100만 개 웨이퍼를 생산할 것이라고 밝혔습니다. 이를 위해 대규모 자본 지출이 필요할 것으로 보입니다.
+
+📰 [TSLA] Musk Says “Memory Bandwidth Is a Constraint” for Tesla’s Next AI Chip. That’s Good News for Micron
+   (Yahoo Finance · 12/05 21:44)
+🏷 중립 | 테슬라 차세대 AI 칩 소식 | 기술적 언급으로 직접 영향 없음 | 1
+🔗 https://www.tikr.com/blog/musk-says-memory-bandwidth-is-a-constraint-for-teslas-next-ai-chip-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261205-r9c7w36f&.tsrc=rss
+→ 일론 머스크가 테슬라의 다음 AI 칩인 AI5의 메모리 대역폭이 제약 요소라고 밝혔습니다. 이는 테슬라의 기술 발전에 있어 중요한 사항이지만, 구체적인 긍정적 소식은 아닙니다.
+
+🧭 [RDW] RDW 주가 상승, 테슬라 승인으로 신뢰도 증가
+
+📰 [RDW] (RDW) and the Role of Price-Sensitive Allocations
+   (Stock Traders Daily · 12/05 12:00)
+🏷 제외 | RDW 주가에 영향 미치는 요소 | 다른 회사 이야기라 영향 작음 | 0
+🔗 https://news.google.com/rss/articles/CBMixAFBVV95cUxPSjFFcDk1ODI4MVlvTkdnT2dfRDNGeHZJTXpTMGxVX0JScFJIS1ZyMGRPME9lRDNfdzBNRG1JN2NJdW9RMHkxSk9VWVVTZWpPb2c5bzBpbERyWjZKeG5yMGtkV0RsVWlBTUVLX3pkUE1Vbk5xRnYzNWZtRkVKOHJMQTZfbURtcUpVTkgtT3JGaVFXUU9pM0dKLWpkWF8xem1vSjdCSVREWl9lMTJGQmtCVmc5Skp2TEhaSXdJekFqNWpVZnJO?oc=5
+→ RDW의 가격 민감 배분에 관한 논의가 진행되고 있습니다. 이러한 내용은 투자자들에게 중요한 시사점을 제공할 수 있습니다.
+
+📰 [RDW] Why Is Redwire Corporation (RDW) Up 18.6% Since Last Earnings Report?
+   (Yahoo Finance · 12/05 00:30)
+🏷 중립 | RDW, 최근 주가 18.6% 상승 | 주가 상승 원인 정보 부족 | 1
+🔗 https://finance.yahoo.com/markets/stocks/articles/why-redwire-corporation-rdw-18-153026166.html?.tsrc=rss
+→ RDW는 지난 실적 보고 이후 30일 만에 주가가 18.6% 상승했습니다. 향후 주가 전망에 대한 논의가 이어지고 있습니다.
+
+📰 [RDW] RDW says it approved Tesla Assisted Driving v14.3
+   (Drive Tesla Canada · 12/03 23:42)
+🏷 호재 | RDW, 테슬라 자율주행 v14.3 승인 | 기술 향상 및 시장 신뢰도 증가 | 0
+🔗 https://news.google.com/rss/articles/CBMifkFVX3lxTFBUWElaWTFaUkJSSnFVVHduNGtLUHo4Y3gzbFUwZG81YkZEemlVUmlNVDFXMUVuWUQtcmNFZkdLMzRjVXZJR3loUmtUdXY5bXg4dUVGWHViYVhleDI4Xzh1Mk1Hc0dFb3E1b0VyLUxKUlpDNU1WenJqZEFoVVJaUQ?oc=5
+→ RDW가 테슬라의 자율주행 소프트웨어 v14.3를 승인했다고 발표했다. 이는 RDW의 기술력 향상과 시장 신뢰도를 높일 수 있는 긍정적인 소식으로 보인다.
+
+🧭 [IREN] IREN은 AI 클라우드 매출 증가로 긍정적인 흐름 유지
+
+📰 [IREN] IREN’s AI Cloud Revenue Hit $200 Million as Its Next Milestone Slipped
+   (Yahoo Finance · 12/05 22:00)
+🏷 호재 | IREN, AI 클라우드 매출 2억 달러 | 매출 증가 및 인지도 상승 | 1
+🔗 https://finance.yahoo.com/technology/ai/articles/iren-ai-cloud-revenue-hit-130047343.html?.tsrc=rss
+→ IREN의 AI 클라우드 매출이 2억 달러에 도달하며 회사의 성장이 계속되고 있습니다. 최근 발표된 헤지펀드에서 가장 인기 있는 AI 인프라 주식 목록에서 IREN은 8위를 기록했습니다.
+
+📰 [IREN] IREN (IREN) Draws Fresh AI Attention As Sector Caution Tests The Story
+   (Yahoo Finance · 12/05 12:16)
+🏷 중립 | IREN, AI 데이터 센터 주목 | AI 기회와 우려가 혼재 | 0
+🔗 https://finance.yahoo.com/technology/ai/articles/iren-iren-draws-fresh-ai-031631039.html?.tsrc=rss
+→ IREN이 AI 호스팅 전망으로 주목받고 있다. 그러나 AI 및 클라우드 인프라에 대한 투자자 신뢰가 약해져 걱정이 커지고 있다.
+
+📰 [IREN] (IREN) and the Role of Price-Sensitive Allocations
+   (Stock Traders Daily · 12/05 11:14)
+🏷 중립 | IREN의 가격 민감한 배분 역할 | 새로운 사실 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPVDVtalowa0N2M1ljR0k5V0FGTmtGYkUyMjEtcWVVSFhBRFcyQVBvcEFSbUlMTjlESU8wT3JIQnZKMWlnSVl4ZUMxcUV2bS1mMXcyMUYxbGdGQzl2cHJsUDVnRHBlTmx4cFZXWU9RVTVNZVhhTnVuRVhkamtZM2Njdkk3V0xsTGhRYm5DY1dZTzM5UzBtUWdlX2JOV0ZqNDlhck4ySGFSd0ZXQVpLRWk0OWRoYkkwTGZ4Sk9fdnFwTFNhM2FGSDBV?oc=5
+→ IREN에 대한 가격 민감한 배분에 대한 논의가 진행되고 있다. IREN의 주식에 영향을 줄 수 있는 여러 요소들이 분석되고 있다.
+
+🧭 [RKLB] RKLB, Iridium 호재와 내부자 매도로 엇갈림
+
+📰 [RKLB] Rocket Lab (NASDAQ: RKLB) Stock Could Reach $80 By 2030 As Iridium Deal Reshapes Its Earnings Picture
+   (Foreign Policy Journal · 12/05 20:59)
+🏷 호재 | RKLB, Iridium 계약 긍정 영향 | Iridium 계약으로 수익 개선 | 0
+🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWnF3SHBFTF83Y0FEOXIzRU0zUFJxY1pyM3QxOFJxY3U2QWc3eEhQSUJWdkwzdUpOVGVCdEVTMUgzd2xPZWtjTVVfc21fdzNFVjB2S2dTMEtFajhaZTYzNTlZWHhtcnlGWExyTWZjOU5KeU54TTBzOWJ2ZG43YzhIMTlobGI1eXgzcVg3X0p4MnhsaktxVzdVV3U1Nm9FcW54aUQ3YlNMWEd3cTNmQ3RCd0hza1QtT1lUbHNiM0RZbWlsdkd4MVpsNzczM1RydWpCeU13NkZuWXA4Um1tc2pv?oc=5
+→ Rocket Lab이 Iridium과의 계약으로 수익 구조가 개선될 것으로 전망되고 있습니다. 이로 인해 장기적으로 주가가 2030년까지 $80에 이를 수 있다는 분석이 나왔습니다.
+
+📰 [RKLB] Kratos is the smallest slice and the worst mark after Rocket Lab |...
+   (Quantisnow · 12/05 20:24)
+🏷 호재 | Kratos, Rocket Lab과 비교 저조 | RKLB이 상대적으로 우위에 있음 | 0
+🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdS1GaHFzQW9zRkIxVGRHS1A1UF8tN2ZoOXU0Q3RkUFNEQVEzNDkxOUQ4TWJNSjh5MlVkQnhadmIzYzhyVThLWnFvWDRGZ18zZFlXY3BmSlNJdV84QTE5bGhTUUMtcXpYSW53ZVltS25uRzVscnZtaG1hcEJwaGE2QkVpSk9NUVZXd0xxUmN0TlR2NEk5cmxzU2dvMzZHejdBLWJxWW94Y2hybEk?oc=5
+→ Kratos는 Rocket Lab에 비해 부진한 성과를 보이고 있다는 분석이 나왔습니다. 이는 RKLB 보유자에게는 상대적 우위를 의미할 수 있습니다.
+
+📰 [RKLB] Rocket Lab officer sells $37,408 in common stock
+   (Investing.com · 12/05 17:11)
+🏷 악재 | RKLB 임원, 주식 37408달러 매도 | 내부자 매도가 부정적 신호 | 0
+🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxNcGdLSGxQZnlCdk1rbTNHbW5IbEJMNnRDcmdOUGZOWG9TUWctLWZ3VExJMW9oVzByRzdLVk9YZXdTOHVJbTQwWUVKSGIxRWJzTUhEdU84TFFMSVNkdGs3TWctc3lkVThHYkFkMjNwY0FVUU9OaG1MQUxVNGQ1b3plZ0pCTjZxaWNldkVJeElUcHV2dEhFR2tRSmhoWnBycmxyeEVpOFBMY0NKVTNVbTBKQg?oc=5
+→ Rocket Lab 임원이 37,408달러 가치의 보통주를 매도했습니다. 이는 내부자 거래로, 보유자들에게 우려를 불러일으킬 가능성이 있습니다.
+
+🧭 [COHR] 코히어런트 주가 변동성이 있지만 큰 재료는 없음
+
+📰 [COHR] Coherent Sinks 7%, Astera Labs Down 7% as OpenAI Revenue Shortfall Report Hits AI Optics
+   (Yahoo Finance · 12/05 01:38)
+🏷 중립 | 코히어런트, 7% 하락 소식 | 2028 추정 영향, 직접적 악재 아님 | 0
+🔗 https://www.tikr.com/blog/coherent-sinks-7-astera-labs-down-7-as-openai-revenue-shortfall-report-hits-ai-optics?ref=yahoofinance&tlnk=yf-261204-mq5p268p&.tsrc=rss
+→ OpenAI의 연간 수익 보고서로 인해 Coherent가 7% 하락했습니다. Coherent의 2027회계연도는 대부분 계약이 체결되어 있어 2028회계연도 추정에 더 영향을 줄 수 있습니다.
+
+📰 [COHR] Coherent (COHR) Up 59.1% Since Last Earnings Report: Can It Continue?
+   (Yahoo Finance · 12/05 00:30)
+🏷 중립 | COHR, 최근 실적 발표 후 59.1% 상승 | 실적 발표 이후 상승 사실만 언급 | 0
+🔗 https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-59-1-since-153031255.html?.tsrc=rss
+→ COHERENT(코힘)은 지난 실적 발표 이후 주가가 59.1% 상승했습니다. 앞으로의 주가 전망에 대한 분석이 이어집니다.
+
+📰 [COHR] COHR or SYM: Which Technology Services Stock Is a Better Buy Now?
+   (Yahoo Finance · 12/04 23:26)
+🏷 중립 | COHR, SYM 투자 비교 분석 | 비교 및 전망 분석 기사 | 0
+🔗 https://finance.yahoo.com/technology/articles/cohr-sym-technology-services-stock-142600707.html?.tsrc=rss
+→ AI 수요에 힘입어 COHR과 SYM이 주목받고 있습니다. 그러나 광학 네트워킹 성장과 가치 우위로 인해 COHR이 더 유망하다는 분석이 나왔습니다.
+
+🧭 [AAOI] 수요 감소와 기술주 하락으로 하락세 지속
+
+📰 [AAOI] Applied Optoelectronics Inc (A59.DU) Seasonal returns chart - Yahoo Finance
+   (Yahoo Finance Singapore · 12/05 06:09)
+🏷 제외 | AAOI 계절 수익 차트 분석 | 직접적인 영향 없으며 일반 정보 | 0
+🔗 https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UTjFEVHBsR2ZheDNUNXdPN0FhNDhoNFV3bWhOekpkaGlWeDZzM0hGN09PYmk1VmlxcmMyaXk0eDdpU21ROHJycl90NUtoTlhwNEl6TXVjd3BRNjNweFpZMDVNSVQ?oc=5
+→ 이번 기사에서는 AAOI의 계절적 수익 차트를 분석하고 있습니다. 그러나 이 기사는 AAOI 보유자에게 직접적인 소식이 아닙니다.
+
+📰 [AAOI] Why Is Applied Optoelectronics (NASDAQ:AAOI) Down 9% as the AI Slide Meets a Cut Capacity Goal?
+   (kalkine.ca · 12/05 04:23)
+🏷 악재 | AAOI 주가 9% 하락 이유는? | 수요 감소 및 생산 목표 축소 | 0
+🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdFMwSWcxQnBVdERhNGNoREVUSjFUU2d0MmZ4WlllWklFa19mc2dOWm9NSEtTcWVFQXVORnk3UHRtNkQ4WWhXV1BDd01DU0NLT1R3bEpvQWJ4NDc3c1M1Yzlidmw0RzZsZHJYNDh0YmRqRGZBYnJQTTFWVUI3VS1xZW1PaUdxQkFzclJtdHg5NWdyRUhPSTNXQlItZnYxZHpfTEhmcVczSUtaU0p0c0lMcG9TWlY4dWM1RGJRTWJZNklpWjQ?oc=5
+→ AAOI의 주가가 9% 하락한 이유는 인공지능 관련 수요 감소와 생산 목표 축소로 인한 것입니다. 이러한 발표는 투자자들에게 부정적인 신호로 작용하고 있습니다.
+
+📰 [AAOI] Applied Optoelectronics sinks 10% amid broad technology pullback (AAOI:NASDAQ)
+   (Seeking Alpha · 12/05 01:39)
+🏷 중립 | AAOI, 10% 하락세 지속 | 기술주 하락에 따른 일시적인 영향 | 0
+🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxNTUlRSk1hdEpHbHl5ZzVuTHJCaVVibkJDM0FzcFdVdnlVVzA1Yi1nZ3BiUk5nbjN6U01iTUx6UzE1UEZaUloyV1pRYUR0YTRpUVhtd1hNenh4OC1WN01MeXYzclhPVXdhc3N1WWhzY2l1bFlmN2JtSzdxYzRxT1FXSWlISFB0MUhsNnRBQ05Zc0VOS093WDNEZkFGenZuZWs5MU9j?oc=5
+→ 기술주 하락에 따라 Applied Optoelectronics가 10% 하락했습니다. 이 기사는 AAOI 보유자에게 직접적인 긍정적인 소식은 아닙니다.
+
+
+🪙 코인 PART
+🧭 [BTC-USD] 비트코인 하락세가 지속되고 방어 가능성에 그쳐
+
+📰 [BTC-USD] Bitcoin down 13.8% at $41,399
+   (Reuters · 12/05 22:15)
+🏷 악재 | 비트코인 13.8% 하락 | 비트코인 가격 급락 | 0
+🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE41Y2VkSEpJNkhpZ0JOdl9FXzY3QXFaVnpmSmpFM1NUQXVSblo4LWtjWFlWWjdQMnVLLUx0RnZsNHd2V1RXZUVkUUFhSUdWeTNaclktRTdqUE02emJKZlBlVURDdnZXZjNrYVdFR1hxamIyTV9ESFE?oc=5
+→ 비트코인이 41,399달러로 13.8% 하락했습니다. 이는 투자자에게 우려를 불러일으킬 수 있는 상황입니다.
+
+📰 [BTC-USD] Bitcoin Price Prediction: Can BTC Defend $40,000 as Selling Pressure Mounts?
+   (Coinpaper · 12/05 21:55)
+🏷 중립 | BTC, 4만 달러 방어 가능성 | 가격 방어 예측에 그침 | 0
+🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxORklZTlphNkZPaWt5SGJkTWplVEhQYUsyNHcxZjVxNnlJM2VlYlZOVV9pV2hzRFloamxPVHZGRWN4ZjNEMkVHTEwzRjc1WDF1cERyV3lqSW5LeDZ3NDhsdkJDTHgyNC1nWWhCVzJQZTJWVDdnTjhmQkFRTkRxSkMzVnRPTm1LR3FFWmo4QVJ1SXBvVURoUVBwU2N1TTFReEdFWkln?oc=5
+→ BTC가 4만 달러 지지를 방어할 수 있을지에 대한 예측이 논의되고 있습니다. 판매 압력이 증가하고 있어 향후 가격 변동성에 유의해야 합니다.
+
+📰 [BTC-USD] Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security
+   (NPR · 12/05 21:40)
+🏷 악재 | 비트코인 하락과 AI 위협 | 비트코인 하락 및 보안 위협 | 0
+🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxOMUlYSE40SjY3N0pSRW5ZOExKNk4ydTRHUVRoZDhNdUxtT3dUZmhHTmRpazgxQ0RBM190Vm1EcG9tY2hnV3hKbjdCaENjQ3dUOUVXeUdkN01ZcElfY0s3QTRTTlRrQTRXQlVYOHhOOU5rX0FUMzZiTFZOSG54aG8tZDNkQWR6WWxvcTIzQXVrb1FMWnU5NlY5WUxfZEV2R19jTm9rUkp2aXVRc2dXc0R4Yy1ncnBOVzF1WUd0djBB?oc=5
+→ 비트코인이 하락세에 있으며, AI의 발전이 암호화폐 보안에 위협이 되고 있다는 분석이 나왔습니다. 이러한 요소들은 BTC-USD 보유자에게 부정적인 영향을 미칠 수 있습니다.
+
+🧭 [ETH-USD] 이더리움, 가격 변동성과 긍정적 소식 혼재
+
+📰 [ETH-USD] Ethereum Drops 1.52% in One Minute on Binance
+   (bloomingbit · 12/05 21:56)
+🏷 중립 | 이더리움, 바이낸스서 1.52% 급락 | 단순 가격 변동에 불과함 | 0
+🔗 https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wQ0Itd2tFLWYxSTh3X3lFaDJlMW5nNG1Gc1Z2ZmJfTzlXektMaGdrRl8yX00xMU5OOUNBb2V5QUJJT1k0cWgtVkdzRVVheGxaZllRYg?oc=5
+→ 이더리움이 바이낸스에서 단 1분만에 1.52% 하락했습니다. 이러한 급락은 시장의 변동성을 보여줍니다.
+
+📰 [ETH-USD] Ethereum Price Hits Coinbase Low Last Seen in January 2023
+   (Bitcoin Foundation · 12/05 19:54)
+🏷 악재 | 이더리움, 코인베이스 최저가 기록 | 가격 하락은 투자 심리 악화 | 0
+🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxNbVFtMDVHOWs2N0h0bzlGOTZwUUU4c0stOFNpV281QXRuWXh1anFoZHAyYWdtbmtFbGtVT283ZjV4RzdZSGFHSGxnTnBCYzZ5OXBEOVJWZG9TN2xzV3YxdUJUNVBEWU5QdGN3cEJaWHVWN0JrXzBIaDZud3VHNDdoYU1Oemg2WUdxdWNwZjVyOU5QVGs3UDFGOHNmSC1lOUwz?oc=5
+→ 이더리움 가격이 2023년 1월 이후 코인베이스에서 최저가에 도달했습니다. 이는 시장의 변동성을 나타내며, ETH 보유자에게 우려를 초래할 수 있습니다.
+
+📰 [ETH-USD] Campus Team Shrinks Ethereum Validator Certificates To 0.8MB
+   (Quantum Zeitgeist · 12/05 19:50)
+🏷 호재 | 이더리움 검증서 용량 축소 | 효율성 향상으로 긍정적 영향 | 0
+🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWkFMUnBsNXUtT1JvQ2gxZFlIZG9rUC1qRDVXOU0wV0tYeFhWSG9FOHkyQmVNVGRmUjc1amhNNXhZU0NWZG9IVXdCckVRRTNabkpPaXlYanNDWEpKRmJyaHVlTGZnRDdIMUZZOThMal8wV3lhSU1hQTI3S2h1X2g2LTNqRWNsLURv?oc=5
+→ 캠퍼스 팀이 이더리움 검증서의 용량을 0.8MB로 축소했습니다. 이는 네트워크 효율성을 향상시킬 수 있는 긍정적인 변화로, ETH 보유자에게 도움을 줄 수 있습니다.
+
+🧭 [SOL-USD] 솔라나, 업그레이드에도 하락세 지속 중
+
+📰 [SOL-USD] Weekly Project Updates: Solana Sets Quantum-Resistant Upgrade Timeline, Chainlink CCIP Ends Support for 11 Blockchains, BNB Chain Unveils Post-Quantum Security Roadmap, etc
+   (Substack · 12/05 20:10)
+🏷 호재 | 솔라나 양자 저항 업그레이드 예정 | 보안성 강화를 통한 신뢰도 향상 | 0
+🔗 https://news.google.com/rss/articles/CBMic0FVX3lxTE5yOVZFNFZ6ZWdqTHlpX1ctM2dfUUMtVWNxS3lYZW1vejlDWHY1YmVKTXJZV1pjY1JkcTkweElDTFpRdnQ0ZlVWYUtfYkRsS3pmOExjMUI0VFRFTmE1emlyNTJOQUZWeng4Z3dLT2dJeFFmM00?oc=5
+→ 솔라나가 양자 저항 업그레이드 일정을 발표했습니다. 이로 인해 솔라나의 보안성과 신뢰성이 향상될 것으로 기대됩니다.
+
+📰 [SOL-USD] Solana Slips 5.8% to $64.75 as Second Straight $70 Breakout Attempt Fizzles
+   (BigGo Finance · 12/05 19:05)
+🏷 악재 | 솔라나, 5.8% 하락 소식 | 저항선 실패로 하락세 지속 | 0
+🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTFBHd1JlUTdEUlY1R05KQ19CVEhCN0ZvSlVodFhiOVJUaHZwaG5MODNjRU1GWjF1X0ZWYmN5S1ZObjU2QTRZS0RSRDN2NFlkSnFnOUlfYzV5WUl2ZEZZRVJ4Zm93THIxdlBzdTc0SFFJTzVoSmR3MXc?oc=5
+→ 솔라나(SOL-USD)가 $70 저항선을 두 번째로 시도했으나 실패하며 5.8% 하락해 $64.75로 거래되고 있습니다. 이러한 움직임은 단기적으로 보유자에게 부정적인 영향을 미칠 수 있습니다.
+
+📰 [SOL-USD] Solana technical analysis: Seller pressure threatens $52.92 support
+   (Traders Union · 12/05 15:37)
+🏷 악재 | 솔라나 가격 하락 압력 경고 | 매도 압력이 높아지고 있음 | 0
+🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxOdDFjLXVmZ01CM0djaTRjaHF2UWJjOHlQU0o3ZndGdmdrWkxyNkE2RGV0UXkxYXEzUm1PSE0tamFDRFBFcXQxWGxQcVBtVzF4R2FRM21oSHJORDlWcWtQdm13cGVFeHB0V3ZRcXFYdmxBUzhvVVRZcnVaeks4RGNFS3VLcnF0cHBqV0pUMXg2WS02VXN4b3ZDczBrVzR4SDY1RUE?oc=5
+→ 솔라나의 기술적 분석에 따르면, 현재 매도 압력이 $52.92 지지선을 위협하고 있습니다. 이로 인해 SOL-USD 보유자들은 가격 하락의 위험을 주의해야 할 필요가 있습니다.
+
+🧭 [BMNR] BMNR 자산 하락과 배당 발표로 엇갈린 상황
+
+📰 [BMNR] Bitmine Immersion’s ETH treasury down 61.36%, losing $12.37 billion in value
+   (Crypto Briefing · 12/05 22:15)
+🏷 악재 | BMNR, ETH 자산 61.36% 감소 | 자산 가치 하락으로 인한 손실 | 0
+🔗 https://news.google.com/rss/articles/CBMigAFBVV95cUxOTDN5ZUtleGFtNXpnZ2tERHFtczI5N1Z3WjNMQ1gxMm5HM2NGU2xnTEJsR203Y3RaM0lveDlzREZ3RTJkdVdRQTBuQ3Bha0dlbHlQNjRrZHdmY3VMeS1xQ0VqeXFiNWxKV0s4QXA4eW1EM1JDQldCSGZDdWRWLW9Teg?oc=5
+→ BitMine Immersion의 ETH 자산이 61.36% 감소하여 123억 7천만 달러의 가치를 잃었습니다. 이는 BMNR 보유자에게 부정적인 영향을 미칠 것으로 보입니다.
+
+📰 [BMNR] 3 Valuation Clues For Bitmine Immersion Technologies (BMNR) Following Its $0.01 Dividend
+   (Yahoo Finance · 12/05 12:13)
+🏷 호재 | BMNR 0.01달러 배당 발표 | 배당 발표는 긍정적 신호 | 0
+🔗 https://finance.yahoo.com/markets/crypto/articles/3-valuation-clues-bitmine-immersion-031319450.html?.tsrc=rss
+→ BMNR이 주당 0.01달러 배당금을 발표했습니다. 이 배당금은 2026년 12월 29일 지급될 예정이며, 주가는 최근 하락세를 보이고 있습니다.
+
+📰 [BMNR] Bitmine Immersion Technologies (BMNR) Stock Looks Like A Bargain As Shares Fell 82%
+   (Yahoo Finance · 12/05 10:10)
+🏷 중립 | BMNR 주가 하락, 가치 논의 | 주가 하락에 따른 가치 논의 | 1
+🔗 https://finance.yahoo.com/markets/stocks/articles/bitmine-immersion-technologies-bmnr-stock-011047543.html?.tsrc=rss
+→ BMNR의 주가가 최근 82% 하락하면서 투자자들이 현재 시장 가치에 대한 의문을 제기하고 있습니다. 이는 회사의 기초 자산과 관련하여 중요한 이슈로 떠오르고 있습니다.
+
+
+🌐 코인시장 PART
+
+[오늘 한눈에]
+오늘 비트코인과 여러 알트코인이 큰 폭으로 하락하며 시장 전반에 우울한 분위기가 감돌고 있다. 특히 AI와 양자컴퓨터 기술에 대한 우려가 투심에 부정적인 영향을 미치고 있다.
+
+[핵심 뉴스]
+1. (시세) 비트코인 시세 '대폭락'
+   → 비트코인이 급락하면서 많은 투자자들이 청산되었고, 머스크는 안전하다는 경고를 보냈다.
+   (내외일보 · 12/05 21:07)
+2. (시세) 비트코인, 6천만원선 뚫렸다
+   → AI와 양자컴퓨터의 부정적인 영향으로 비트코인이 6천만원 이하로 떨어지며 시장이 패닉 상태에 빠졌다.
+   (한겨레 · 12/05 15:59)
+3. (시세) 머스크 낙관론도 소용없었다
+   → 비트코인이 양자컴퓨터 쇼크로 44% 폭락하며 머스크의 낙관적인 전망에도 불구하고 시장이 크게 흔들리고 있다.
+   (코인리더스 · 12/05 20:48)
+4. (시세) AI·양자컴퓨팅發 보안 공포
+   → 비트코인이 AI와 양자컴퓨터의 보안 위험으로 인해 큰 폭으로 하락하며 불안감이 확산되고 있다.
+   (시사저널e · 12/05 17:45)
+5. (시세) 비트코인 급락에 하루 새 39억2000만달러 강제 청산
+   → 비트코인 가격 하락으로 인해 하루 동안 39억2000만 달러 규모의 강제 청산이 발생했다.
+   (블루밍비트 · 12/05 16:54)
+
+[흐름·전망]
+• AI와 양자컴퓨터에 대한 우려가 시장에 계속 영향을 미칠 것으로 보이며, 투자자들의 심리 회복 여부에 관심이 집중된다.
+• 비트코인이 6천만원선을 다시 회복할 수 있을지 여부가 주요 관전 포인트로 떠오르고 있다.
+• 향후 비트코인과 주요 알트코인의 기술적 분석이 중요할 것으로 예상되며, 단기 반등 시점에 대한 논의가 필요하다.
+
+📊 공포탐욕지수
+  - CNN 기준: 40 (Fear)
+  - 크립토 기준: 9 (Extreme Fear)
+
+
+🏘️ 부동산 PART
+
+[오늘의 부동산 한눈에]
+현재 한국 부동산 시장에서는 서울의 집값이 하락세로 돌아섰으나, 경기 남부 지역에서는 여전히 상승세가 지속되고 있는 상황이다.
+
+[핵심 뉴스]
+1. (매매) 은평구 응암푸르지오 8억 2천만원에 신고가 거래
+   → 서울 은평구 응암동 응암푸르지오의 전용 59.58㎡가 2026년 11월 9일 8억 2천만원에 거래되며 최근 3년 내 신고가를 기록하였다.
+   (매일경제 · 12/05 17:39)
+2. (매매) 영등포구 당산반도유보라팰리스 17억 8천만원에 신고가 거래
+   → 영등포구 당산반도유보라팰리스의 전용 84.99㎡가 2026년 11월 7일 17억 8천만원에 거래되며 최근 3년 내 최고가를 경신하였다.
+   (매일경제 · 12/05 17:39)
+3. (매매) 마포구 마포래미안푸르지오3단지 25억원에 신고가 거래
+   → 마포구 아현동 마포래미안푸르지오3단지의 전용 84.8919㎡가 2026년 11월 10일 25억원에 거래되어 해당 면적 기준 최근 3년 내 신고가를 기록하였다.
+   (매일경제 · 12/05 17:39)
+4. (기타) 서울 집값 꺾였으나 경기 남부는 여전히 상승 중
+   → 서울 아파트값이 하락세를 보이는 반면, 경기 남부 지역의 아파트 매매가격은 경기도 전역에서 오름세를 보이며 최근 0.15% 상승하였다.
+   (매일경제 · 12/05 09:44)
+5. (기타) 내년 내 집 마련 기회 올까?
+   → 내년에는 임대사업자들이 매물을 내놓을 가능성이 있으며, 금리 인상과 대출 규제에 따른 매수 심리 위축이 우려되고 있다.
+   (매일경제 · 12/05 13:38)
+6. (재건축) 서울 서초, 구로구 재건축 사업속도 내다
+   → 서울시는 서초구와 구로구의 재건축 사업에 대한 심의를 통과시켜 총 845가구 규모의 새로운 주택 공급이 가능해졌다.
+   (매일경제 · 12/04 14:47)
+
+[흐름·전망]
+• 단기적으로 주택 시장의 하락세 유지와 함께 경기 남부 지역의 상승세를 주목해야 한다.
+• 내년 초에는 임대사업자 매물이 늘어날 가능성이 있어 중저가 아파트 시장에 영향을 줄 것으로 예상된다.
+• 계절적 요인으로 인해 매수세가 약세일 수 있으나, 봄 이사철이 다가오면서 시장 반등의 기미도 엿보인다.
+• 향후 대출 규제 강화가 예고되어 있어, 주택 구매자들은 신중한 접근이 필요하다.
+
+💬 트럼프 PART
+
+[오늘 한눈에]
+트럼프는 최근 몇 가지 인사 발표와 함께 경제와 건설 프로젝트에 대한 긍정적인 소식을 전하고 있다. 또한 정치적 비판에 대한 강한 입장을 보이며 민주당원들에 대한 비판도 이어갔다.
+
+[주요 발언]
+1. (인사) 트럼프는 마이클 월츠를 백악관 대변인으로 임명한다고 발표하며 그의 UN에서의 성과를 강조하였다.
+   (Truth Social · 12/05 13:16)
+2. (사법) 트럼프는 전 보안 보좌관 존 볼턴이 법원에서 징역형을 선고받은 사실을 언급하며 그의 행동이 국가에 도움이 되지 않았다고 비판하였다.
+   (Truth Social · 12/05 12:46)
+3. (경제) 트럼프는 반도체 제조업체 TSMC의 미국 내 2,650억 달러 투자에 대해 언급하며 미국의 반도체 산업 회복에 대한 기대를 표명하였다.
+   (Truth Social · 12/05 11:38)
+4. (기타) 트럼프는 케네디 센터의 건설 및 개조가 승인되었음을 감사하며, 완공 후 뛰어난 예술 시설이 될 것이라고 말했다.
+   (Truth Social · 12/05 04:37)
+5. (기타) 트럼프는 정치인 제임스 카빌에 대해 강한 비난을 하면서 그의 발언이 위험하다고 주장하였다.
+   (Truth Social · 12/05 04:37)
+
+[시장·경제 관련]
+• 2650억 달러의 반도체 투자 발표는 미국 경제의 회복 가능성을 높일 수 있으며, 반도체 산업의 재건에 중요한 전환점이 될 것으로 예상된다.
+
+[흐름·전망]
+• 미국 내 반도체 산업 투자 확대가 향후 경제에 미치는 파급 효과를 주목해야 한다.
+• 트럼프의 인사 발표는 행정의 새로운 방향성과 정책 변화 가능성을 시사할 수 있다.
+• 여전히 정치적 비판과 논란이 계속되고 있어 향후 트럼프의 발언에 귀추가 주목된다.
+
+※ 트럼프 본인의 소셜미디어 발언으로, 사실 여부는 별도 확인이 필요합니다.
