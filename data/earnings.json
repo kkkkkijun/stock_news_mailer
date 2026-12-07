@@ -4,7 +4,7 @@
   "name": "엔비디아",
   "date": "2027-02-25",
   "ts": 1803502800,
-  "est": false,
+  "est": true,
   "detail": {
    "prev": {
     "period": "26.10",
@@ -109,10 +109,10 @@
     }
    ],
    "target": {
-    "price": "$138.81",
+    "price": "$130.87",
     "mean": "$238.25",
     "range": "$130~$369",
-    "upside": "+72%",
+    "upside": "+82%",
     "upside_pos": true
    },
    "rec": {
@@ -129,7 +129,7 @@
   "name": "마이크로소프트",
   "date": "2027-01-28",
   "ts": 1801083600,
-  "est": false,
+  "est": true,
   "detail": {
    "prev": {
     "period": "26.09",
@@ -234,10 +234,10 @@
     }
    ],
    "target": {
-    "price": "$450.00",
+    "price": "$458.57",
     "mean": "$636.18",
     "range": "$440~$870",
-    "upside": "+41%",
+    "upside": "+39%",
     "upside_pos": true
    },
    "rec": {
@@ -254,7 +254,7 @@
   "name": "애플",
   "date": "2027-01-29",
   "ts": 1801170000,
-  "est": false,
+  "est": true,
   "detail": {
    "prev": {
     "period": "26.09",
@@ -359,11 +359,11 @@
     }
    ],
    "target": {
-    "price": "$345.87",
+    "price": "$349.46",
     "mean": "$347.36",
     "range": "$250~$425",
-    "upside": "+0%",
-    "upside_pos": true
+    "upside": "-1%",
+    "upside_pos": false
    },
    "rec": {
     "label": "매수",
@@ -379,7 +379,7 @@
   "name": "알파벳",
   "date": "2027-02-04",
   "ts": 1801688400,
-  "est": false,
+  "est": true,
   "detail": {
    "prev": {
     "period": "26.09",
@@ -484,10 +484,10 @@
     }
    ],
    "target": {
-    "price": "$285.39",
+    "price": "$287.75",
     "mean": "$394.39",
     "range": "$300~$500",
-    "upside": "+38%",
+    "upside": "+37%",
     "upside_pos": true
    },
    "rec": {
@@ -609,7 +609,7 @@
     }
    ],
    "target": {
-    "price": "$254.52",
+    "price": "$255.26",
     "mean": "$326.67",
     "range": "$230~$405",
     "upside": "+28%",
@@ -734,10 +734,10 @@
     }
    ],
    "target": {
-    "price": "$625.70",
+    "price": "$650.60",
     "mean": "$844.26",
     "range": "$685~$1,050",
-    "upside": "+35%",
+    "upside": "+30%",
     "upside_pos": true
    },
    "rec": {
@@ -754,7 +754,7 @@
   "name": "테슬라",
   "date": "2027-01-28",
   "ts": 1801083600,
-  "est": false,
+  "est": true,
   "detail": {
    "prev": {
     "period": "26.09",
@@ -859,10 +859,10 @@
     }
    ],
    "target": {
-    "price": "$410.65",
+    "price": "$368.12",
     "mean": "$422.71",
     "range": "$128~$600",
-    "upside": "+3%",
+    "upside": "+15%",
     "upside_pos": true
    },
    "rec": {
@@ -879,7 +879,7 @@
   "name": "힘스앤허스",
   "date": "2027-03-02",
   "ts": 1803934800,
-  "est": false,
+  "est": true,
   "detail": {
    "prev": {
     "period": "26.09",
@@ -979,10 +979,10 @@
     }
    ],
    "target": {
-    "price": "$14.87",
+    "price": "$14.49",
     "mean": "$26.15",
     "range": "$18~$40",
-    "upside": "+76%",
+    "upside": "+80%",
     "upside_pos": true
    },
    "rec": {
@@ -999,7 +999,7 @@
   "name": "레드와이어",
   "date": "2027-02-25",
   "ts": 1803502800,
-  "est": false,
+  "est": true,
   "detail": {
    "prev": {
     "period": "26.09",
@@ -1104,10 +1104,10 @@
     }
    ],
    "target": {
-    "price": "$6.86",
+    "price": "$6.63",
     "mean": "$11.60",
     "range": "$5~$15",
-    "upside": "+69%",
+    "upside": "+75%",
     "upside_pos": true
    },
    "rec": {
@@ -1229,10 +1229,10 @@
     }
    ],
    "target": {
-    "price": "$14.48",
+    "price": "$13.27",
     "mean": "$49.72",
     "range": "$23~$80",
-    "upside": "+243%",
+    "upside": "+275%",
     "upside_pos": true
    },
    "rec": {
@@ -1354,10 +1354,10 @@
     }
    ],
    "target": {
-    "price": "$177.92",
+    "price": "$177.56",
     "mean": "$223.06",
     "range": "$80~$274",
-    "upside": "+25%",
+    "upside": "+26%",
     "upside_pos": true
    },
    "rec": {
@@ -1479,10 +1479,10 @@
     }
    ],
    "target": {
-    "price": "$55.93",
+    "price": "$54.49",
     "mean": "$90.32",
     "range": "$40~$127",
-    "upside": "+61%",
+    "upside": "+66%",
     "upside_pos": true
    },
    "rec": {
