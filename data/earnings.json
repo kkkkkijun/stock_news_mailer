@@ -551,8 +551,8 @@
     "period": "27.03",
     "eps": "$2.30",
     "eps_range": "$1.98~$2.52",
-    "rev": "$210.36B",
-    "growth": "+47.90%",
+    "rev": "$210.49B",
+    "growth": "+47.82%",
     "growth_pos": true
    },
    "quarters": [
@@ -605,12 +605,12 @@
      "label": "2027 1Q",
      "reported": false,
      "eps_est": "$2.30",
-     "rev": "$210.36B"
+     "rev": "$210.49B"
     }
    ],
    "target": {
     "price": "$254.52",
-    "mean": "$326.34",
+    "mean": "$326.67",
     "range": "$230~$405",
     "upside": "+28%",
     "upside_pos": true
