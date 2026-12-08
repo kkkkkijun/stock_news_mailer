@@ -902,10 +902,10 @@
 "1541d767-5d09-46fa-a80f-b6f33a7cd1a4": {
 "name": "Gross Domestic Product (QoQ)",
 "dt": "2026-12-07T23:50:00Z",
-"act": null,
+"act": "-0.2%",
 "cons": "0%",
 "prev": "0%",
-"act_n": null,
+"act_n": -0.2,
 "cons_n": 0.0
 },
 "4086b1ac-46a9-4115-8e77-e3e8310f65b4": {
