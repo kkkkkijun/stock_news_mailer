@@ -10,7 +10,7 @@
     "period": "26.10",
     "eps_act": "$2.68",
     "eps_est": "$2.48",
-    "surprise": "+8.27%",
+    "surprise": "+8.28%",
     "surprise_pos": true
    },
    "surprises": [
@@ -30,17 +30,17 @@
      "pos": true
     },
     {
-     "fmt": "+8.27%",
-     "v": 8.27,
+     "fmt": "+8.28%",
+     "v": 8.28,
      "pos": true
     }
    ],
    "cur": {
     "period": "27.01",
-    "eps": "$2.88",
-    "eps_range": "$2.80~$3.11",
-    "rev": "$130.83B",
-    "growth": "+77.75%",
+    "eps": "$2.87",
+    "eps_range": "$2.54~$3.11",
+    "rev": "$130.27B",
+    "growth": "+77.15%",
     "growth_pos": true
    },
    "rev": {
@@ -49,10 +49,10 @@
    },
    "next": {
     "period": "27.04",
-    "eps": "$3.32",
-    "eps_range": "$2.98~$3.63",
-    "rev": "$147.88B",
-    "growth": "+77.32%",
+    "eps": "$3.30",
+    "eps_range": "$2.76~$3.63",
+    "rev": "$147.35B",
+    "growth": "+76.69%",
     "growth_pos": true
    },
    "quarters": [
@@ -89,36 +89,36 @@
      "reported": true,
      "eps_act": "$2.68",
      "eps_est": "$2.48",
-     "surprise": "+8.27%",
+     "surprise": "+8.28%",
      "surprise_pos": true
     },
     {
      "cq": "2026-4",
      "label": "2026 4Q",
      "reported": false,
-     "eps_est": "$2.88",
-     "rev": "$130.83B",
+     "eps_est": "$2.87",
+     "rev": "$130.27B",
      "date": "2027-02-25"
     },
     {
      "cq": "2027-1",
      "label": "2027 1Q",
      "reported": false,
-     "eps_est": "$3.32",
-     "rev": "$147.88B"
+     "eps_est": "$3.30",
+     "rev": "$147.35B"
     }
    ],
    "target": {
     "price": "$130.87",
-    "mean": "$238.25",
+    "mean": "$236.59",
     "range": "$130~$369",
-    "upside": "+82%",
+    "upside": "+81%",
     "upside_pos": true
    },
    "rec": {
     "label": "매수",
     "count": 58,
-    "buy": 49,
+    "buy": 50,
     "hold": 12,
     "sell": 2
    }
@@ -860,16 +860,16 @@
    ],
    "target": {
     "price": "$368.12",
-    "mean": "$422.71",
+    "mean": "$420.51",
     "range": "$128~$600",
-    "upside": "+15%",
+    "upside": "+14%",
     "upside_pos": true
    },
    "rec": {
     "label": "매수",
     "count": 41,
-    "buy": 22,
-    "hold": 22,
+    "buy": 21,
+    "hold": 23,
     "sell": 1
    }
   }
