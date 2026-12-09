@@ -920,10 +920,10 @@
 "0f5a2e3a-6db9-4a82-9624-600da78dde70": {
 "name": "Fed Interest Rate Decision",
 "dt": "2026-12-09T19:00:00Z",
-"act": null,
+"act": "4.25%",
 "cons": "4.25%",
 "prev": "4%",
-"act_n": null,
+"act_n": 4.25,
 "cons_n": 4.25
 },
 "aaa8dbe3-191c-4112-bc06-658211f04879": {
@@ -947,46 +947,46 @@
 "e471c5ef-8293-4620-b51b-9fe162df8f24": {
 "name": "Interest Rate Projections - 1st year",
 "dt": "2026-12-09T19:00:00Z",
-"act": null,
+"act": "4.6%",
 "cons": null,
 "prev": "4.1%",
-"act_n": null,
+"act_n": 4.6,
 "cons_n": null
 },
 "3f5cb5b3-0104-4f40-9451-d4661b345909": {
 "name": "Interest Rate Projections - 2nd year",
 "dt": "2026-12-09T19:00:00Z",
-"act": null,
+"act": "4.1%",
 "cons": null,
 "prev": "3.9%",
-"act_n": null,
+"act_n": 4.1,
 "cons_n": null
 },
 "ad96a1c8-4113-44a8-8d36-8af7892237c7": {
 "name": "Interest Rate Projections - 3rd year",
 "dt": "2026-12-09T19:00:00Z",
-"act": null,
+"act": "3.6%",
 "cons": null,
 "prev": "3.6%",
-"act_n": null,
+"act_n": 3.6,
 "cons_n": null
 },
 "891d5b3c-32cd-4cab-a2f8-b9401a40f048": {
 "name": "Interest Rate Projections - Current",
 "dt": "2026-12-09T19:00:00Z",
-"act": null,
+"act": "4.1%",
 "cons": null,
 "prev": "4.1%",
-"act_n": null,
+"act_n": 4.1,
 "cons_n": null
 },
 "c8a61f38-7d2a-40f7-b80e-bdfb9989d953": {
 "name": "Interest Rate Projections - Longer",
 "dt": "2026-12-09T19:00:00Z",
-"act": null,
+"act": "3.4%",
 "cons": null,
 "prev": "3.2%",
-"act_n": null,
+"act_n": 3.4,
 "cons_n": null
 },
 "e65f5992-b1d8-42a2-8660-e6d84ae40eec": {
