@@ -1339,5 +1339,59 @@
 "prev": null,
 "act_n": null,
 "cons_n": null
+},
+"098a2915-34d1-49a8-84be-d3b28f1ee980": {
+"name": "BoJ Governor Ueda speech",
+"dt": "2026-12-09T06:20:49.067Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
+},
+"e410ac24-9049-448f-b9a4-d7c632e5e718": {
+"name": "BoJ Interest Rate Decision",
+"dt": "2027-01-22T03:00:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
+},
+"fb13c00d-5d12-4ceb-96bd-799e8da55ec5": {
+"name": "BoJ Monetary Policy Statement",
+"dt": "2027-01-22T03:00:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
+},
+"7c4e00a2-e0f3-492b-85d9-082887b85f1f": {
+"name": "BoJ Press Conference",
+"dt": "2027-01-22T06:30:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
+},
+"47d00c14-9844-4747-8d71-29f7c448973a": {
+"name": "S&P Global Manufacturing PMI",
+"dt": "2027-01-22T14:45:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
+},
+"6a48d145-101f-40e4-8a2c-37d8b52ed30f": {
+"name": "S&P Global Services PMI",
+"dt": "2027-01-22T14:45:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
 }
 }
