@@ -1,0 +1,319 @@
+2026-12-11T17:02:54.526644+09:00
+
+[오늘의 뉴스 요약] 2026-12-11 17:00 KST
+
+💹 경제 PART
+
+[오늘 한눈에]
+오늘 한국 경제는 위험회피 분위기 속에서 국고채 금리가 하락하고, 주식시장이 급락하며 외환시장에서도 원화가 약세를 보였다. 특히, 외국인의 대규모 매도와 미국 연준의 금리 인상 우려가 복합적으로 작용했다.
+
+[핵심 뉴스]
+1. (금리) 국고채 금리 위험회피 속 하락
+   → 11일 국고채 금리는 3년물과 10년물 각각 7.3bp와 8.8bp 하락해 연 3.555%와 3.642%로 장을 마쳤으며, 장중 긴물 금리가 큰 폭으로 내렸다.
+   (연합뉴스 · 12/11 16:48)
+2. (환율) 원/달러 환율 6.5원↑
+   → 원/달러 환율은 11일 6.5원 상승한 1,327.7원에 마감했으며, 장중 한때 1,335.3원까지 상승하는 모습이었다.
+   (연합뉴스 · 12/11 16:05)
+3. (정책) 우리은행, 금리 최대 0.36%p 인하
+   → 우리은행은 오는 17일부터 주택담보대출과 전세대출 금리를 최대 0.36%p 인하한다고 발표했다.
+   (연합뉴스 · 12/11 15:58)
+4. (기타) 최태원 "집무실에 호미 두고 결기를 다진다"
+   → 최태원 대한상공회의소 회장이 AI 산업과 반도체 수요에 대해 언급하며 변화를 예고했다.
+   (연합뉴스 · 12/11 16:51)
+5. (기타) 美 긴축·AI 부채 우려로 증시 급락
+   → 미국 연준의 긴축 우려 속에 삼성전자와 SK하이닉스가 각각 5.89%와 8.12% 급락하며 외국인 순매도가 이어졌다.
+   (연합뉴스 · 12/11 16:18)
+
+[흐름·전망]
+• 단기적으로 증시와 채권시장에서 외국인의 매도세가 지속될 가능성이 높아 보인다.
+• 물가 상승과 금리 인상의 불확실성을 반영하며 환율이 불안정하게 변동할 것으로 예상된다.
+• 우리은행의 금리 인하 정책이 주택 시장에 어떤 영향을 미칠지 주목할 필요가 있다.
+• AI와 반도체 산업 관련 투자 심리가 회복되기 위해서는 자금 조달의 안정성 확보가 중요할 것이다.
+
+📈 해외주식 PART
+🧭 [TSLA] 새로운 재료 없이 중립적인 흐름 지속
+
+📰 [TSLA] EXCLUSIVE: Europeans split on Tesla's self-driving tech as EU vote nears
+   (Reuters · 12/11 16:06)
+🏷 중립 | 유럽, 테슬라 자율주행 기술 반응 갈려 | EU 투표 결과는 불확실함 | 0
+🔗 https://news.google.com/rss/articles/CBMivAFBVV95cUxNNU11RmpmeFRWdVRjbHR2VFVlNmE3X2tjQnA2WHZ1VzN2ZVUxelVNcEFteDVTaU9YcUtWLTlzRzRLdEJjTnFCYldOeFNuMW5vS3Mwb0JVa29EbEF2REoxOXdEYkZwa3Ytdkg3OHpvaldCVWJpd25mVkxMcEo1bWpBNk1ydG50ZjR5cVRhd2hmTjJxLUFPUE1fZzFtZ0J3Yk1ZMEZpWUwyNU9EN3haWXVRdEZtU3ZKV2xxOE1VTQ?oc=5
+→ 유럽에서 테슬라의 자율주행 기술에 대한 의견이 분분하며, 이와 관련된 EU 투표가 다가오고 있습니다. 이는 테슬라의 기술 승인에 영향을 미칠 수 있어 보유자들에게 주목해야 할 사안입니다.
+
+📰 [TSLA] SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally
+   (Yahoo Finance · 12/11 13:17)
+🏷 호재 | 테슬라 손실에도 스페이스X 선전 | 스페이스X 성공적 허가 소식 | 0
+🔗 https://stocktwits.com/news-articles/markets/equity/spcx-tesla-merger-fallout-outrun-rklb-vsat-asts-slide-earnings-shine-off-pl-rally/cN5Fx1nR9UF?.tsrc=rss
+→ 스페이스X가 500억 달러 규모의 AI 캠퍼스 허가를 획득한 소식이 전해졌습니다. 이는 테슬라와 간접적으로 연관된 긍정적인 뉴스로 볼 수 있습니다.
+
+📰 [TSLA] Tesla Roadster Makes A Surprise Appearance At SpaceX Starbase
+   (Motor1.com · 12/11 12:52)
+🏷 중립 | 테슬라 로드스터, 스페이스X 등장 | 브랜드 마케팅에만 관련됨 | 0
+🔗 https://news.google.com/rss/articles/CBMidEFVX3lxTE9xUWFrMUgzcHd3TGk4aU5yT3pxVmxvbkpSY0FQRTUzOFp2bzBSOEhmQXQ1WnQ4SVNLMXcwSFZyYlF4UWx2eHhhbFY4cDZMaXpSS1Q0d0xENWJSVTRQS2dZcGFoT2hIV1NhcnlXMXZhZ0NTRWFa?oc=5
+→ 테슬라 로드스터가 스페이스X 스타베이스에 나타났습니다. 이는 브랜드 인지도와 마케팅에 긍정적인 영향을 미칠 수 있습니다.
+
+🧭 [RDW] 해병대 주문과 캐나다 진출로 성장 기대감 상승
+
+📰 [RDW] BBAI vs RDW
+   (Quantisnow · 12/11 01:00)
+🏷 제외 | RDW와 BBAI 비교 기사 | RDW에 직접적인 뉴스가 아님 | 0
+🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hWkJrcU9XUlE5OGpudTQtTGlZbG5ZbTc1ZEJtaXZ3TEprQnJtbGU0Y0NaSFFJR1NhalYzeHNuUHhtZFRCQWcxMzlMTkhSY0pPRHNhOURuTDEwQQ?oc=5
+→ 이 기사는 RDW와 BBAI의 성과를 비교하고 있습니다. 그러나 RDW에 대한 직접적인 영향은 적습니다.
+
+📰 [RDW] Can Redwire's Marine Corps Orders Strengthen Its Stalker UAS Business?
+   (Yahoo Finance · 12/09 20:33)
+🏷 호재 | RDW, 해병대 주문으로 기회 확대 | 주문 증가로 사업 기회 확대 | 0
+🔗 https://finance.yahoo.com/technology/articles/redwires-marine-corps-orders-strengthen-113300332.html?.tsrc=rss
+→ RDW의 해병대 주문이 Stalker UAS 사업에 긍정적인 영향을 미치고, 방산 관계를 강화하여 추가 비즈니스 기회를 열고 있습니다.
+
+📰 [RDW] Redwire (RDW) Wins Canada Drone Marketplace Spot While Undervalued Narrative Holds
+   (Simply Wall St · 12/09 19:14)
+🏷 호재 | RDW, 캐나다 드론 시장 진출 | 시장 진입으로 성장 가능성 증가 | 0
+🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxNTUl1Y2IyMTJtY2djaURlZnc4OXdTdlBKeDB5Qm1kSmJlektoQ3hzMEk2T1dmM3BScXNjQW5rQk5FOC1ORTJwZUd3aEhWbFNwUTJma1dNY25OVi1CSF9rMjVhZVQtdXhPcXZTNTI3blNmNl9DQ1RXTXpfdGZxRGEydHdTeDBUUWdoT0pZZHZYNjV6YWVKQ3pFaV9QN1p2UTY4WUF0VTV2RUl1c1lDZm8xZUhxLU9NYXNNM3g0VldSLTZnWE9aNGlR0gHMAUFVX3lxTE9lTWxtVm90R2QxRUYxRy10bEJWZEZvOW16Z1ZxaW5tWjVHaHRpNGlIdzB0b2s2eWNaWTBJbHdqZFFoWUJ0Wmk4QzZTZmRvZ0JNNXlDV0YxcnZYd1ZCTE9MUm0tclh2ZnZQZnZ6bEVkcFFOZE1nZDlnZ0FnWWNSRDVHdjVlSkpTX2RtbDZ5dF9Ka1dzUVdLbFVRU1NTLXlnVzBPSXBDZmYtTUZoZXFacW1BSms2RGRiQTdjTnFNX005NTg2azJTRWozclRLXw?oc=5
+→ RDW가 캐나다 드론 마켓플레이스에 선정되며 새로운 기회를 확보했습니다. 이는 RDW의 가치 저평가 관점에서도 긍정적인 신호로 해석될 수 있습니다.
+
+🧭 [IREN] 특별한 새 소식 없이 부정적 흐름 지속
+
+📰 [IREN] CRWV, NBIS, IREN In Focus: Broadcom Says It Won’t Pursue Standalone Neocloud Deals Unless Top 5 Chip Customers Are Behind Demand
+   (Yahoo Finance · 12/11 13:30)
+🏷 중립 | Neocloud 거래 관련 브로드컴 발표 | 주요 소식이 없어 영향 적음 | 1
+🔗 https://stocktwits.com/news-articles/markets/equity/crwv-nbis-iren-in-focus-broadcom-says-it-won-t-pursue-standalone-neocloud-deals-unless-top-5-chip-customers-are-behind-demand/cN5FxuNR9UY?.tsrc=rss
+→ 브로드컴이 Neocloud 거래는 주요 반도체 고객의 수요가 뒷받침되지 않으면 진행하지 않겠다고 발표했습니다. AI 데이터 센터 건설과 관련해 Neocloud 운영자들은 부채 문제로 어려움을 겪고 있습니다.
+
+📰 [IREN] Anthropic Shares Drop 2.8% in Overnight Trading - NVIDIA (NASDAQ:NVDA), IREN (NASDAQ:IREN)
+   (Benzinga · 12/11 12:47)
+🏷 악재 | 안소프 주식 2.8% 하락 | 안소프 주가 하락으로 영향 | 0
+🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHZkX3JKT3p0QUtZNi1zdXFaMy1qSUpTc2FxVUhoNDhBMXJFbUpSWF9QSUdEVjBhS2NBVWxCOEVqUzVRRFJvOHpRR0pfUGxzeVBLWXljeDZFR2V4ZDBxR3RsWjZscDlIN2FkbUh4UGVabXg0a1JzOXh4T1ZUQWYxbUIzVnk4SXBjNTAtSXE4R1ZCd0gwUmxnR0lMMDY0c0ZNbVNZWDh3bnRNRTYxRWs3cnRKWE5VV1U2QWptbzFR?oc=5
+→ 안소프의 주가가 2.8% 하락했습니다. 이는 IREN의 주가에 부정적인 영향을 미칠 수 있는 요소로 판단됩니다.
+
+📰 [IREN] Jim Cramer: Neoclouds Are “the Most Endangered” in AI. CoreWeave and Nebius Have Nowhere to Hide
+   (Yahoo Finance · 12/11 10:45)
+🏷 악재 | AI 네오클라우드 위기 경고 | 자금 조달 압박으로 인한 위험 | 0
+🔗 https://www.tikr.com/blog/jim-cramer-neoclouds-are-the-most-endangered-in-ai-coreweave-and-nebius-have-nowhere-to-hide?ref=yahoofinance&tlnk=yf-261210-g8498vv9&.tsrc=rss
+→ 짐 크래머는 AI 분야에서 네오클라우드가 가장 위협받고 있다고 언급했습니다. 특히, IREN을 포함한 일부 기업들이 자금을 차입해 용량을 구매하기 때문에 자금 조달 압박에 더 취약하다고 지적했습니다.
+
+🧭 [RKLB] 록히드와의 협력 강화로 긍정적 흐름 예상
+
+📰 [RKLB] SPCX Shakes Off Tesla Merger Fallout To Outrun RKLB This Week — VSAT And ASTS Slide As Earnings Take The Shine Off PL’s Rally
+   (Yahoo Finance · 12/11 13:17)
+🏷 중립 | RKLB 주가에 중립적인 뉴스 | RKLB에 직접 영향 없음 | 0
+🔗 https://stocktwits.com/news-articles/markets/equity/spcx-tesla-merger-fallout-outrun-rklb-vsat-asts-slide-earnings-shine-off-pl-rally/cN5Fx1nR9UF?.tsrc=rss
+→ SpaceX가 500억 달러 규모의 AI 캠퍼스 허가를 받았으며, Planet Labs는 최대 계약을 발표했지만 실적 발표 이후 주가가 하락했습니다. 해당 기사 내용은 RKLB에 직접적인 영향을 미치지 않아 중립으로 평가됩니다.
+
+📰 [RKLB] RKLB Stock In Spotlight As Lockheed Books Missile Defense Test — Rocket Lab Revisits Iridium’s FCC Clash With SpaceX
+   (Yahoo Finance · 12/11 12:03)
+🏷 호재 | 로켓랩, 미사일 방어 시험 소식 | 록히드와의 계약 소식 | 0
+🔗 https://stocktwits.com/news-articles/markets/equity/rklb-stock-lockheed-missile-defense-test-rocket-lab-iridium-fcc-clash-spacex/cN5FvSDR9Uk?.tsrc=rss
+→ 로켓랩이 록히드 마틴과 함께 미사일 방어 시험에 참여하게 되었습니다. 이는 호재로 작용할 가능성이 있으며, 차세대 위성 기술에 대한 기대도 증대되고 있습니다.
+
+📰 [RKLB] Rocket Lab to Launch HASTE Mission for Lockheed Martin Demonstration
+   (Yahoo Finance · 12/11 06:05)
+🏷 호재 | 로켓랩, 록히드와 HASTE 미션 발표 | 록히드와의 협력 강화 | 0
+🔗 https://finance.yahoo.com/technology/articles/rocket-lab-launch-haste-mission-210500293.html?.tsrc=rss
+→ 로켓랩이 록히드 마틴과 함께 HASTE 미션을 실행하여 미사일 방어 시스템을 시연할 예정입니다. 이는 RKLB의 기술력과 파트너십을 강화하는 기회로 보입니다.
+
+🧭 [COHR] COHR, 실적 호조 속 AI 수요 불확실
+
+📰 [COHR] Coherent (COHR) After Record Datacenter Revenue And Margin Goals Still Looks Undervalued
+   (Yahoo Finance · 12/11 00:11)
+🏷 호재 | COHR, 데이터센터 수익 급증 | 실적 상승 및 마진 목표 상향 | 0
+🔗 https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-record-datacenter-revenue-151135105.html?.tsrc=rss
+→ COHR는 AI 활용으로 데이터센터 및 커뮤니케이션 부문에서 기록적인 수익을 달성했습니다. 인듐 인화물 생산 증가로 더 높은 마진 목표를 설정했습니다.
+
+📰 [COHR] What Makes Coherent Corp. (COHR) an Integral Component of Semiconductor Supply Chain?
+   (Yahoo Finance · 12/10 08:18)
+🏷 호재 | COHR, 반도체 공급망 핵심 기업 | COHR의 중요성 재확인 | 0
+🔗 https://finance.yahoo.com/technology/articles/makes-coherent-corp-cohr-integral-231818218.html?.tsrc=rss
+→ COHR이 반도체 공급망에서 중요한 역할을 하고 있으며, 최근 발표된 리스트에서 8위에 올랐습니다. 이는 COHR의 시장 위치와 중요성을 재확인시켜 줍니다.
+
+📰 [COHR] Coherent Corp. (COHR) Dropped Despite Strong AI Demand: Could Optical Networking Drive Its Next Rebound?
+   (Yahoo Finance · 12/10 04:54)
+🏷 중립 | COHR, AI 수요에도 하락 | 정보 부족으로 영향 판단 어려움 | 0
+🔗 https://finance.yahoo.com/markets/stocks/articles/coherent-corp-cohr-dropped-despite-195411500.html?.tsrc=rss
+→ COHR는 AI 수요 증가에도 불구하고 하락세를 보이고 있다. 이와 관련해 광학 네트워킹이 향후 반등을 이끌 수 있을지 주목된다.
+
+🧭 [AAOI] AAOI, 엔비디아 경고 및 Ciena 실적 부진 영향 받아
+
+📰 [AAOI] Form 144 APPLIED OPTOELECTRONICS For: 10 December By Investing.com
+   (Investing.com India · 12/11 13:48)
+🏷 중립 | AAOI 공시 내용 | 주식 매각 계획의 공시 | 0
+🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxPeVA3WjFnZGtEbzI4bU5FckNKa2JxR3RfNWJaQWlQUmUwX3hNWFRpNC1VRS1oOU5zMGc1N2pybHhhcWRKc05aQUtTTkZEZ294WWdaTVRCQjY1UEI4ajZOTGdtbnVwWnhGRC1iUmFvRE1Xa2daQzNncDg1NzFUVnI5VDZ0Q0RsLThycHZ4QlU0Wi1fVVJCU0pWWjhZSFA0T3hvZGhzR2g5a0xBQkhHQ1E?oc=5
+→ AAOI가 12월 10일자로 Form 144를 제출했습니다. 이 문서는 주식 매각 계획을 나타내며, 시장에 미치는 영향이 있을 수 있습니다.
+
+📰 [AAOI] Marvell Sinks 6% on Nvidia’s Neocloud Warning; CEO Says Demand Isn’t Slowing
+   (Yahoo Finance · 12/11 06:21)
+🏷 악재 | 마벨, 엔비디아 경고에 하락 | 엔비디아 경고로 AAOI 부정적 영향 | 0
+🔗 https://www.tikr.com/blog/marvell-sinks-6-on-nvidias-neocloud-warning-ceo-says-demand-isnt-slowing?ref=yahoofinance&tlnk=yf-261210-j4hm4gf9&.tsrc=rss
+→ 마벨 주가가 엔비디아의 클라우드 자금조달 지연 경고로 6% 하락했다. 이러한 sell-off은 AAOI에 부정적인 영향을 미친 것으로 분석된다.
+
+📰 [AAOI] Credo Sinks 8% as Ciena’s Earnings Miss Deepens AI Networking Selloff: Barclays Sees “Endless Pessimism”
+   (Yahoo Finance · 12/11 05:59)
+🏷 악재 | Ciena 실적 부진, AAOI 영향 | Ciena 실적 부진으로 영향 | 0
+🔗 https://www.tikr.com/blog/credo-sinks-8-as-cienas-earnings-miss-deepens-ai-networking-selloff-barclays-sees-endless-pessimism?ref=yahoofinance&tlnk=yf-261210-fjcvcvqx&.tsrc=rss
+→ Ciena의 실적이 예상에 미치지 못하면서 AI 네트워킹 관련 주식들이 하락했습니다. AAOI도 이 영향을 받고 있으며, 시장의 부정적인 분위기가 이어지고 있습니다.
+
+
+🪙 코인 PART
+🧭 [BTC-USD] 비트코인 관련 새 재료 없어 보임
+
+📰 [BTC-USD] AI won't break Bitcoin any time soon as it's too costly, Bybit boss says
+   (The National · 12/11 16:18)
+🏷 호재 | AI가 비트코인을 위협하지 않음 | AI의 위협 감소 가능성 | 0
+🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxQb3JpWFpEWk1fMFhhZV8wOVRMTzFrbDBVZ2VQaHZVSTNQM0xtYnNzZnlENjFsVVRwLW13NzhKaVJUTWQya0xWYmZJdFBCS1dHWkpjajVmaTN4LXh1UkpTdUxqN0lLRWp2cGhIOWxqZGh2dU1qaHJuNDVjQm00UkhaRzVHcDZVNnZHT25vM2tVQ012ZHpYTDVBazJhajNQemJGaUZOLWtHcWRUWUVGNGpjQm5UcFhLNUsweWNEaklKcVZMUWpoTTFlWW1IOA?oc=5
+→ Bybit CEO는 현재 AI가 비트코인에 위협이 되지 않는다고 밝혔습니다. 이는 비트코인을 보유한 투자자에게 긍정적인 신호로 해석될 수 있습니다.
+
+📰 [BTC-USD] Goldman pulls the plug on its Bitcoin income ETF before it ever launches
+   (CoinDesk · 12/11 15:06)
+🏷 악재 | 골드만, 비트코인 ETF 계획 중단 | 골드만 ETF 중단으로 투자자 신뢰 저하 | 0
+🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxNM1F3N2dLbHVXdVBianRVSHNHNm5hQlpNcUlnbXpmNVlmdHhMN2VsUmI0aE53MTc5RWJNc1g1eTNXazlrYmw4anV3T2FWRk0yaE0wMjdtWkdOVnlBYi1hNnRJNUVtVjgtTVpaaEp4dno2MjFQTDIya18tWGk3amdzdE1DTmp1Zk5iOWN0RW92VVFyaGIwTzJ5akVXM3lOQzhBb2NweUw5enBIbHBBMWYydGNleXFIZzQ?oc=5
+→ 골드만삭스가 비트코인 수익 ETF를 출시하기 전에 계획을 중단했습니다. 이는 비트코인 시장에 대한 신뢰를 저하시킬 수 있는 소식입니다.
+
+📰 [BTC-USD] Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed
+   (Yahoo Finance · 12/11 15:00)
+🏷 악재 | Cramer의 비트코인 마진 경고 | 레버리지 거래자에 대한 경고 | 2
+🔗 https://beincrypto.com/cramer-margin-warning-bitcoin-leverage/?.tsrc=rss
+→ Jim Cramer가 비트코인에 대한 마진 경고를 반복했습니다. 금리가 상승하는 가운데 레버리지 거래자들을 시험하는 시점에서 이러한 경고가 주목받고 있습니다.
+
+🧭 [ETH-USD] 이더리움, 하락 위험과 보안 우려 커져
+
+📰 [ETH-USD] Ethereum Developers Cut Hegotá Scope for Quantum Defense
+   (The Defiant · 12/11 16:34)
+🏷 악재 | 이더리움, 양자 방어 범위 축소 | 보안 관련 불확실성 증가 | 0
+🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxQV3hGVi1kZVROMmEyMHc0SmZSdUtTWXREWmtzcmhIVEdwemdKLW5YdmdITENiT3NHSzdNLXZVbU5rNW90dUc4alp5dUJHWFRjS2pRX1o0NGFNRzRLckRBZlJ3bE1wV3ZNUU16ck1CdzZIaHV6VE5TQ24yY3NvMURTbmxiaURUajE1Z3o1RFpWWjJQaExUSm9oTTdjaC1BZw?oc=5
+→ 이더리움 개발자들이 양자 방어 프로젝트의 범위를 줄이기로 결정했습니다. 이는 보안 측면에서 불확실성을 야기할 수 있습니다.
+
+📰 [ETH-USD] Crypto Today: Further downside risk for Bitcoin, Ethereum and Ripple
+   (www.tmgm.com · 12/11 16:19)
+🏷 악재 | 비트코인·이더리움 추가 하락 위험 | 추가 하락 위험 언급 | 0
+🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ1EyclFrWmszRnF0bFRTQ2J3RlRYVnhmU0NZQThnMWxzRjJtUWdQaU1McG9yQ0xtLXZGd3JHVlk0SDRoZThGN0xFdDVNOXM2bjZyUHhzNHZ5UzdQWDd4TEE4d2Y0SzkwcXpqRXQ1LTZlMmdKMHNOVGthOHA2amt4SXRlYXFYZlJCMkV2UUZ2UElXOHR0el94RWx0ckd5TTMzRWppNUdaWV9DSFNmdl9OMktwc1VObWlHdkNKTGltNm4wc1U2UDhRYmhDSHRBMmNn?oc=5
+→ 현재 비트코인과 이더리움은 추가 하락 위험에 직면해 있습니다. 시장 전반에 부정적인 분위기가 감지되고 있어 투자자들은 주의가 필요합니다.
+
+📰 [ETH-USD] Crypto Today: Bitcoin, Ethereum, and Ripple at risk of further weakness
+   (FXStreet · 12/11 16:12)
+🏷 악재 | 이더리움과 비트코인 약세 위험 | 약세 위험 경고로 인한 우려 | 0
+🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlB4dG51aXd0ekZhOGJKTnBjRElvMGRFUHl1dDkxLVhOeDE4MVU1UGNTODJSeHJ5NnJrNUJ0ZWpsaTAtLVBrWWtCLUR1Zk5WSkl1ZGd2U09SSjhlcUZGMmRTbWVjeDk0cVRxdjJOcC1Vd1pvMWY1STVxV1lSVVp1V2JaT1JoaWpJd2lrT09feTZ0eUNhQjRyOUFyVXFIWERXUVoxV0IxbkcwcDlabXMtNXJSTXYyNy04YUNDLXlIbTRmTHg4eURn?oc=5
+→ 비트코인과 이더리움, 리플이 추가적인 약세 위험에 직면하고 있다는 분석이 나왔습니다. 이는 시장의 전반적인 불확실성을 반영하는 것으로, ETH 보유자에게 우려를 낳을 수 있습니다.
+
+🧭 [SOL-USD] 솔라나 가격 하락으로 부정적 영향
+
+📰 [SOL-USD] Solana Beach father rallies for Spanish dual-language program at local schools
+   (cbs8.com · 12/11 14:47)
+🏷 중립 | 솔라나 비치 교육 프로그램 논의 | SOL-USD에 직접 영향 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRWRsN1ZLcVpTWTRwYVU2TjlnZzRiOFVMRUxyVE80SVNCZGpTb3RwX3d5dXhybDVkNDNZNGFSOXZWZE0yeDE5N1UtZ0dUelpSVjVFSnc4S21XTklZRVNZM0E0NHpralNVblF4VU9VajkzVnJqOThITDdpcmpqb2hCWHNJUTJGdWJnTGNZVWhMekQyWTNBaU9ZLVFsQ0gteDNPWWd5UHRoMS04YXdnZEp2dHZQdDdET2trRk1DZ3ZOXzR6cVV4VERuNUFvRmFLRXlDVk9qODA3OTc4Zw?oc=5
+→ 솔라나 비치의 한 아버지가 지역 학교에서 스페인어 이중 언어 프로그램을 추진하고 있습니다. 이 프로그램은 지역 사회의 다문화 교육을 증진할 것으로 기대됩니다.
+
+📰 [SOL-USD] Solana Beach father starts petition for Spanish dual-language program
+   (cbs8.com · 12/11 14:40)
+🏷 중립 | 솔라나 비치 스페인어 교육 청원 | SOL과 직접적 관련 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ01WazBEckI3ZE5La0lwOTJRSlRWdHpTS0dDVUI5YXhmaE1Scjk4RmNIc2dNdU1UNE5xejFQMlNiam80cVJHRjExTU5Cam9Hak5hSTRyaG9SRzV4bW5pMWt1U2s3c2tzLXhzRU9LX0dyeVlnQlJ3UDJIMUY2M215MEpvN1lVRTg0OFVjZU15OVRWaHNEMEZheUloRG9LMU5SdmhtWWVIRWQ3OThGS2FFdDhaYUpHTVprU1V3TXVMM0czVG5weWt2dUF6Z2gwSV9Zc2M1Wlp6c01qOVVSdnduNUczOWp6RUU?oc=5
+→ 솔라나 비치의 한 아버지가 스페인어 이중 언어 프로그램을 위한 청원을 시작했습니다. 이는 지역 사회의 교육 혁신을 위한 노력으로 보이며, SOL 보유자에게는 직접적인 영향이 없습니다.
+
+📰 [SOL-USD] Solana (SOL) falls 5.13% over 21-hour window to 11 December 2026
+   (Global Banking & Finance Review · 12/11 13:43)
+🏷 악재 | 솔라나 5.13% 하락 소식 | 가격 하락으로 인한 부정적 영향 | 0
+🔗 https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRTROTFhXaWNnS1E1VUZocVNCQUdVbTdGZmdVS0VhaDREUFZFanNHd29uVzZYdjY5WTg5eW90U0V1Y0VOTG1vc1UyTXpmc2hsX29yZTZCWGJlWG1JY2o1V3V5Vk9BaDljOF9yeWdTeFpIOW91WUFkcTNMaTIzQVpIZGhFWGRQcUZh?oc=5
+→ 솔라나(SOL)가 21시간 동안 5.13% 하락했습니다. 이 하락은 투자자들에게 부정적인 신호로 작용할 수 있습니다.
+
+🧭 [BMNR] BMNR 주가 급등 및 저점 상승으로 긍정적 흐름 지속
+
+📰 [BMNR] BitMine Immersion Technologies, Inc. (BMNR) Stock Price and Data
+   (Business Insider · 12/10 21:11)
+🏷 제외 | BMNR 주가 및 데이터 업데이트 | 새로운 사실 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PS19KVlJiamJ3SGJNSmlsTlpXTl9obXMwWjN3VTdLUnVvYTAwSDB5OGU3YmVpZmRQUF9oUGJFNVpkX3NkUl9zaTNEcWYyZ0JINldPWnpfS2lvNEtmTzFGMVFJUzAtQXow?oc=5
+→ BitMine Immersion Technologies 의 최신 주가 정보와 관련 데이터를 제공합니다. 이는 BMNR 보유자에게 중요한 시장 동향을 이해하는 데 도움이 될 수 있습니다.
+
+📰 [BMNR] Bullish, Bitmine Immersion Technologies, Twenty One Capital, Circle Internet Group, and Coinbase shares skyrocket, what you need to know
+   (StockStory · 12/10 16:38)
+🏷 호재 | BMNR 주가 급등 소식 | BMNR 주가 급등으로 긍정적 | 0
+🔗 https://news.google.com/rss/articles/CBMimwJBVV95cUxPXy1CQVhnM2pIYnBfbklSV1J6bXBmTm4ydVhJRXN2QTZwR3F5MllaSFp2X29zdng2SXd3X3MyT09sUzdPRnEyOUhCQU9CZ0dySFdHUUUtQ3AxalEwTmdIWERZOXRLbUtPZEszUzdPZ1U0MGJRZElXQUVpWXI2N2ZiM2VKZG00UWFsdXppV1BSb0ZINFJ6cDhIdERjOEdWSERLTjlKcExkc2FuNDg0NzRIQ2k0LVRJTVRXZnpDdmxhWUphTTRaTk84Z081eG1BcHlXdmd1VnVpMnh1WnR6NHNCSnRpaXR5S2JON3N4RHphTFA0NGRMUThKNjJqbzhYZHZKTGQ2dGxYMS1pQnp5MEE2WHlKNGx0MFlhVG9N?oc=5
+→ BMNR을 포함한 여러 기술 기업의 주가가 급등했습니다. 이러한 상승세는 BMNR 보유자에게 긍정적인 영향을 미칠 것으로 보입니다.
+
+📰 [BMNR] Is BitMine Immersion Technologies (NYSE:BMNR) Holding 5.6% Above Its 52-Week Low as Ether Weakens?
+   (kalkine.ca · 12/10 02:10)
+🏷 호재 | BMNR, 52주 저점 대비 상승 | 52주 저점 상승은 긍정적 | 0
+🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxNY3o4dEVZX3lodGM0LThSb0UwM2NsNk1QZlo1cjZ2RnB4aGg4U2piQXlkQm40Ni1pdkk3clJGYjV3THpicHc2VHRYY0M5TC1aeWpyQkFQLUVxd284dWFXNkVfakV3RURIZUZkQ2gta09pUHoyNWNIVnVQRU1wSkxIT3FMV2VwTnkwcGFzVGl4dW5FQno4TmRPTmpqaDJpX29xY2JxZ3Q3WXZPeFpwSnlwVjM2dlJWUWZoaGlvcFRia1ZVekJxYnc?oc=5
+→ BMNR은 최근 이더의 약세에도 불구하고 52주 저점 대비 5.6% 상승하고 있다. 이는 BMNR 보유자에게 긍정적인 신호일 수 있다.
+
+
+🌐 코인시장 PART
+
+[오늘 한눈에]
+오늘 암호화폐 시장은 미국의 금리 인상 우려와 AI 관련 투자 경고로 비트코인 가격이 급락하며 전반적으로 약세를 보이고 있다. 특히 비트코인은 다시 4만 달러대로 하락하며 투자 심리가 위축되고 있다.
+
+[핵심 뉴스]
+1. (ETF) 골드만, 비트코인 인컴 ETF 출시 포기
+   → 골드만삭스가 비트코인 인컴 ETF의 출시를 취소했다. 이는 시장 내 불확실성과 규제 환경이 여전히 복잡하다는 점을 반영한다.
+   (Finviz · 12/11 11:12)
+2. (규제) 미 판사, 코인베이스 스테이킹 증권성 없다
+   → 미국 법원이 코인베이스의 스테이킹 서비스에 대해 증권성이 없다고 판결하면서 가상자산 규제에 중요한 이정표가 되었다.
+   (블루밍비트 · 12/11 15:44)
+3. (시세) 비트코인, 6400만원대로 하락
+   → 미국의 긴축 우려로 비트코인이 6400만원 이하로 떨어졌다. 이는 글로벌 가격 하락과 연관이 있다.
+   (신아일보 · 12/11 08:38)
+4. (시세) 비트코인, 레버리지 부담 가중
+   → 비트코인의 가격 하락은 레버리지 효과의 영향으로 절대적인 투자 압박을 받는 상황이다.
+   (Yahoo Finance · 12/11 15:00)
+5. (시세) 비트코인, 5.78% 급락
+   → 비트코인이 5.78% 급락하며, 투자자와 기관들이 가격 변동성에 주의하고 있다.
+   (핀포인트뉴스 · 12/11 08:34)
+
+[흐름·전망]
+• 현재 비트코인 가격 하락은 금리 인상 및 시장의 불확실성이 크게 작용하고 있어 추가적인 변동성이 예상된다.
+• 규제 변화가 지속적으로 감지됨에 따라, 관련 국면에 대한 투자자들의 주의가 요구된다.
+• 고려해야 할 주요 포인트는 향후 금리 및 가상자산 규제의 진전과 이에 따른 투자 심리의 변화다.
+
+📊 공포탐욕지수
+  - CNN 기준: 24 (Extreme Fear)
+  - 크립토 기준: 5 (Extreme Fear)
+
+
+🏘️ 부동산 PART
+
+[오늘의 부동산 한눈에]
+오늘 부동산 시장은 대출 금리 인하와 함께 매매 시장의 관망세가 뚜렷하게 나타나고 있다.
+
+[핵심 뉴스]
+1. (금리) 우리은행, 17일부터 주담대·전세대출 금리 최대 0.36%p 인하
+   → 우리은행은 17일부터 주택담보대출과 전세대출 금리를 최대 0.36%p 인하한다고 발표하였다.
+   (연합뉴스 · 12/11 15:58)
+2. (매매) 강남3구發 집값 하락세, 서울 전역 번질까
+   → 서울 아파트 매매가격 상승폭이 줄어들면서 강남권을 포함한 하락세가 확산되고 있으며, 서울의 매수우위지수는 44.4로 연속 하락 중이다.
+   (매일경제 · 12/11 10:53)
+3. (정책) 이 대통령 “강남 등 집값 하락세 확산…급격한 변동 유의해야”
+   → 이 대통령은 강남 등 일부 지역의 집값 하락세가 확산되고 있는 점을 강조하며 급격한 가격 변동에 유의해야 한다고 말했다.
+   (문화일보 · 12/11 16:46)
+4. (전세) 집값은 꺾였는데 전셋값은 10% 상승…갈 곳 좁아지는 무주택자
+   → 집값은 하락세를 보이고 있으나 전세가격은 10% 상승, 무주택자들의 선택지가 더욱 좁아지고 있다.
+   (데일리팝 · 12/11 16:20)
+5. (공급) HUG, 정비보증 신탁사 상환책임 부담 완화…주택공급 확대 지원
+   → HUG는 정비사업을 통한 주택 공급 확대를 위해 신탁사의 상환 책임 부담을 완화하는 제도를 발표하였다.
+   (연합뉴스 · 12/11 10:45)
+6. (재건축) 현대건설, 내년 도시정비 최대어 잠실 장미아파트 재건축 참여
+   → 현대건설은 송파구 잠실 장미아파트 재건축 입찰에 참여하며, 해당 사업은 최대 5,129가구로 재조성될 예정이다.
+   (연합뉴스 · 12/11 11:46)
+
+[흐름·전망]
+• 금리 인하가 매수 심리 회복에 긍정적인 영향을 미칠지 주목할 필요가 있다.
+• 서울 강남권의 집값 하락세가 다른 지역으로 번질 가능성이 있으므로 주의가 요구된다.
+• 정비사업 관련 제도 개선은 향후 공급 확대에 기여할 것으로 보인다.
+• 대규모 재건축 사업의 활성화가 지역 부동산 시장에 미치는 영향도 지켜봐야 한다.
+
+💬 트럼프 PART
+
+[오늘 한눈에]
+트럼프 전 대통령은 연준의 금리 정책이 시장에 부정적인 영향을 미치고 있으며, 이를 조정해야 한다고 주장했습니다. 그는 이란과의 군사적 상황에 대해서도 언급하며, 미군 철수가 불가능하다고 밝혔습니다.
+
+[주요 발언]
+1. (경제) 트럼프는 연준의 금리 정책이 주식 시장에 큰 타격을 주고 있으며, 금리를 낮출 경우 국가의 재정적 이익이 증가할 것이라고 주장했습니다.
+   (Truth Social · 12/11 04:12)
+2. (외교) 트럼프는 이란과의 전쟁에서 승리하고 있다고 주장하며, 민주당의 군대 철수 요구는 받아들일 수 없다고 강조했습니다.
+   (Truth Social · 12/10 20:12)
+
+[시장·경제 관련]
+• 연준의 금리 정책과 관련하여 트럼프는 시장에 대한 부정적 영향과 금리 인하의 필요성을 지적했습니다.
+
+[흐름·전망]
+• 트럼프의 발언은 연준의 금리 정책에 대한 재정적 압박을 일으킬 가능성이 있습니다.
+• 이란과의 군사적 긴장이 계속될 경우 외교적 대화에 영향을 미칠 수 있습니다.
+• 연준의 정책 변화 여부에 따라 경제 전반에 대한 트럼프의 영향력이 어떻게 작용할지 주목해야 합니다.
+
+※ 트럼프 본인의 소셜미디어 발언으로, 사실 여부는 별도 확인이 필요합니다.

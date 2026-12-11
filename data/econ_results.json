@@ -1056,10 +1056,10 @@
 "name": "Tankan Large Manufacturing Index",
 "dt": "2026-12-13T23:50:00Z",
 "act": null,
-"cons": null,
+"cons": "26",
 "prev": "24",
 "act_n": null,
-"cons_n": null
+"cons_n": 26.0
 },
 "905878e9-2ccd-4c4a-9c76-f2d64513763b": {
 "name": "Producer Price Index ex Food & Energy (YoY)",
