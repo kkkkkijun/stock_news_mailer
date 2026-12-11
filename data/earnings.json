@@ -110,9 +110,9 @@
    ],
    "target": {
     "price": "$125.57",
-    "mean": "$235.63",
-    "range": "$130~$369",
-    "upside": "+88%",
+    "mean": "$232.60",
+    "range": "$130~$350",
+    "upside": "+85%",
     "upside_pos": true
    },
    "rec": {
@@ -485,7 +485,7 @@
    ],
    "target": {
     "price": "$271.98",
-    "mean": "$392.67",
+    "mean": "$392.16",
     "range": "$300~$500",
     "upside": "+44%",
     "upside_pos": true
