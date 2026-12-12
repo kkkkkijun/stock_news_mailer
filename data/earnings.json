@@ -110,14 +110,14 @@
    ],
    "target": {
     "price": "$127.53",
-    "mean": "$232.60",
-    "range": "$130~$350",
-    "upside": "+82%",
+    "mean": "$233.16",
+    "range": "$135~$350",
+    "upside": "+83%",
     "upside_pos": true
    },
    "rec": {
     "label": "매수",
-    "count": 59,
+    "count": 58,
     "buy": 51,
     "hold": 12,
     "sell": 2
