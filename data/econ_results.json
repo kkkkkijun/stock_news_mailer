@@ -1055,10 +1055,10 @@
 "5907dc02-8cc2-4974-bddd-a24269092fbb": {
 "name": "Tankan Large Manufacturing Index",
 "dt": "2026-12-13T23:50:00Z",
-"act": null,
+"act": "27",
 "cons": "26",
 "prev": "24",
-"act_n": null,
+"act_n": 27.0,
 "cons_n": 26.0
 },
 "905878e9-2ccd-4c4a-9c76-f2d64513763b": {
@@ -1388,6 +1388,33 @@
 "6a48d145-101f-40e4-8a2c-37d8b52ed30f": {
 "name": "S&P Global Services PMI",
 "dt": "2027-01-22T14:45:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
+},
+"57ee874c-f3c1-488e-9b0c-55a1d43d7de7": {
+"name": "Fed Interest Rate Decision",
+"dt": "2027-01-27T19:00:00Z",
+"act": null,
+"cons": null,
+"prev": "4.25%",
+"act_n": null,
+"cons_n": null
+},
+"b60dfe46-3e2f-4257-a6d6-e275b061713d": {
+"name": "Fed Monetary Policy Statement",
+"dt": "2027-01-27T19:00:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
+},
+"7ffe24b9-6acd-4ce3-8b46-ccc2967a9838": {
+"name": "FOMC Press Conference",
+"dt": "2027-01-27T19:30:00Z",
 "act": null,
 "cons": null,
 "prev": null,
