@@ -1064,10 +1064,10 @@
 "905878e9-2ccd-4c4a-9c76-f2d64513763b": {
 "name": "Producer Price Index ex Food & Energy (YoY)",
 "dt": "2026-12-15T13:30:00Z",
-"act": null,
+"act": "4.9%",
 "cons": "5.1%",
-"prev": "5%",
-"act_n": null,
+"prev": "4.7%",
+"act_n": 4.9,
 "cons_n": 5.1
 },
 "9f598e39-5cb7-4e2b-80eb-7161c3e7d67a": {
@@ -1273,7 +1273,7 @@
 "dt": "2027-01-13T13:30:00Z",
 "act": null,
 "cons": null,
-"prev": null,
+"prev": "4.9%",
 "act_n": null,
 "cons_n": null
 },

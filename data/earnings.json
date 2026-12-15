@@ -414,8 +414,8 @@
     "period": "26.12",
     "eps": "$3.19",
     "eps_range": "$2.69~$3.48",
-    "rev": "$142.3B",
-    "growth": "+15.36%",
+    "rev": "$142.27B",
+    "growth": "+15.20%",
     "growth_pos": true
    },
    "rev": {
@@ -426,8 +426,8 @@
     "period": "27.03",
     "eps": "$3.32",
     "eps_range": "$3.00~$3.70",
-    "rev": "$140.73B",
-    "growth": "+22.04%",
+    "rev": "$140.12B",
+    "growth": "+22.20%",
     "growth_pos": true
    },
    "quarters": [
@@ -472,7 +472,7 @@
      "label": "2026 4Q",
      "reported": false,
      "eps_est": "$3.19",
-     "rev": "$142.3B",
+     "rev": "$142.27B",
      "date": "2027-02-04"
     },
     {
@@ -480,12 +480,12 @@
      "label": "2027 1Q",
      "reported": false,
      "eps_est": "$3.32",
-     "rev": "$140.73B"
+     "rev": "$140.12B"
     }
    ],
    "target": {
     "price": "$266.59",
-    "mean": "$392.16",
+    "mean": "$392.34",
     "range": "$300~$500",
     "upside": "+47%",
     "upside_pos": true
@@ -493,7 +493,7 @@
    "rec": {
     "label": "적극 매수",
     "count": 55,
-    "buy": 53,
+    "buy": 54,
     "hold": 7,
     "sell": 0
    }
@@ -789,7 +789,7 @@
     "period": "26.12",
     "eps": "$0.50",
     "eps_range": "$0.36~$0.88",
-    "rev": "$29.07B",
+    "rev": "$29.05B",
     "growth": "+0.66%",
     "growth_pos": true
    },
@@ -801,7 +801,7 @@
     "period": "27.03",
     "eps": "$0.46",
     "eps_range": "$0.28~$0.90",
-    "rev": "$26.23B",
+    "rev": "$26.37B",
     "growth": "+11.06%",
     "growth_pos": true
    },
@@ -847,7 +847,7 @@
      "label": "2026 4Q",
      "reported": false,
      "eps_est": "$0.50",
-     "rev": "$29.07B",
+     "rev": "$29.05B",
      "date": "2027-01-28"
     },
     {
@@ -855,7 +855,7 @@
      "label": "2027 1Q",
      "reported": false,
      "eps_est": "$0.46",
-     "rev": "$26.23B"
+     "rev": "$26.37B"
     }
    ],
    "target": {
@@ -1157,10 +1157,10 @@
    ],
    "cur": {
     "period": "26.12",
-    "eps": "$-1.25",
-    "eps_range": "$-1.79~$-0.71",
-    "rev": "$288.85M",
-    "growth": "-4,225.26%",
+    "eps": "$-1.31",
+    "eps_range": "$-1.79~$-0.84",
+    "rev": "$284.6M",
+    "growth": "-4,450.17%",
     "growth_pos": false
    },
    "rev": {
@@ -1169,10 +1169,10 @@
    },
    "next": {
     "period": "27.03",
-    "eps": "$-1.28",
-    "eps_range": "$-2.42~$-0.15",
-    "rev": "$715.19M",
-    "growth": "-702.62%",
+    "eps": "$-1.58",
+    "eps_range": "$-2.42~$-0.74",
+    "rev": "$692.9M",
+    "growth": "-886.88%",
     "growth_pos": false
    },
    "quarters": [
@@ -1216,16 +1216,16 @@
      "cq": "2026-4",
      "label": "2026 4Q",
      "reported": false,
-     "eps_est": "$-1.25",
-     "rev": "$288.85M",
+     "eps_est": "$-1.31",
+     "rev": "$284.6M",
      "date": "2027-02-05"
     },
     {
      "cq": "2027-1",
      "label": "2027 1Q",
      "reported": false,
-     "eps_est": "$-1.28",
-     "rev": "$715.19M"
+     "eps_est": "$-1.58",
+     "rev": "$692.9M"
     }
    ],
    "target": {
@@ -1486,7 +1486,7 @@
     "upside_pos": true
    },
    "rec": {
-    "label": "none",
+    "label": "매수",
     "count": 22,
     "buy": 17,
     "hold": 4,
