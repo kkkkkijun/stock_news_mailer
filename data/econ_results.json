@@ -1420,5 +1420,41 @@
 "prev": null,
 "act_n": null,
 "cons_n": null
+},
+"c4528d7a-d67b-498b-bfce-64ae1a54c4e1": {
+"name": "Gross Domestic Product Annualized",
+"dt": "2027-01-28T13:30:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
+},
+"f533417f-1fdf-4cc6-b9b3-d741ae04d349": {
+"name": "Gross Domestic Product Price Index",
+"dt": "2027-01-28T13:30:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
+},
+"fe780d87-d12e-43d8-ae59-5bd8743933d8": {
+"name": "Tokyo Consumer Price Index (YoY)",
+"dt": "2027-01-28T23:30:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
+},
+"a721756f-be0a-4843-9e42-91e5177cbd61": {
+"name": "Tokyo CPI ex Food, Energy (YoY)",
+"dt": "2027-01-28T23:30:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
 }
 }
