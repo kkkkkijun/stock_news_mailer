@@ -1037,19 +1037,19 @@
 "26b4dab6-2265-454e-8657-ad70efa01fc2": {
 "name": "Retail Sales (MoM)",
 "dt": "2026-12-16T13:30:00Z",
-"act": null,
+"act": "0%",
 "cons": "0%",
-"prev": "0.2%",
-"act_n": null,
+"prev": "0.3%",
+"act_n": 0.0,
 "cons_n": 0.0
 },
 "651de243-6e02-4385-ac0a-63d754ab48b6": {
 "name": "Retail Sales Control Group",
 "dt": "2026-12-16T13:30:00Z",
-"act": null,
+"act": "0.7%",
 "cons": "0.4%",
-"prev": "0.6%",
-"act_n": null,
+"prev": "0.4%",
+"act_n": 0.7,
 "cons_n": 0.4
 },
 "5907dc02-8cc2-4974-bddd-a24269092fbb": {
@@ -1162,7 +1162,7 @@
 },
 "0652c2ec-abdd-4bf3-8a4e-09ee31fb3ccf": {
 "name": "Average Hourly Earnings (MoM)",
-"dt": "2027-01-01T13:30:00Z",
+"dt": "2027-01-08T13:30:00Z",
 "act": null,
 "cons": null,
 "prev": "0.2%",
@@ -1171,7 +1171,7 @@
 },
 "983aad37-8ae4-43cf-a1d3-08640fd76477": {
 "name": "Average Hourly Earnings (YoY)",
-"dt": "2027-01-01T13:30:00Z",
+"dt": "2027-01-08T13:30:00Z",
 "act": null,
 "cons": null,
 "prev": "3%",
@@ -1180,7 +1180,7 @@
 },
 "14cabcee-65bb-4584-89f0-c77bf5452f78": {
 "name": "Nonfarm Payrolls",
-"dt": "2027-01-01T13:30:00Z",
+"dt": "2027-01-08T13:30:00Z",
 "act": null,
 "cons": null,
 "prev": "-6K",
@@ -1318,7 +1318,7 @@
 "dt": "2027-01-15T13:30:00Z",
 "act": null,
 "cons": null,
-"prev": null,
+"prev": "0%",
 "act_n": null,
 "cons_n": null
 },
@@ -1327,7 +1327,7 @@
 "dt": "2027-01-15T13:30:00Z",
 "act": null,
 "cons": null,
-"prev": null,
+"prev": "0.7%",
 "act_n": null,
 "cons_n": null
 },
