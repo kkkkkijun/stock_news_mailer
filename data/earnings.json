@@ -235,9 +235,9 @@
    ],
    "target": {
     "price": "$422.28",
-    "mean": "$636.55",
+    "mean": "$634.70",
     "range": "$440~$870",
-    "upside": "+51%",
+    "upside": "+50%",
     "upside_pos": true
    },
    "rec": {
@@ -787,10 +787,10 @@
    ],
    "cur": {
     "period": "26.12",
-    "eps": "$0.50",
+    "eps": "$0.51",
     "eps_range": "$0.36~$0.88",
     "rev": "$29.05B",
-    "growth": "+0.66%",
+    "growth": "+1.37%",
     "growth_pos": true
    },
    "rev": {
@@ -846,7 +846,7 @@
      "cq": "2026-4",
      "label": "2026 4Q",
      "reported": false,
-     "eps_est": "$0.50",
+     "eps_est": "$0.51",
      "rev": "$29.05B",
      "date": "2027-01-28"
     },
