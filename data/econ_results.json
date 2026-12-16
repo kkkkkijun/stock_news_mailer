@@ -1118,19 +1118,19 @@
 "1d161402-f50b-4191-82f6-311755a0f8a1": {
 "name": "S&P Global Manufacturing PMI",
 "dt": "2026-12-16T14:45:00Z",
-"act": null,
+"act": "52.2",
 "cons": "54",
 "prev": "53.8",
-"act_n": null,
+"act_n": 52.2,
 "cons_n": 54.0
 },
 "25f3a260-7abe-480f-ba7e-709f2f19c9cc": {
 "name": "S&P Global Services PMI",
 "dt": "2026-12-16T14:45:00Z",
-"act": null,
+"act": "51.7",
 "cons": "54.5",
 "prev": "53.8",
-"act_n": null,
+"act_n": 51.7,
 "cons_n": 54.5
 },
 "21c13dbb-a1bd-4d13-ac26-943f4895c984": {
