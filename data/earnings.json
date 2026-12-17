@@ -664,7 +664,7 @@
     "period": "26.12",
     "eps": "$8.31",
     "eps_range": "$7.64~$9.65",
-    "rev": "$75.18B",
+    "rev": "$75.17B",
     "growth": "-1.82%",
     "growth_pos": false
    },
@@ -674,9 +674,9 @@
    },
    "next": {
     "period": "27.03",
-    "eps": "$7.60",
+    "eps": "$7.59",
     "eps_range": "$6.26~$9.69",
-    "rev": "$68.61B",
+    "rev": "$68.62B",
     "growth": "+4.74%",
     "growth_pos": true
    },
@@ -722,20 +722,20 @@
      "label": "2026 4Q",
      "reported": false,
      "eps_est": "$8.31",
-     "rev": "$75.18B",
+     "rev": "$75.17B",
      "date": "2027-01-28"
     },
     {
      "cq": "2027-1",
      "label": "2027 1Q",
      "reported": false,
-     "eps_est": "$7.60",
-     "rev": "$68.61B"
+     "eps_est": "$7.59",
+     "rev": "$68.62B"
     }
    ],
    "target": {
     "price": "$677.91",
-    "mean": "$842.92",
+    "mean": "$841.31",
     "range": "$685~$1,050",
     "upside": "+24%",
     "upside_pos": true
@@ -1355,7 +1355,7 @@
    ],
    "target": {
     "price": "$182.96",
-    "mean": "$223.06",
+    "mean": "$222.58",
     "range": "$80~$274",
     "upside": "+22%",
     "upside_pos": true
