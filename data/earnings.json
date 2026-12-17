@@ -109,10 +109,10 @@
     }
    ],
    "target": {
-    "price": "$123.28",
+    "price": "$136.42",
     "mean": "$232.07",
     "range": "$135~$350",
-    "upside": "+88%",
+    "upside": "+70%",
     "upside_pos": true
    },
    "rec": {
@@ -234,10 +234,10 @@
     }
    ],
    "target": {
-    "price": "$422.29",
+    "price": "$440.10",
     "mean": "$634.70",
     "range": "$440~$870",
-    "upside": "+50%",
+    "upside": "+44%",
     "upside_pos": true
    },
    "rec": {
@@ -359,10 +359,10 @@
     }
    ],
    "target": {
-    "price": "$326.57",
+    "price": "$329.34",
     "mean": "$350.33",
     "range": "$250~$425",
-    "upside": "+7%",
+    "upside": "+6%",
     "upside_pos": true
    },
    "rec": {
@@ -484,10 +484,10 @@
     }
    ],
    "target": {
-    "price": "$266.00",
+    "price": "$277.83",
     "mean": "$392.34",
     "range": "$300~$500",
-    "upside": "+47%",
+    "upside": "+41%",
     "upside_pos": true
    },
    "rec": {
@@ -609,10 +609,10 @@
     }
    ],
    "target": {
-    "price": "$250.29",
+    "price": "$259.65",
     "mean": "$327.20",
     "range": "$230~$405",
-    "upside": "+31%",
+    "upside": "+26%",
     "upside_pos": true
    },
    "rec": {
@@ -734,10 +734,10 @@
     }
    ],
    "target": {
-    "price": "$677.91",
+    "price": "$708.02",
     "mean": "$841.31",
     "range": "$685~$1,050",
-    "upside": "+24%",
+    "upside": "+19%",
     "upside_pos": true
    },
    "rec": {
@@ -859,10 +859,10 @@
     }
    ],
    "target": {
-    "price": "$363.56",
+    "price": "$377.21",
     "mean": "$406.72",
     "range": "$128~$600",
-    "upside": "+12%",
+    "upside": "+8%",
     "upside_pos": true
    },
    "rec": {
@@ -979,10 +979,10 @@
     }
    ],
    "target": {
-    "price": "$12.45",
+    "price": "$12.98",
     "mean": "$23.12",
     "range": "$14~$40",
-    "upside": "+86%",
+    "upside": "+78%",
     "upside_pos": true
    },
    "rec": {
@@ -1104,10 +1104,10 @@
     }
    ],
    "target": {
-    "price": "$5.59",
+    "price": "$5.99",
     "mean": "$11.42",
     "range": "$5~$15",
-    "upside": "+104%",
+    "upside": "+91%",
     "upside_pos": true
    },
    "rec": {
@@ -1229,10 +1229,10 @@
     }
    ],
    "target": {
-    "price": "$12.29",
+    "price": "$13.39",
     "mean": "$49.72",
     "range": "$23~$80",
-    "upside": "+305%",
+    "upside": "+271%",
     "upside_pos": true
    },
    "rec": {
@@ -1354,10 +1354,10 @@
     }
    ],
    "target": {
-    "price": "$182.96",
+    "price": "$193.00",
     "mean": "$222.58",
     "range": "$80~$274",
-    "upside": "+22%",
+    "upside": "+15%",
     "upside_pos": true
    },
    "rec": {
@@ -1479,10 +1479,10 @@
     }
    ],
    "target": {
-    "price": "$53.79",
+    "price": "$55.41",
     "mean": "$90.32",
     "range": "$40~$127",
-    "upside": "+68%",
+    "upside": "+63%",
     "upside_pos": true
    },
    "rec": {
