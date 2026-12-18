@@ -1072,11 +1072,11 @@
 },
 "9f598e39-5cb7-4e2b-80eb-7161c3e7d67a": {
 "name": "BoJ Interest Rate Decision",
-"dt": "2026-12-18T03:00:00Z",
-"act": null,
+"dt": "2026-12-18T02:54:06.843Z",
+"act": "1.5%",
 "cons": "1.5%",
 "prev": "1.25%",
-"act_n": null,
+"act_n": 1.5,
 "cons_n": 1.5
 },
 "8d71c3a6-6d92-4675-a5fc-0661122f9c54": {
@@ -1354,7 +1354,7 @@
 "dt": "2027-01-22T03:00:00Z",
 "act": null,
 "cons": null,
-"prev": null,
+"prev": "1.5%",
 "act_n": null,
 "cons_n": null
 },
