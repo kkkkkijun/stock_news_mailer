@@ -1101,19 +1101,19 @@
 "name": "Core Personal Consumption Expenditures - Price Index (MoM)",
 "dt": "2026-12-23T13:30:00Z",
 "act": null,
-"cons": null,
+"cons": "0.2%",
 "prev": "0.3%",
 "act_n": null,
-"cons_n": null
+"cons_n": 0.2
 },
 "8333849d-bc3a-4ad4-ba4f-53ce6a3ba79c": {
 "name": "Core Personal Consumption Expenditures - Price Index (YoY)",
 "dt": "2026-12-23T13:30:00Z",
 "act": null,
-"cons": null,
+"cons": "3.3%",
 "prev": "3.3%",
 "act_n": null,
-"cons_n": null
+"cons_n": 3.3
 },
 "1d161402-f50b-4191-82f6-311755a0f8a1": {
 "name": "S&P Global Manufacturing PMI",
@@ -1255,7 +1255,7 @@
 "dt": "2027-01-08T15:00:00Z",
 "act": null,
 "cons": null,
-"prev": null,
+"prev": "56.4",
 "act_n": null,
 "cons_n": null
 },
