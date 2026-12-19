@@ -110,7 +110,7 @@
    ],
    "target": {
     "price": "$141.22",
-    "mean": "$232.07",
+    "mean": "$231.21",
     "range": "$135~$350",
     "upside": "+64%",
     "upside_pos": true
@@ -164,8 +164,8 @@
     "period": "26.12",
     "eps": "$4.85",
     "eps_range": "$4.78~$4.97",
-    "rev": "$96.69B",
-    "growth": "+17.22%",
+    "rev": "$96.67B",
+    "growth": "+17.17%",
     "growth_pos": true
    },
    "rev": {
@@ -176,7 +176,7 @@
     "period": "27.03",
     "eps": "$4.94",
     "eps_range": "$4.82~$5.19",
-    "rev": "$99.31B",
+    "rev": "$99.3B",
     "growth": "+15.71%",
     "growth_pos": true
    },
@@ -222,7 +222,7 @@
      "label": "2026 4Q",
      "reported": false,
      "eps_est": "$4.85",
-     "rev": "$96.69B",
+     "rev": "$96.67B",
      "date": "2027-01-28"
     },
     {
@@ -230,12 +230,12 @@
      "label": "2027 1Q",
      "reported": false,
      "eps_est": "$4.94",
-     "rev": "$99.31B"
+     "rev": "$99.3B"
     }
    ],
    "target": {
     "price": "$452.15",
-    "mean": "$634.70",
+    "mean": "$634.14",
     "range": "$440~$870",
     "upside": "+40%",
     "upside_pos": true
@@ -787,10 +787,10 @@
    ],
    "cur": {
     "period": "26.12",
-    "eps": "$0.51",
+    "eps": "$0.50",
     "eps_range": "$0.36~$0.88",
-    "rev": "$29.05B",
-    "growth": "+1.37%",
+    "rev": "$29.09B",
+    "growth": "+0.29%",
     "growth_pos": true
    },
    "rev": {
@@ -801,7 +801,7 @@
     "period": "27.03",
     "eps": "$0.46",
     "eps_range": "$0.28~$0.90",
-    "rev": "$26.37B",
+    "rev": "$26.39B",
     "growth": "+11.06%",
     "growth_pos": true
    },
@@ -846,8 +846,8 @@
      "cq": "2026-4",
      "label": "2026 4Q",
      "reported": false,
-     "eps_est": "$0.51",
-     "rev": "$29.05B",
+     "eps_est": "$0.50",
+     "rev": "$29.09B",
      "date": "2027-01-28"
     },
     {
@@ -855,12 +855,12 @@
      "label": "2027 1Q",
      "reported": false,
      "eps_est": "$0.46",
-     "rev": "$26.37B"
+     "rev": "$26.39B"
     }
    ],
    "target": {
     "price": "$393.33",
-    "mean": "$406.72",
+    "mean": "$406.91",
     "range": "$128~$600",
     "upside": "+3%",
     "upside_pos": true
