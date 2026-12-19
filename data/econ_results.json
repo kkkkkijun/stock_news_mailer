@@ -1474,5 +1474,14 @@
 "prev": null,
 "act_n": null,
 "cons_n": null
+},
+"fd1d7305-43da-470c-b1ca-4685e54d4822": {
+"name": "ISM Manufacturing PMI",
+"dt": "2027-02-01T15:00:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
 }
 }
