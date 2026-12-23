@@ -1501,5 +1501,32 @@
 "prev": null,
 "act_n": null,
 "cons_n": null
+},
+"2220cceb-ea93-4426-9855-6e88a75e9c38": {
+"name": "Average Hourly Earnings (MoM)",
+"dt": "2027-02-05T13:30:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
+},
+"aa89e6ff-6250-474d-b527-f01c1d2f65ce": {
+"name": "Average Hourly Earnings (YoY)",
+"dt": "2027-02-05T13:30:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
+},
+"1511ff9d-e3a7-42a7-8f19-b6d31640d020": {
+"name": "Nonfarm Payrolls",
+"dt": "2027-02-05T13:30:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
 }
 }
