@@ -1235,10 +1235,10 @@
 "f841777e-c6d7-4363-82fe-fe47222c5773": {
 "name": "Tokyo Consumer Price Index (YoY)",
 "dt": "2026-12-24T23:30:00Z",
-"act": null,
+"act": "3.1%",
 "cons": null,
 "prev": "2.8%",
-"act_n": null,
+"act_n": 3.1,
 "cons_n": null
 },
 "bcc0c66a-9096-4ce6-af63-09339aa3b722": {
@@ -1444,7 +1444,7 @@
 "dt": "2027-01-28T23:30:00Z",
 "act": null,
 "cons": null,
-"prev": null,
+"prev": "3.1%",
 "act_n": null,
 "cons_n": null
 },
