@@ -1244,10 +1244,10 @@
 "bcc0c66a-9096-4ce6-af63-09339aa3b722": {
 "name": "Tokyo CPI ex Food, Energy (YoY)",
 "dt": "2026-12-24T23:30:00Z",
-"act": null,
+"act": "2.4%",
 "cons": null,
 "prev": "2.3%",
-"act_n": null,
+"act_n": 2.4,
 "cons_n": null
 },
 "744ee24d-ad3c-4701-86ec-4965b324a3f2": {
@@ -1453,7 +1453,7 @@
 "dt": "2027-01-28T23:30:00Z",
 "act": null,
 "cons": null,
-"prev": null,
+"prev": "2.4%",
 "act_n": null,
 "cons_n": null
 },
