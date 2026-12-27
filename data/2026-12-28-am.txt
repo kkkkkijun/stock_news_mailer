@@ -1,0 +1,321 @@
+2026-12-28T06:34:17.167401+09:00
+
+[오늘의 뉴스 요약] 2026-12-28 06:31 KST
+
+💹 경제 PART
+
+[오늘 한눈에]
+오늘 한국 기업의 경기 전망이 부정적으로 전환되며, 전반적으로 불안한 분위기가 감돌고 있다.
+
+[핵심 뉴스]
+1. (성장) 연말특수 실종에 예상보다 우려 큰 기업 경기
+   → 한국경제인협회 조사에 따르면, 2027년 1월 기업경기실사지수(BSI) 전망치가 95.9로 부정 전환되어 제조업과 비제조업 전망도 각각 95.4와 96.5로 하락하였으며, 특히 비제조업의 경우 5개월 만에 부정으로 돌아섰다.
+   (연합뉴스 · 12/28 06:00)
+2. (물가) 내년 물가, 목표치 2% 웃돌 것
+   → 한국은행은 내년 물가상승률이 목표치인 2%를 초과할 것으로 전망하며, 원가 상승과 소비 회복의 영향으로 물가 압력이 지속할 것이라고 밝혔다.
+   (매일경제 · 12/27 17:17)
+3. (기타) 경기전망 악화 속 기업들이 보여주는 불안감
+   → 국내 기업의 1월 BSI가 95.9로 내려가며, 내수와 재고 부담으로 경기 전망이 악화되고 있다.
+   (연합뉴스 · 12/28 06:00)
+4. (성장) 내년 1분기 제조업 경기전망 하락
+   → 한국은행은 물가와 성장뿐만 아니라 금융 안정성을 종합적으로 고려하여 금리를 결정할 것이라고 밝혔으며, 내년에도 경제 성장세는 견조할 것으로 보고 있다.
+   (연합뉴스 · 12/27 12:00)
+5. (금리) 한은, 금리 결정시 물가와 성장 종합 고려
+   → 한국은행은 내년 물가상승률과 경제 성장세를 종합적으로 고려하여 기준금리 결정을 할 것이라고 밝혔다.
+   (연합뉴스 · 12/27 12:00)
+
+[흐름·전망]
+• 기업 경기 심리가 위축된 상황에서 정부의 내수 활성화 정책 어떤 결과를 낼지 주목해야 한다.
+• 물가 상승 압력이 지속될 것으로 보이며, 이에 따라 소비자 및 기업의 지출 패턴 변화가 예상된다.
+• 반도체 등 특정 업종의 호조와 전체 제조업의 부진 간의 괴리가 심화될 가능성이 있으므로 시장 동향을 면밀히 분석해야 한다.
+• 한은의 통화정책 방향 변화가 금융시장에 미치는 영향을 파악해야 하며, 특히 금리 결정 요인에 주목할 필요가 있다.
+
+📈 해외주식 PART
+🧭 [TSLA] 소프트웨어 업데이트로 경쟁력 강화 소식
+
+📰 [TSLA] 2026.45.25.2 Official Tesla Release Notes - Software Updates
+   (Not a Tesla App · 12/28 06:27)
+🏷 호재 | 테슬라 소프트웨어 업데이트 발표 | 소프트웨어 업데이트로 성능 향상 | 0
+🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxNUUxCNGZYdjV5OWE2U0psZUtIYkNwVGg1X3dTY1ZvczVjeFltM2sxaUtYX3J0VnJZLXlFcEF0UTkwQ0Fnd0o1alI1M1dicTJib3lTSnp0dm1veS0tZFdGaWk4elZEcjVEa3UyVm5Qa0UzakQzTy0yYTdVazJPNWc0OGFRdGZiQUE?oc=5
+→ 테슬라가 새로운 소프트웨어 업데이트를 발표했습니다. 이는 차량 성능과 사용자 경험 향상에 기여할 것으로 보입니다.
+
+📰 [TSLA] 18-Year-Old Buys a Written-Off Tesla for $15,000. But There's a Catch
+   (Yahoo Autos · 12/28 05:59)
+🏷 중립 | 18세 소년, 고철 테슬라 구매 | TSLA에 직접적 영향 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxNRG1lWE1UMHctUlpWX0RfemFzQlVTTnhlWmtFajZpOGVfNTdXLTA3eWF3U3kwb050X2VZaTdWeEM2TVp2Y2ZxWm5kVUw4QmNwaFhUQUM5QWxpaVk4ZGp4WWFkLVFYVGlUbmdieU1hYmdCWXIxNXdiODFFWEdTX2x3TnFROGdfZFlPbVlDUGl6VnplWGZZ?oc=5
+→ 18세 청소년이 고철 처리된 테슬라를 15,000달러에 구매했다. 하지만 이 차량에는 특별한 사연이 담겨 있어 주목받고 있다.
+
+📰 [TSLA] Tesla FSD v15.2 Adds Grok Voice Control for Routes and Speed
+   (Emergent · 12/28 04:52)
+🏷 호재 | 테슬라 FSD, 음성 제어 기능 추가 | 기술 발전으로 경쟁력 강화 | 0
+🔗 https://news.google.com/rss/articles/CBMia0FVX3lxTE5CX216SHhrRElwLVhZUllFOWQ2Z2NQb21feU9qb2hjS1NGSzNMX3VKWHdiT3M2bmF3dlVlNFFrNVd0dEw4RGZhZTJ4X2RLalNPRlh3RjVDY1BOWl9BaDI2bWhyYUszajJiR19r?oc=5
+→ 테슬라가 FSD v15.2 업데이트를 통해 음성 제어 'Grok' 기능을 추가했습니다. 이는 사용자 경험을 향상시키고 자율주행 기술의 진전을 보여줍니다.
+
+🧭 [RDW] RDW, 기록적인 수주 backlog로 긍정적 흐름 유지
+
+📰 [RDW] RDW Between $5.74 Support and $9.13 Resistance
+   (Stock Traders Daily · 12/26 06:34)
+🏷 제외 | RDW 주가 저항선과 지지선 | 주가 변동에 대한 정보일 뿐 | 0
+🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEthX3p3OTJYWE0xVkg3SGZwUWRrWk4zTDZIYXlpalhma0J5cDlOQTJxVEUyV2lfa0ExN1RnYm5xdzVwSEdScHV4X1d2YlJSYlNaanc5c09NVmh4alZwTHgtcWl2WGlBOUJNcVV6VVRSU0gxTFdGTHU2WkRUTkVDM3MyMEEzMzFvU2VyelVaOGxpUmQyVmlfc3BMc2VScXRBWjdTTDlpSURCYTVKMkU5SkxTX3pKMmZ0QWJXLUM1THZPS29Mb1E?oc=5
+→ RDW의 주가는 현재 $5.74의 지지선과 $9.13의 저항선 사이에서 움직이고 있습니다. 이는 단기적인 가격 변동성을 나타내며, 투자자들은 주가 패턴을 주의 깊게 관찰해야 할 시점입니다.
+
+📰 [RDW] How Record Backlog At Redwire (RDW) Has Changed Its Investment Story
+   (Simply Wall St · 12/25 07:11)
+🏷 호재 | RDW의 기록적인 수주 backlog | 기록적인 수주 backlog 증가 | 0
+🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWI1LXpHNEV4TER0QUxiMWkzcHA2MWtaTktxLTVWeTJweGpEVnZqTEdxQkk2QndLMkV3OHNKVk1UX1pSUkdiNE1NU1BGRHlCS05oTGlBelJpSGk3M0ZxUVh6eXBGUDBLUXNHQ1NVemRhZ3VDT181d1l1QzNRbWkycjkyOWVBQktzOFdPSjlaN2RJYm5GbGwzMElXMGZFRWltRHgyTnM5cTR3ZThJNUhYemFVcElfMk43cVlzOEViR1ZQN0dPdUg00gHMAUFVX3lxTE9XVkxPTkVaX1Vub09mVzQtbTRyenFzLTJaS2N6ZUVMOEJqNFFHUzF4bHFWdmNPelZoMW5PbDBrdmpoa2RDeVVCUGhGMXRCaEo5TEVmdWF4ZTBNb1d2c2EzckstSFpLVFFjWnlrVmQySnNhMWpKdWswTEV3ZXhhSFFsZFhLNFJ5U3pqWDBnbDJBMEZ0SnktRng2UXJjOGRaY1l0NHo4OU4zRXMwMmlmdEh1Y3ZfUW82TktqOGFJZHQ2ejkydmRNQlV4TDlhYQ?oc=5
+→ RDW의 기록적인 수주 잔고가 투자 이야기에 긍정적인 영향을 미치고 있습니다. 이는 향후 성장 가능성을 높이는 요인으로 작용할 것으로 기대됩니다.
+
+📰 [RDW] Redwire’s Record Backlog Offers a Different Perspective on Jim Cramer’s Concerns
+   (Yahoo Finance · 12/24 21:50)
+🏷 중립 | RDW, 크레이머와 일치 않는 인식 | 어떤 우려도 확인되지 않음 | 0
+🔗 https://finance.yahoo.com/markets/stocks/articles/redwire-record-backlog-offers-different-125054488.html?.tsrc=rss
+→ RDW는 월스트리트와 의견이 달라 주목받고 있습니다. 이는 실적 우려에 대한 관점을 다르게 보여줍니다.
+
+🧭 [IREN] IREN, 네오클라우드 인수 기대감으로 긍정적 반응
+
+📰 [IREN] MARA & IREN Stock Forecast: Can AI Offset Falling Bitcoin Mining Revenue?
+   (Coinpaper · 12/28 05:59)
+🏷 중립 | AI가 비트코인 채굴 수익 감소? | 구체적 사실 부재 | 0
+🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxOQkx1VVZrMTRiUkNac1FiSmtvZkFUMmI3RkJTVFM3cmVILUxSbWtJbnhRZzg4VkpzSzlrQVA2SEFINGFwVGZlOUlxS3NkS3ZXOW13bmZpR21Sb19PME5tUFhaU1hXMHdRbFBwSDV3NTdQbU9JWV80MHNHQWE1RUpzeW5USl9NdFAwM3hqaS14aDAxdzI1VWtNdmdlZV9yalA5Nldv?oc=5
+→ MARA와 IREN 주식에 대한 전망이 발표되었으며, AI 기술이 비트코인 채굴의 감소한 수익에 긍정적인 영향을 미칠 수 있을지에 대해 논의되고 있다. 그러나 구체적인 긍정적 또는 부정적 정보는 포함되지 않았다.
+
+📰 [IREN] IREN Earnings Date 2027: No Date Yet; Was Feb. 5, 2026
+   (FourWeekMBA · 12/28 04:01)
+🏷 중립 | IREN Earnings Date 미정 | 신규 정보 없음, 영향 미미 | 0
+🔗 https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCLTd2Wjc3V1FjQkRYeHI0Z2g4bUlmcndrcWJBeXYxNUEzbDJIWXdJcjFIMzdYcFBINjQ2Ylc5dXRjSndkbzZzSVhSZWFkVC12TEp0Qk93?oc=5
+→ IREN의 2027년 실적 발표 날짜가 아직 정해지지 않았습니다. 이전에는 2026년 2월 5일로 예정되어 있었습니다.
+
+📰 [IREN] “At Least Four Neocloud Acquisitions” Are Coming in 2027, per SemiAnalysis. So Where Does That Leave Nebius and IREN?
+   (Yahoo Finance · 12/28 03:06)
+🏷 호재 | IREN, 네오클라우드 인수 기대 | 네오클라우드 인수 기대감 | 1
+🔗 https://www.tikr.com/blog/at-least-four-neocloud-acquisitions-are-coming-in-2027-per-semianalysis-so-where-does-that-leave-nebius-and-iren?ref=yahoofinance&tlnk=yf-261227-j66cf33r&.tsrc=rss
+→ SemiAnalysis의 예측에 따르면, 2027년에는 적어도 네 개의 네오클라우드 인수가 있을 것으로 보입니다. 이는 IREN을 포함한 기업들에게 긍정적인 영향을 미칠 수 있습니다.
+
+🧭 [RKLB] RKLB, 발사 기록 경신과 발전 계획 발표
+
+📰 [RKLB] Rocket Lab (RKLB) Maps Out 2027 After 26 Electron Missions Set A New Mark
+   (Yahoo Finance · 12/28 06:08)
+🏷 호재 | Rocket Lab, 2027 계획 발표 | 성공적 발사 기록과 신제품 출시 | 0
+🔗 https://finance.yahoo.com/markets/stocks/articles/rocket-lab-rklb-maps-2027-210826657.html?.tsrc=rss
+→ Rocket Lab은 2026년 26회의 성공적인 전자 발사를 기록했습니다. 2027년에는 상업 및 국가 안보 고객을 위해 더 높은 발사 빈도를 목표로 하고 있으며, 새로운 Neutron 발사체를 선보일 예정입니다.
+
+📰 [RKLB] Rocket Lab wraps up 2026 with Electron launch for confidential customer
+   (SpaceNews · 12/28 03:26)
+🏷 호재 | RKLB, 비밀 고객 위해 엘렉트론 발사 | 비밀 계약 체결 및 실적 개선 가능 | 0
+🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1F5VG1JNGVzdTl1WlVqOTdKSmFaZkpaUkRvTUFmUHZrTlhYZWllNUtfM3ZmQXZlQzV0NjBpd3BEOXpBMjV0RWwyMTZtd3F1RTJEMzhnVnVZRnM3eUVzYmRxYVktbG9rTWJPQXAtZUNEUV9EV2hHNEhlbFhRZk9wWlRzSXFMVG1UUFM3Z3VfOGxCZURja19WeGpB?oc=5
+→ 로켓랩이 비밀 고객을 위한 엘렉트론 발사를 성공적으로 마쳤습니다. 이는 고객과의 관계 강화와 함께 추가적인 계약 가능성을 시사합니다.
+
+📰 [RKLB] Rocket Lab (RKLB) Set A New Annual Electron Launch Record With 26 Missions
+   (Simply Wall St · 12/28 03:07)
+🏷 호재 | RKLB, 연간 일렉트론 발사 기록 | 신기록 달성으로 성장 기대감↑ | 0
+🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxObC1HeWVfOTFLMVR1RVpmNDJBdS1icEl5czlzVVhrZWFXRnVndDNudnpDa3VfOGQ0Vy0tVEU2YThmV2VzSzh4YUxtT1FlZTh4QmY2dnJzc0dFTmdCNXVLeE54Vmc3c0w2OFNzQ1VWZldFUF9PSkNqSkF1bjE3TkpOYTdTeVNJTWprb3NIRVRmOU1IMW8xTU80ay12ZzBvbkhjRWJXd1NfT2lJSFZWUTAtQUdES1RlVkJKNkpuckhxZ09kMC1SRlJRb1dDY1k4VUXSAdQBQVVfeXFMTW9FV25uYzZpN1R2TTd0U0gwZ2JzSDRuTGpZc01rSWNmeDY2MnQ5cFdUMjRDZUd4U2xLaXBVU2hpMnAwZko2ZWJmS2NlWm1kbW1Xc1JYcU1nSGJpS2U4R0xLeWtFRWRJVHVycFJmbGR2U3FwT0F2VXRrTEJVeFh5MFRDaU5vYkpqdk9HdWFTaGlOOVpiRkFJQXlwc2pfTTZXOUU3VDRfSzdRcTZHODlCbGw0NW5XNWZzUjh6Ul8xOTFqZlZhVll6cEZjVlg2cG1pM3ltNks?oc=5
+→ 로켓랩(RKLB)이 연간 26회의 일렉트론 발사 기록을 세웠습니다. 이는 회사의 성장 가능성을 보여주는 긍정적인 지표로, 우주 분야에서의 경쟁력을 강화할 것입니다.
+
+🧭 [COHR] COHR, AI 광학 확장으로 성장 기대
+
+📰 [COHR] Nvidia, Marvell, Micron, Anthropic, Coherent, and More Stocks That Explain Today’s Market
+   (Barron's · 12/27 17:42)
+🏷 중립 | COHR 주식 관련 시장 동향 | 구체적인 뉴스가 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVi1Yd29UamdLREdkUDhydG1wNm5Vdlo4aG5SNlFmY3g4M2phT1hXd295Y0ZCYkpnWWc2Q1VFblJ3TFN4SG9FT3E5NUIzSnR4UjVDR21yZGRjTkRwdVg4cnZhbS0?oc=5
+→ Nvidia, Marvell, Micron 등과 함께 COHR가 포함된 시장 동향에 대한 기사입니다. 그러나 구체적인 실적이나 전망에 대한 정보는 없습니다.
+
+📰 [COHR] Coherent (COHR) Could Be 68% Below Fair Value As AI Optics Expansion Draws Focus
+   (Simply Wall St · 12/27 00:11)
+🏷 호재 | COHR, AI 광학 확장 주목 | AI 광학 확장으로 성장 기대 | 0
+🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxQYUVDMFo0OWlnLXU0aDJ1TFYxdkZXN1ZvcmNpanRxOW9ueXJXUG1yOHFBX3dMenJnSEE0SUhTdnE0aGFSTFNyLWhjeXBTaU1TbXNQdl9MZlh6Y1pjN2lRdzhPR2dyZUtYUW1WRmh0LWszcHM4XzFxSVlHTU02ZVdJdmJpeGhFY1RhZEFmQzQ0RU5MWEVFUGw5ODFtLVRoYVZGd2RQMnNCYnhRbi13RlJxNTd5SW5Nc1loMDZzaE5B0gHDAUFVX3lxTE5jcDRCelpYdDI1UHlrM2ZybW1MakRlVTJKM1hhdGFnZDJRV3l2X21MMGt4TDYtSG53cjFjT3pFVG1HMS1nMlZzUHA4U0ZxQThHbHhOX1h5SmtFRmhNT1FmUmozUzdsYVg3V0ZhSkR2ZW1mdlN6MGQwQVBGelNiVzFlNHlrWjFtMjdxLXh1VlFQVEVGWEtoRHhPQW9GT28yVXN3LVJtOEM4cU5rS2N4a2s3Y05iNUxnOXBPS1kwdC0ycldqYw?oc=5
+→ COHR가 AI 광학 분야 확장으로 인해 공정 가치 대비 68% 저평가되고 있다는 분석이 나왔습니다. 이는 향후 시장에서 COHR의 긍정적인 성장 가능성을 시사합니다.
+
+📰 [COHR] Coherent Corp. (COHR) Stock Price and Data
+   (Business Insider · 12/25 07:14)
+🏷 제외 | COHR 주식 데이터와 가격 | 단순 데이터 제공 기사 | 0
+🔗 https://news.google.com/rss/articles/CBMiaEFVX3lxTE93Q05OajN0Ui1ZYS1INnVQcW9xUU52d2F5Q1ZyZmRjQVp2blZKS2NRWU00QW5vZkswNTNudy10QUFvZDJxT2lUdzhtTzRVeW93SjJLOFpmZG5vM3ZOSjR1SE5KTzRVZ0p4?oc=5
+→ 이 기사는 Coherent Corp.의 주식 가격과 데이터에 대한 정보를 제공합니다. 구체적인 실적이나 변화가 없는 단순한 데이터 제공으로 COHR 보유자에게 직접적인 영향을 주지 않습니다.
+
+🧭 [AAOI] AAOI 주가 변동 불확실, 사업 상태는 안정적
+
+📰 [AAOI] Applied Optoelectronics Inc Tokenized Stock (Coinbase) USD Price (AAOIC-USD)
+   (Yahoo! Finance Canada · 12/27 12:18)
+🏷 제외 | AAOI 토큰 주가 정보 | 가격 정보 제공만으로 영향 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yaTBPenVkRVFCNWp4S1Y0elZuZ0FJaV9ZZGNUSHBCMzdVR0M1QkpTTi16RGdoLTgzZVdhT1lFOEktdDFIcUJCYVJNOVBlcXAtOWI3SzV0VVlFbmlMV21CbHEtNjJkZw?oc=5
+→ AAOI의 토큰화된 주식 가격 정보가 제공되었습니다. 이는 투자자에게 중요하지만 직접적인 영향을 주지 않습니다.
+
+📰 [AAOI] What Applied Optoelectronics Shares Increase Means For Shareholders
+   (Simply Wall St · 12/26 07:08)
+🏷 중립 | AAOI 주가 상승의 의미 | 상승 원인 불확실, 분석 필요 | 0
+🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbFJHeVAzSmZUdkFtaDZyQ0cxTXprdmZfMGJsbzZka3dHM0hTV0l3YnVDVWxrcUJpeE9VOFZPYWNpLS1aNmtTdDMyMHktbEtuZEN4cnJ2R3NBNEVYODlCZm1teG9sblBDQUhnTVp3dzN0VG5xYVE4aG9wbVBZRFppdUJwMW5Eb1VRZVByTEYzejBvWmp3Y1RSSHhKUXhva3FnMDhMWXlsMXhDZ2JVZnBlTTJkdFVUNWRVdUs5RTg2OTVtNXR3MWtxbm5MeVEtSlRYUFN2VNIB2gFBVV95cUxOVFRSajhpTm1SbGdkUkdJZnRwSDVSN2QxZGlCZC1ORTBNQ1Z5WGhJaG82UE9zY0tBbkhMTlVFMTQ5Y0V3UkJ4XzBQcER5bmNXN2NxS2E5b3JNY2RSdi15T0pDVTMxTUd6MjFRTmlXVnpNa19RVUR5ZXMybW1CejF0M0oxWlo1M243cFA1V19HeF9rSFN2d0hsakIyN1BES1BKc0Z5V1p6eTJJNm01TVM0NktMUWRUUy01NkR6VW52NTBIY21oR0hrQlJzMjdVOURpclMwaFNUbVhuUQ?oc=5
+→ AAOI 주가 상승은 주주들에게 긍정적인 신호로 해석될 수 있으며, 이는 회사의 미래 성장 가능성을 반영합니다. 그러나 상승 원인이 명확하지 않아 추가 분석이 필요합니다.
+
+📰 [AAOI] Applied Optoelectronics Is Down 14% in a Week. What Will It Take to Get AAOI Stock Back to $37?
+   (Yahoo Finance · 12/26 01:51)
+🏷 중립 | AAOI 주가 주간 14% 하락 | AAOI의 사업 변동 없음 | 1
+🔗 https://www.tikr.com/blog/applied-optoelectronics-is-down-14-in-a-week-what-will-it-take-to-get-aaoi-stock-back-to-37?ref=yahoofinance&tlnk=yf-261225-2jpv2347&.tsrc=rss
+→ AAOI 주가는 지난 주 14% 하락했습니다. 이는 AI 하드웨어 주식에 대한 전망이 전반적으로 악화된 것과 관련이 있지만 AAOI의 사업에는 직접적인 변화가 없음을 강조합니다.
+
+
+🪙 코인 PART
+🧭 [BTC-USD] 비트코인 채굴 난이도 감소와 강세로 긍정적 분위기
+
+📰 [BTC-USD] Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever
+   (The Block · 12/28 06:20)
+🏷 호재 | 비트코인 채굴 난이도 5.9% 감소 | 채굴 난이도 하락으로 유리 | 0
+🔗 https://news.google.com/rss/articles/CBMiygFBVV95cUxPWHNpZTFkRlQwSG5VanpHbENUZkV0RTJvU2hoUldVTm5QN1hNcUpyc3NqSllGOFBRSGR2a1luNmhFMi1Ib3VEZ1FQNWVnUi1VX2FnMHJfY0tGcDJBamt1M2lmWFRrRnJwOFJWcnRpV0xubDJ6d2U1UTFoRTVuSmhQdjdDb3Rfbzdad09HTldTOE5TQmhCb2FzYUFRemRKbXIwc0V3cTJHc1NZeHdTR2FWRFd6dkNEYVdZVjY2WU9iT2dYOHhFdDYyNDNB?oc=5
+→ 비트코인 채굴 난이도가 5.9% 하락하여 2026년이 첫 하락 년도로 기록되고 있습니다. 이 변화는 채굴자들에게 긍정적인 영향을 미칠 수 있으며, 비트코인의 공급 측면에서 안정성을 높일 수 있습니다.
+
+📰 [BTC-USD] Coinbase Exec Cracks Bitcoin Whitepaper PDFs, Finds No Name
+   (Bitcoin News · 12/28 06:06)
+🏷 중립 | 코인베이스 임원, BTC 백서 PDF 분석 | 비트코인 기원 관련 정보 제공 | 0
+🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxNVlRscnh2RDNpTUtGV2Vnam1iS0YySUxRNG8yWUViREtnQURpekN5UWhnX2xVSTI4YTBnRnlEOEVkZWlKWHNYMEp2d1pHb0VoSDQxSG1xV192NkQyamVHTWtodEYtLWdxLWtybzZOS2lvWmJQN3FfYkU4M1lMV2pjbHNuamdHX2QwS2JXSnpjUVphVzJhTDVJaDZhYUE?oc=5
+→ 코인베이스의 한 임원이 비트코인 백서를 분석한 결과, 작성자의 이름을 찾지 못했다고 전했습니다. 이는 비트코인의 기원과 관련된 논의에 새로운 관점을 제시할 수 있습니다.
+
+📰 [BTC-USD] Bitcoin’s 9.09% Christmas-week rally beat all but two of the 10 largest altcoins
+   (PrimeXBT · 12/28 06:02)
+🏷 호재 | 비트코인 크리스마스 주간 상승 | 비트코인의 강세로 투자 심리 개선 | 0
+🔗 https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWdmcHJ6VTM4dEFqbFlYMkVsWnJDZW95UE4waER3TzVEaGpmWTcybUJsS1MwWjNxbDlxNmgtM0RlRjZiVk81TGpjMGlzeTNMb1VwaTc0RUNPNmt6SlhIWE40RXZvdkk0UFAzX2pzeFRfUVVJeVFzd1U3YlYyYzQxMnJUb29qSGpxMlJfQUI0S0NQbEVNM2FiOFg2SnQ4WEtQNlVaS1R2a3E?oc=5
+→ 비트코인이 크리스마스 주간에 9.09% 상승하며 10대 알트코인 중 두 개를 제외한 모든 코인을 제쳤습니다. 이로 인해 시장의 관심이 더욱 집중되고 있습니다.
+
+🧭 [ETH-USD] 이더리움에 특별한 재료는 없음
+
+📰 [ETH-USD] Zcash ETF Beats Bitcoin and Ethereum Funds: Can ZEC Reach $1,000?
+   (Coinpaper · 12/28 06:29)
+🏷 중립 | Zcash ETF, 비트코인·이더리움 ETFs 초과 | 이더리움에 직접적 영향 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMilAFBVV95cUxORlhudzlfZmN2dEI3VnVtMVRINFJwNjdobERnaXFOSzhsWkhvRzlINDJ1QlFzV3d1dmdzMXoyaXBYanhwOHNWUk1JVmhOS3RkVjVGbER1SWt2MDJ6MGlwSF84bVFRcE16dDBqT1hnci1PSDl5RDIyLVlURFZvdGpMUTN1eUQyRU9hal9HdWRLMkZvTFhZ?oc=5
+→ Zcash ETF가 비트코인과 이더리움 펀드를 초과하며 관심을 받고 있습니다. 이는 ZEC의 가격 상승 가능성에 대한 기대를 높이고 있습니다.
+
+📰 [ETH-USD] Ethereum Researcher Proposes Quantum-Resistant Crypto Wallets With Enhanced Privacy
+   (Cryptonews.net · 12/28 06:29)
+🏷 호재 | 퀀텀 저항 암호 지갑 제안 | 보안 강화 및 프라이버시 향상 | 1
+🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LTmxEQTRvOGlFZWZOeG1ZVThUdlpRYkNMTzN3R1dyaHNvZ1M5SEgtSjhtcWduWHVtVGVKZm04X0d0WWJ2LWpWNS1xY2hJRlNlYUZ6R3FCYVM5Zw?oc=5
+→ 이더리움 연구자가 퀀텀 저항 기능이 있는 암호 지갑을 제안했습니다. 이 지갑은 보안을 강화하고 개인 정보 보호를 향상시킬 것으로 기대됩니다.
+
+📰 [ETH-USD] Ethereum Price Tests $1,600: Can Bulls Defend This Key Support?
+   (Cryptonews.net · 12/28 06:29)
+🏷 중립 | ETH 가격 $1,600 지지선 테스트 | 가격 지지선 테스트에 대한 기사 | 1
+🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fdG84UUhZaXhMVTJHMXRRaDNCamt3dzl2LUtKd1BIWVVqVlZsZkEtbjNjXzdESElSQzVKbDJ5VjZraEVPTm93TkY0elN1Y2xZRjF1bVlvcS1Ndw?oc=5
+→ 현재 이더리움 가격이 $1,600의 중요한 지지선을 테스트하고 있습니다. 이 지지선을 방어할 수 있을지에 대한 논의가 이루어지고 있습니다.
+
+🧭 [SOL-USD] 솔라나, USDC 감소 부담 속 회복세 보여
+
+📰 [SOL-USD] Solana price on 27 Dec at 2:55 pm ET Prediction & Odds - Solana
+   (OG Prediction Markets · 12/28 04:55)
+🏷 제외 | 솔라나 가격 예측 및 오즈 | 주가 예측에 불과함 | 0
+🔗 https://news.google.com/rss/articles/CBMic0FVX3lxTE1kYTQ0djlJVC1abzgwUkJEVG8wZzBKNnlhYkIxMmFFR0VuN3JRSXhBdnFweFRrS1UyU0l1YmFweW9ycjZlYlVuSDhxLTVvT3NnVVhnYVNLYS16a21vQXAzdzAtOEVkTlZXcXhVMDR4S1V0S28?oc=5
+→ 이 기사에서는 솔라나의 가격 변동과 관련된 예측을 다루고 있으나, 시장에 직접적인 정보나 변화는 제공하지 않는다.
+
+📰 [SOL-USD] USDC Market Share on Solana Falls Below 50% as Supply Declines Nearly 40% - Hokanews
+   (Howl.link · 12/28 02:53)
+🏷 악재 | 솔라나 USDC 시장 점유율 감소 | USDC 공급 감소는 부정적 | 0
+🔗 https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tSUtmckhTeGJoWG1CNkwzdTZSN05WV3cxZmtUWFlyekhuWVB4S0pyMHlxQXdPTFZTenNz?oc=5
+→ 솔라나의 USDC 시장 점유율이 50% 아래로 떨어졌으며, 공급량은 거의 40% 감소했습니다. 이는 솔라나 생태계의 안정성에 부정적인 영향을 미칠 수 있습니다.
+
+📰 [SOL-USD] Solana reclaims $60 as longs absorb most liquidations
+   (PrimeXBT · 12/28 02:02)
+🏷 호재 | 솔라나, $60 회복 소식 | 롱 포지션 강세 및 가격 회복 | 0
+🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxOVXhpX0NhaUlha0JGdV9lVUhVQkl0Tk83MnIyTXNPNVkyZlZFNlVqOEw0ZzJHM0xQRVF1NjI4NG00bVhwVE5LYWpSaXR6V2w0c2UyekFhZUVGZkE1NGg3dDdtWldHUkhjQkh5aUh3ZUYySXo0ZUtQSV9JNnpvWXR3Z1RqZVRBUQ?oc=5
+→ 솔라나(SOL-USD)가 $60을 회복하며 매수세가 강해졌습니다. 이는 롱 포지션이 대부분의 청산을 흡수한 결과로 해석됩니다.
+
+🧭 [BMNR] BMNR의 중요성과 경영진 신뢰가 강조됨
+
+📰 [BMNR] Bitmine Hits ‘Alchemy Of 5%’ Goal: Tom Lee Claims BMNR Plays ‘An Important Leadership Role’ In Ethereum
+   (Stocktwits · 12/27 22:39)
+🏷 호재 | BMNR, 이더리움에서 중요한 역할 | 목표 달성 및 중요성 강조 | 0
+🔗 https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVFZGa2c1V1lzSFp3UUR3OWJVQXQydGtld0JzWWRJQUJUb083Wm1wbU9fWXhaanl5Z1ZleHRzVDBiS2xXRWlIZUVBblJIZ2V2Yms5bkpmblZGN1FmcDBaS214RFRwMndDcVBBeEF2dEQ5M2FUZjNRN2Y1ZTJvRlJhRU9ZMkU0Z0N2cGFzY3JXYnF1TnlDR0RNUkhabjdGSERLUUVVVWFOdzBHSzFsOXA1MmJ0dGdyQjdhWExNQXVhWWZaSlNscUtjYTNXTndkSkJZWkZQejBwZUhWM2ducFluTnlNaWFFbUtGb09jTTNWcl9FcnM?oc=5
+→ BMNR이 이더리움에서 5% 목표를 달성하며 Tom Lee가 BMNR의 중요성을 강조했습니다. 이는 BMNR 보유자에게 긍정적인 소식입니다.
+
+📰 [BMNR] BitMine Immersion Technologies (NYSE American: BMNR) Chairman Tom Lee Defends $188 Million Pay Package In Live TV Interview
+   (Foreign Policy Journal · 12/27 13:24)
+🏷 호재 | BMNR 회장, 보수 패키지 방어 | 경영진 방어는 신뢰를 줌 | 0
+🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUU9tR3J6YTRWOTVpaHcycnAybWQ5M3VrcjNSMmRQX3VyQXpRUndfZGpsOGVRbXhWekxZMXNhdzE5ZWxCMmlKNVdQQnhfVGotV2VZQm82QWpHWkQxcWRnRms5MjJPZERpMDlpbWVUS1c1RFhrS1llVndTZ1l2Vmt3bGlDS0ZuWGlmMk5ZM2dWRzdNUHRZRkJReU85UkdSd1NmelM1VVdfcjFXY2NzeXlMcTA4YmNBeVRXQWt4RnkzdlVZdUNZQVV6akhGbzZZWFc1NjJEdTFWaDZFY1FXbS1GUThjLXJTbU5kemJfb2dlNTN4NHRpR0JtQlFrR2o?oc=5
+→ BMNR의 회장이 1억 8천8백만 달러의 보수 패키지에 대해 방송에서 방어했습니다. 이는 투자자들에게는 긍정적인 신호일 수 있습니다.
+
+📰 [BMNR] Why Did Bitmine Immersion Technologies (BMNR) Stock Climb Today?
+   (Simply Wall St · 12/27 10:09)
+🏷 중립 | BMNR 주가 상승 이유 분석 | 주가 상승 원인 불명확 | 0
+🔗 https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcVVLV0l3bjBxVHVYLXoyX2RhTGMzMklGQW5tNDRkWTFQMmdyWVphZG5pNlpUZ2x6LUYyVDhkMXpOcVlJRDlzSUtQei0wZ2tnZ3g3VTN0UVhQOG9GTmhUbFBSVmRhbUUyUGdlLTMyRlJDc0dLQ1d5WV9wdUhnUmJyS281M0dRbHNUTnc4N2E0eVBzOXBrdzF2a1UteG9MX2pjcDl1dDFfMHZyeEVuRzZJUHFNUjhFZnlpN1FNb29WT3FKUDZKMFkwTjJLTnQ1MHhoTEFxZkJIRHNXdGdLU1Nmd9IB5gFBVV95cUxQQlkzWHptcmc3QkNNcW5nbkgtZkFjTjBieWl3bXFqVEZsN2J2b1RrXzZYNGpiZnZuWjNYVHl4RzN3ajNBamlhbVR5dnkxQzZKZnl5M013TDRhaVZXNS0tOG9IWGFha3EzdTZhSHZ4WHo1S3dlMWNSTVp4bFdnRm1CY0U2SXpkWnpLQkJSMmZQbFRmRjJ4VDR5dkxOWEpzamJLY1JqQzFsaTNGUkp1b05rNndQNkZHNHZ6ajREeW5Wb3p2SzBxUUZsQmNXN09tMmJzaWJCUGhwMWxRTUdjWFc4RmRpYjh6dw?oc=5
+→ BMNR 주가가 상승한 이유를 분석한 기사입니다. 주가 상승의 원인에 대한 깊이 있는 논의가 담겨 있습니다.
+
+
+🌐 코인시장 PART
+
+[오늘 한눈에]
+오늘 암호화폐 시장은 혼조세를 보이고 있으며, 특히 비트코인이 소폭 상승한 반면 알트코인은 여전히 약세를 유지하고 있다.
+
+[핵심 뉴스]
+1. (시세) 암호화폐 시장 상승세… 비트코인 50,043달러
+   → 비트코인이 50,043달러로 상승했다. 알트코인 시장은 아직 회복세를 보이지 않고 있다.
+   (토큰포스트 · 12/28 05:02)
+2. (시세) 비트코인만 웃고 알트코인은 아직…시즌 지수 37의 의미
+   → 비트코인이 상승하는 가운데 알트코인은 어려움을 겪고 있으며, 시장 시즌 지수는 37로 알트코인 시장의 약세를 반영하고 있다.
+   (핀포인트뉴스 · 12/28 04:51)
+3. (규제) 거래소에 2조 베팅…대주주 20%룰에 입법 진통
+   → 2026년 코인시장 전망과 함께 거래소 대주주에 대한 20%룰 입법이 어려움을 겪고 있다.
+   (뉴스1 · 12/28 06:20)
+4. (기타) 올해 가상자산 탈취 피해액 100억달러 돌파
+   → 2023년 가상자산 탈취 사건으로 인한 피해액이 100억달러를 넘어섰으며, AI에 의한 보안 위협이 확대되고 있다.
+   (블루밍비트 · 12/28 06:24)
+5. (기타) IMF, 비트코인은 화폐 아니다 공식화
+   → 국제통화기금(IMF)이 비트코인은 화폐가 아니라고 공식 입장을 밝혀 이로 인한 파장이 예상된다.
+   (저스트 이코노믹스 · 12/28 05:03)
+
+[흐름·전망]
+• 비트코인의 상승세가 지속될지, 알트코인의 회복 여부가 주요 관전 포인트가 될 것이다.
+• 가상자산의 보안 문제는 앞으로의 투자자 신뢰도에 큰 영향을 미칠 가능성이 크다.
+• IMF의 입장은 각국 규제 정책에 영향을 줄 수 있으며, 향후 시장의 불확실성을 높일 수 있다.
+• 거래소 규제가 시장에 미치는 영향도 지속적으로 관찰해야 할 중요한 요소이다.
+
+📊 공포탐욕지수
+  - CNN 기준: 54 (Neutral)
+  - 크립토 기준: 16 (Extreme Fear)
+
+
+🏘️ 부동산 PART
+
+[오늘의 부동산 한눈에]
+오늘 부동산 시장은 대통령의 정부 개입 의사 표명과 함께 집값의 경착륙 우려가 반영되며 전반적으로 감소 분위기가 감지된다. 서울 아파트의 상승폭이 지속적으로 둔화되고 있으며, 전세 시장도 매물 증가와 높은 가격으로 어려움을 겪고 있다.
+
+[핵심 뉴스]
+1. (정책) 이 대통령, 집값 경착륙해도 정부 개입 안 할 것
+   → 이재명 대통령은 집값이 경착륙하더라도 시장에 개입하지 않겠다고 발표하며, 중산층을 위한 공적임대 및 수익공유형 분양주택 공급 정책을 강조했다.
+   (연합뉴스 · 12/27 19:03)
+2. (매매) 서울 아파트 상승폭 4개월 연속 축소
+   → 서울 아파트값이 0.22% 상승했지만, 상승폭이 4개월 연속 축소되었고, 서울 매매전망지수는 80.9로 하락 전망이 강화됐다.
+   (연합뉴스 · 12/27 13:40)
+3. (전세) 서울 전세 매물 증가, 절반이 10억 넘어
+   → 서울의 전세 매물이 7개월새 32% 증가했으나, 가격대별로 5억원 이하 물건은 8%에 불과하고, 고가 전세가 공급의 절반 이상을 차지하고 있다.
+   (매일경제 · 12/27 16:34)
+4. (매매) 인천 주택 매매가 하락, 전월세는 상승세
+   → 인천의 주택 매매가격이 0.08% 하락한 반면, 전세와 월세 가격은 각각 0.25% 및 0.52% 상승세를 이어갔다.
+   (연합뉴스 · 12/27 08:30)
+5. (공급) 인천 검단 역세권 신축 아파트 공급
+   → 인천 검단에서 6개 동, 620가구 규모의 신축 아파트가 공급되며, 분양가는 5억9000만원대다.
+   (매일경제 · 12/27 16:34)
+6. (분양청약) 내년 서울 아파트 분양 50% 증가
+   → 내년 서울 아파트 분양 물량이 올해보다 50% 증가할 것으로 예상되지만, 금리와 대출 규제에 따라 실제 공급 여부는 불투명하다.
+   (매일경제 · 12/27 14:41)
+
+[흐름·전망]
+• 시장 개입 없이 자연적인 조정이 이루어질 경우, 집값의 지속적인 하락세가 이어질 가능성이 있다.
+• 전세 시장 매물 증가에 따라 가격 안정이 기대되지만, 여전히 고가 매물의 비율이 높아 체감하는 전세난은 해소되지 않을 것이다.
+• 인천 지역의 매매가격 하락은 수도권 전체에 악영향을 미칠 수 있으므로, 주의 깊은 관찰이 필요하다.
+• 내년 아파트 분양 증가가 실제 공급으로 이어질지 여부는 정책과 금리 상황에 따라 달라질 것이다.
+
+💬 트럼프 PART
+
+[오늘 한눈에]
+트럼프는 중국과의 관계를 해치는 수출 통제 현대화 법안에 반대하며, 이 법안이 미국 농민에게 심각한 피해를 준다고 주장하고 있다. 또한, 미국의 높은 이자 비용 문제를 지적하며 연준을 국가의 가장 큰 적으로 간주하고 있다.
+
+[주요 발언]
+1. (경제) 트럼프는 2026년 수출 통제 현대화 법안에 반대하며 이것이 중국과의 관계에 해를 끼치고 미국 농민에게 피해를 준다고 주장했다.
+   (Truth Social · 12/28 06:26)
+2. (경제) 트럼프는 이자 비용이 미국의 가장 큰 지출이라고 언급하며, 연준이 미국의 가장 위험한 적이라고 주장했다.
+   (Truth Social · 12/28 06:25)
+3. (국내정치) 트럼프는 바이든 정부가 소말리아 사기꾼들을 미국으로 유입시켰다고 비난하고, 이 돈이 범죄자와 테러리스트에게 흘러간다고 주장하며 송금 금지를 지시했다.
+   (Truth Social · 12/28 02:02)
+4. (외교) 트럼프는 이란의 핵 활동이 이전보다 강화되었다는 소식을 언급하며 이란 상황에 대한 우려를 표명했다.
+   (Truth Social · 12/28 03:21)
+
+[흐름·전망]
+• 트럼프의 발언은 미국의 대중 관계와 농업 정책에 대한 중요한 시사점을 제공한다.
+• 연준에 대한 비판은 향후 통화 정책 논의에 영향을 미칠 가능성이 있다.
+• 소말리아 송금 금지 조치는 이민과 국가 안보 회의에 중요한 논의점이 될 것이다.
+
+※ 트럼프 본인의 소셜미디어 발언으로, 사실 여부는 별도 확인이 필요합니다.
