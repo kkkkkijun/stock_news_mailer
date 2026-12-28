@@ -1,0 +1,325 @@
+2026-12-28T22:34:13.655986+09:00
+
+[오늘의 뉴스 요약] 2026-12-28 22:30 KST
+
+💹 경제 PART
+
+[오늘 한눈에]
+오늘은 미국의 쿠바 공습 소식에 따라 원/달러 환율과 엔/달러 환율이 상승세를 보였다. 국내 국고채 금리는 대체로 상승하였으며, 한국의 제조업 고용이 감소세를 이어가는 분위기이다.
+
+[핵심 뉴스]
+1. (환율) 원/달러 환율 1,340원 돌파
+   → 28일 원/달러 환율은 도널드 트럼프 미국 대통령이 쿠바에 대한 정밀 타격을 단행했다고 발표한 직후 1,340.5원까지 상승했다.
+   (연합뉴스 · 12/28 16:55)
+2. (금리) 국고채 금리 대체로 상승
+   → 국고채 금리는 28일 증시가 약세에도 불구하고, 3년물 금리가 전 거래일 대비 1.4bp 상승하여 연 3.470%로 마감하였다.
+   (연합뉴스 · 12/28 16:53)
+3. (고용) '韓산업 주축' 제조인력 11만명 사라졌다
+   → 5년새 한국의 제조업 종사자는 11만명이 감소했으며, 이는 반도체 호황에도 불구하고 영세업체의 타격이 주요 요인으로 분석되었다.
+   (매일경제 · 12/28 17:42)
+4. (정책) 김민석, 초과세수 정책수단 고민
+   → 김민석 더불어민주당 대표는 28일 반도체 초과 세수를 활용한 민생 지원 방안을 고민하고 있다고 밝혔다.
+   (연합뉴스 · 12/28 18:06)
+5. (기타) 쿠바 공습에 엔/달러환율 상승
+   → 28일 엔/달러 환율은 미국의 쿠바 공습 소식에 따라 달러당 162.68엔까지 상승하며 5개월 만에 최고치를 기록했다.
+   (연합뉴스 · 12/28 17:41)
+
+[흐름·전망]
+• 해외 긴장 상황으로 인해 환율이 추가 상승할 가능성에 주목해야 한다.
+• 국고채 금리의 향후 흐름은 한국은행의 통화정책과 물가지표에 따른 변동성이 클 것으로 예상된다.
+• 제조업 종사자 수의 감소는 장기적인 산업 구조 변화를 반영할 수 있으며, 이에 대한 정책적 대응이 필요할 것이다.
+• 민생 지원 방안의 실효성에 대한 논의가 지속되고 있으며, 향후 정책이 어떻게 구성될지가 중요하다.
+
+📈 해외주식 PART
+🧭 [TSLA] 유럽 시장 강세로 4분기 배송 기대 상승
+
+📰 [TSLA] TSLA Q4 Deliveries Preview: Analysts Eye 482K-495K Units
+   (GuruFocus · 12/28 22:14)
+🏷 호재 | TSLA Q4 배송 전망 공개 | 4분기 배송 전망 상승 | 0
+🔗 https://news.google.com/rss/articles/CBMimAFBVV95cUxOOExOdGF1WWMyemZQOWtDTmRXUDdLZk5qaFB5bklETW0wX0xEMHpSeEp1aHp5VjZoTWR5a3piNXllc0dJMFg4RmJ3b3hFNlE5cExlSnQ3aG43Z0R4WWI0VUYtYVpMYUZKbGZQMmpINXV6MjJvbzU3LVlwQl9mZ2l6T2s2c09mVVZLNXo2b19OYUlYMGdUc1RFWA?oc=5
+→ 애널리스트들이 TSLA의 4분기 배송량을 48.2만에서 49.5만 대로 예상하고 있습니다. 이는 긍정적인 수치로 보이며, 향후 주가에 긍정적인 영향을 미칠 수 있습니다.
+
+📰 [TSLA] Tesla deliveries preview: Europe strength puts the annual record in sight (TSLA)
+   (Seeking Alpha · 12/28 21:23)
+🏷 호재 | 유럽 시장 강세, 연간 기록 가능성 | 유럽 실적 증가로 연간 기록 기대 | 0
+🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxQRUc3ejFvWXFUVzhyR0tlVmdIUDVfSm1YcG1TY05hbU0zTzlLVmxvaE9nTEp3YmgyQ01MVEtlcDlZYkpQWEpGZ0dsRmhrOFI2Y2UxYjZvN3JzXzFweEVwU1VGSFdFSWdOaDBJQkVleFZ5S2lfbkJQaEFJTzBNUjJydkpWbWh4VUx0cE5pNjB5Q3poYmNMTVVBYS13NHN3OEx5aU9LYkJlbWxlelBYWUo4?oc=5
+→ 테슬라가 유럽에서 강한 실적을 보여주고 있어 연간 판매 기록을 쓸 수 있을 것으로 전망됩니다. 이는 TSLA 보유자에게 긍정적인 신호입니다.
+
+📰 [TSLA] 4 Robotics Stocks Turning Automation Into Real Revenue (KSCP, SYM, SERV, TSLA) By FinanceWire
+   (Investing.com · 12/28 21:19)
+🏷 중립 | 로봇 주식, 매출 성과 주목 | 로봇 관련 매출 정보만 제시 | 0
+🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ3N0UU55RXg3eU5wdXFrd195dHpCOXpLa3lsSTZvYWx5QjU2QnZfV0tHaU94UUJPVG5qQlByTzZwWjR3bFNfYXBmeF9mLW5hZHNHMkQxRkRadURDaWZwMG1xZXRBZHc3VHJrRDRGb3M2SjduT1B4SEp0U3dhZjAtZ3hwVjBMZzNQVGFIclRhcWpFd0RybktCX0hINkdicWZ0eV83VkcwNjhIWXBWSXUtZ00tMGNSUzlHRy1mYlAxQ0JkWVk?oc=5
+→ 로봇 산업 관련 주식들이 실질적인 매출로 이어지고 있다는 내용을 담고 있습니다. TSLA도 이 리스트에 포함되어 있어, 긍정적인 시각을 제공합니다.
+
+🧭 [RDW] RDW, ESA 위성 계약 수주로 기술력 입증
+
+📰 [RDW] RDW Picked for ESA RISE Orbital Servicing Computer
+   (GuruFocus · 12/28 22:10)
+🏷 호재 | RDW, ESA 위성 서비스 계약 수주 | 계약 수주로 기술력 입증 | 0
+🔗 https://news.google.com/rss/articles/CBMikwFBVV95cUxOSlJMNGpwV3hzeDlPYXI4elM4Ym51MmpsYlJXMUR6bmJQV2xVOEVBZ0JOUExNR1pvMlpQOUFpOW40ZFNER01VcGRGcXNna0lCaUZmUGJkQkNJMDBPM2xVTmstaS1ucVpFZmRxYWxLNzZpYktPenU3R09nckxKT20tNk9hdS1TWDE1NHRrb3Z1anpKNWM?oc=5
+→ RDW가 유럽 우주국(ESA)의 RISE 궤도 서비스 컴퓨터 프로젝트에 선정되었습니다. 이는 RDW의 기술력과 신뢰성을 증명하는 계기가 될 것으로 예상됩니다.
+
+📰 [RDW] RDW Picked to Supply ESA RISE Satellite Servicing Computer
+   (GuruFocus · 12/28 21:34)
+🏷 호재 | RDW, ESA 위성 컴퓨터 공급 결정 | 계약 수주로 실적 향상 기대 | 0
+🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxPcHJUSWlyNVhaelpiZzVwXzZnQnF4ZGZxUXNHOVctN04yZ1lKempMUk5XVjNhcGtXYWRmM0xLQVdTNlZWSXlGdGFqb3JZdVV6UXBFM2VxTHhRR2l0SkNxQW5LYV9fNG1RTzhhS2ZIa1NGdkhkbkpsaDhxQmxlRm9MX1Y0cUQ5NmNCUWp5S3NBOXBib0paX256dXRYS1lFZw?oc=5
+→ RDW가 ESA의 RISE 위성 서비스용 컴퓨터 공급업체로 선정되었습니다. 이는 RDW의 실적 향상에 긍정적인 영향을 미칠 것으로 예상됩니다.
+
+📰 [RDW] Redwire Selected to Provide Onboard Computer for ESA’s First Commercial In-Orbit Servicing Mission
+   (Yahoo Finance · 12/28 21:00)
+🏷 호재 | RDW, ESA 위성 미션 컴퓨터 공급 | 계약 수주로 기술력 인정 | 0
+🔗 https://finance.yahoo.com/technology/articles/redwire-selected-onboard-computer-esa-120000291.html?.tsrc=rss
+→ Redwire가 유럽우주청의 첫 상업 위성 서비스 미션에 필요한 컴퓨터 시스템을 공급합니다. 이는 RDW의 기술력이 인정받은 것으로, 향후 우주 물류 시장에서의 입지가 강화될 것으로 기대됩니다.
+
+🧭 [IREN] IREN, 주가 하락 원인 불명확하며 목표가 하향
+
+📰 [IREN] Why Is IREN Stock Falling on Monday?
+   (Benzinga · 12/28 21:27)
+🏷 중립 | IREN 주가 하락 이유 | 주가 하락 원인 미제공 | 0
+🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxNUXlwUWZKNnNhTHlUaFZVUXdySUlFbzhHVXNFeEttUGhGODR3dTFiTi1QMlVoMTVVN2RqTTNFbEE2OWdkdmNNaWVJU296VG9XY1NkTkRwcV9zYTF1Ym9TNmtVdm9HdEhnMkx1YUFVbk1zMV9JWXlCT1BuZWNuUWd6N2gxWW1Xbjd1MzhLYlQ2SlB4QWY0eHlBbTFNWVpJaTA?oc=5
+→ IREN 주식이 월요일에 하락한 이유가 보도되었다. 주가 하락의 배경에 대한 분석이 필요하다.
+
+📰 [IREN] Wondering Why IREN Fell 68%? Here's What Investors Missed
+   (Yahoo Finance · 12/28 21:05)
+🏷 악재 | IREN 주가 하락 원인 분석 | 주가 하락 및 기대감 저하 | 2
+🔗 https://finance.yahoo.com/markets/stocks/articles/wondering-why-iren-fell-68-120552063.html?.tsrc=rss
+→ IREN의 주가는 2026년 초부터 67.8% 하락했습니다. AI 클라우드 계약 전환에 대한 기대가 무너지며 이로 인해 손실이 발생했습니다.
+
+📰 [IREN] Weekly Recap: IREN's 3.2 GW projects confirmed and analyst targets cut
+   (TradingView · 12/28 20:00)
+🏷 중립 | IREN, 3.2GW 프로젝트 확정 | 프로젝트 확정과 목표가 하향 | 0
+🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxQUXpjMV9GSVRkVUpwQW5WZXB5RFNldDFEaFE3Q1c2bjZfTGNFVHRwdEh4WnpmQTlya3NRbzYwdEJmSHlUMjVoMm1weEVrVll3SFY1UXNfWEE2cVdINkxmb2NJMUhrenVudXJHYm1PQ3k2N1hHX3hjbTZ0Um56UERXQzBVYWVZaTBHS2d3RmZ5Y0RQYW01ZDdpSUJ0b1JuRDZVX21PYjcya2E3T21Id0FXS19vU2N0YWF1ZEliU2JYMVljTnh6clhpRE5Rbw?oc=5
+→ IREN의 3.2GW 프로젝트가 확정되었으나, 애널리스트의 목표가가 하향 조정되었습니다. 이는 보유자에게 상반된 신호를 줄 수 있습니다.
+
+🧭 [RKLB] 로켓랩 발사 성공, 주주 리스크 주의 필요
+
+📰 [RKLB] Here's the Rocket Lab Stock Price I'd Expect in Late 2029 If Neutron Flies Regularly, and If It Doesn't
+   (The Motley Fool · 12/28 22:24)
+🏷 제외 | RKLB 2029년 주가 전망 | 예측에 불과하여 직접 영향 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZG1hemV5MVpHbGJEZVp0STVWMFBIdWFhcXpYaHJDZkNDQVdFNWRjSEhfcGlwM1lGWU5IZHdDSGluRFJ0QXJZRHhjUkJILVd0bDZiME9JWHZfdGpULWxpc092SUhBajZsbnA5Q3I0ZDhvY2k2eXdtamc5M2E4WllfWlZad1luQk81TVhZVW1Kb1ZzcGd6NGJJdmxzVGsxcFNCYmwtN20xWHBZSXgyWHY4TVBOSGRocnZfamRuRjhzcU1QeDd3SzdGaHZ2ZkROdDlOZnBCTzNhUFFBYktZQ1E?oc=5
+→ Rocket Lab의 Neutron 발사가 정기적으로 이루어질 경우와 아닐 경우의 2029년 주가 전망을 다룬 기사입니다. 그러나 이는 단순한 예측이므로 실질적인 정보는 아닙니다.
+
+📰 [RKLB] Rocket Lab Wraps 2026 with 26 Successful Launches — What Lies Ahead in 2027?
+   (TipRanks · 12/28 22:10)
+🏷 호재 | 로켓랩, 2026년 26회 발사 성공 | 발사 성공이 긍정적 신호 | 0
+🔗 https://news.google.com/rss/articles/CBMipgFBVV95cUxNSmpzUzFTdWMyQWc3YXZMSzU2a1FYR2d3UzU4QWFiRnNXSGxDT2F0bVhnVk1HWWI4OGYydFN0c0QyZWlYcTVmRXhOd3ByTUtOVDB1ZllrbENicHhqeldURUl1TFBqdXk3VVR1NTMzZVAtSGJpd281V3R3ZFlKNmlBR2loeHc2UEhzX2FkV0ZDQ0djMkc1LXdZTG5GdjE5VHdRNVNSd0l3?oc=5
+→ 로켓랩이 2026년에 26회의 성공적인 발사를 마치며 괄목할 성과를 이뤘습니다. 2027년 향후 계획에 대한 기대감이 커지고 있습니다.
+
+📰 [RKLB] Which Rocket Lab ETF Best Fits Its Record Launch Year?
+   (Yahoo Finance · 12/28 22:07)
+🏷 중립 | 로켓랩 ETF 선택 가이드 | 주주 희석과 리스크 언급 | 0
+🔗 https://finance.yahoo.com/markets/stocks/articles/rocket-lab-etf-best-fits-130717397.html?.tsrc=rss
+→ 로켓랩의 성장이 기대되지만, 주주 희석과 프로젝트 실행 리스크가 언급되었습니다. 단일 주식에 집중할 경우 리스크가 크므로 ETF를 통한 분산 투자도 고려할 필요가 있습니다.
+
+🧭 [COHR] COHR에 큰 변화 없다, 주가 안정세 유지
+
+📰 [COHR] SignatureIP Introduces CachePlex™, a Physically Aware Coherent Network-on-Chip for Multi-Core CPU Subsystems
+   (EIN News · 12/28 14:54)
+🏷 중립 | SignatureIP, CachePlex™ 발표 | COHR에 직접 영향 미미 | 0
+🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQy1LYTkzcjdLNE43a1psRE9INzFiaVZCeTJZb25TU2FUQ3BwTmVqMVB5a3VhN1pyajVQcFp6RlE4Mlgwb2d6MndvcWFUZGlxQjllZ3ZfNlBncU1yY3pnblpOMHVtcmZHZi1mcXlSTnZ1YzdJWXJrVzZsanRCNG9tRFk3OXRjMXJNSU10VV9kQnhNR056bGlEWHpDT012VE9LZ0dBS2ZTMk1YWVpZUWZIRS1jRmJtT29FeVE1akZvOUFzYmJ5WTQ5dy13NVF5bHVaUHViczNPdnJUUUhCUkVqM1Vn?oc=5
+→ SignatureIP가 멀티코어 CPU 시스템을 위한 CachePlex™를 소개했습니다. 이는 Coherent 네트워크 온 칩 기술로, 성능을 향상시킬 것으로 기대됩니다.
+
+📰 [COHR] Nvidia, Marvell, Micron, Anthropic, Coherent, and More Stocks That Explain Today’s Market
+   (Barron's · 12/27 17:42)
+🏷 제외 | 오늘 시장을 설명하는 주식 | COHR에 직접적 영향 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVi1Yd29UamdLREdkUDhydG1wNm5Vdlo4aG5SNlFmY3g4M2phT1hXd295Y0ZCYkpnWWc2Q1VFblJ3TFN4SG9FT3E5NUIzSnR4UjVDR21yZGRjTkRwdVg4cnZhbS0?oc=5
+→ Nvidia, Marvell, Micron 등의 주식이 오늘 시장에서 주목받고 있으며, Coherent도 언급되고 있습니다. 그러나 이 기사는 특정한 뉴스나 사건을 다루고 있지 않아 COHR 보유자에게 직접적인 영향을 주지는 않습니다.
+
+📰 [COHR] Coherent (COHR) Could Be 68% Below Fair Value As AI Optics Expansion Draws Focus
+   (Simply Wall St · 12/27 00:11)
+🏷 중립 | Coherent, AI 광학 확장 주목 | 주가와 공정 가치 비교에 대한 언급 | 0
+🔗 https://news.google.com/rss/articles/CBMivgFBVV95cUxQYUVDMFo0OWlnLXU0aDJ1TFYxdkZXN1ZvcmNpanRxOW9ueXJXUG1yOHFBX3dMenJnSEE0SUhTdnE0aGFSTFNyLWhjeXBTaU1TbXNQdl9MZlh6Y1pjN2lRdzhPR2dyZUtYUW1WRmh0LWszcHM4XzFxSVlHTU02ZVdJdmJpeGhFY1RhZEFmQzQ0RU5MWEVFUGw5ODFtLVRoYVZGd2RQMnNCYnhRbi13RlJxNTd5SW5Nc1loMDZzaE5B0gHDAUFVX3lxTE5jcDRCelpYdDI1UHlrM2ZybW1MakRlVTJKM1hhdGFnZDJRV3l2X21MMGt4TDYtSG53cjFjT3pFVG1HMS1nMlZzUHA4U0ZxQThHbHhOX1h5SmtFRmhNT1FmUmozUzdsYVg3V0ZhSkR2ZW1mdlN6MGQwQVBGelNiVzFlNHlrWjFtMjdxLXh1VlFQVEVGWEtoRHhPQW9GT28yVXN3LVJtOEM4cU5rS2N4a2s3Y05iNUxnOXBPS1kwdC0ycldqYw?oc=5
+→ Coherent의 AI 광학 확장이 주목받고 있으며, 주가는 현재 공정 가치의 68% 낮다고 언급되었습니다. 이는 COHR 보유자에게 중요한 시장 인사이트를 제공합니다.
+
+🧭 [AAOI] AAOI 주가는 특별한 뉴스 없이 달라지지 않음
+
+📰 [AAOI] Applied Optoelectronics Inc Tokenized Stock (Coinbase) USD Price (AAOIC-USD)
+   (Yahoo! Finance Canada · 12/27 12:02)
+🏷 제외 | AAOI 토큰화 주식 가격 정보 | 직접적인 영향상 사실 없음 | 2
+🔗 https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LQkdsNEVSQUdsWm02UW9WdzBJX2tSVGVucG5aMGxNZzJGNFp1dm1nSFd5anRRWE5sVmpVc0hvd0NJSWRCNDVsTUt0QVpIYVZUNG9mekVLUDZLbFl1ZDdaSXBSQQ?oc=5
+→ AAOI의 토큰화 주식 가격에 대한 정보가 제공됩니다. AAOI 보유자에게 직접적인 뉴스는 아닙니다.
+
+📰 [AAOI] What Applied Optoelectronics Shares Increase Means For Shareholders
+   (Simply Wall St · 12/26 07:08)
+🏷 호재 | AAOI 주가 상승의 의미 | 주가 상승은 긍정적 신호 | 0
+🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbFJHeVAzSmZUdkFtaDZyQ0cxTXprdmZfMGJsbzZka3dHM0hTV0l3YnVDVWxrcUJpeE9VOFZPYWNpLS1aNmtTdDMyMHktbEtuZEN4cnJ2R3NBNEVYODlCZm1teG9sblBDQUhnTVp3dzN0VG5xYVE4aG9wbVBZRFppdUJwMW5Eb1VRZVByTEYzejBvWmp3Y1RSSHhKUXhva3FnMDhMWXlsMXhDZ2JVZnBlTTJkdFVUNWRVdUs5RTg2OTVtNXR3MWtxbm5MeVEtSlRYUFN2VNIB2gFBVV95cUxOVFRSajhpTm1SbGdkUkdJZnRwSDVSN2QxZGlCZC1ORTBNQ1Z5WGhJaG82UE9zY0tBbkhMTlVFMTQ5Y0V3UkJ4XzBQcER5bmNXN2NxS2E5b3JNY2RSdi15T0pDVTMxTUd6MjFRTmlXVnpNa19RVUR5ZXMybW1CejF0M0oxWlo1M243cFA1V19HeF9rSFN2d0hsakIyN1BES1BKc0Z5V1p6eTJJNm01TVM0NktMUWRUUy01NkR6VW52NTBIY21oR0hrQlJzMjdVOURpclMwaFNUbVhuUQ?oc=5
+→ AAOI 주가 상승이 보유자에게 긍정적인 신호로 해석되고 있습니다. 이는 회사의 성장 가능성과 시장의 신뢰를 반영합니다.
+
+📰 [AAOI] Applied Optoelectronics Is Down 14% in a Week. What Will It Take to Get AAOI Stock Back to $37?
+   (Yahoo Finance · 12/26 01:51)
+🏷 중립 | AAOI 주가 14% 하락 원인 분석 | 회사 뉴스 없어 영향 없음 | 1
+🔗 https://www.tikr.com/blog/applied-optoelectronics-is-down-14-in-a-week-what-will-it-take-to-get-aaoi-stock-back-to-37?ref=yahoofinance&tlnk=yf-261225-2jpv2347&.tsrc=rss
+→ AAOI는 지난 주 동안 14% 하락했지만, 이는 다른 요인에 의해 발생했으며 회사의 사업에는 영향이 없음을 강조하고 있습니다. 수출 제한법안은 고급 AI 칩에 해당하며 AAOI와 직접적인 관련은 없습니다.
+
+
+🪙 코인 PART
+🧭 [BTC-USD] 비트코인 관련 악재와 호재가 혼재함
+
+📰 [BTC-USD] Strategy Raises $300M, Skips Bitcoin Buys for a Week
+   (The Defiant · 12/28 22:23)
+🏷 악재 | 전략, 3억 달러 모금 후 BTC 구매 보류 | 비트코인 구매 보류 소식 | 0
+🔗 https://news.google.com/rss/articles/CBMiigFBVV95cUxPTlIzX01MTlFoRzMzUnFiSkVmOE5rN2JURWgxOGc0V3V5NTFXQUU1dk53eDRyT2RqajdkcGxIZkU0ZXVFMTNzWmQ2c1M0bG90T016OFk0YnNVWkktaHJvN1ByMF9WRGpQRnF3TVo1aFVlQzROMFNyMTVKTkRuczRycGFtaXhlR0FvYVE?oc=5
+→ 전략이 3억 달러를 모금했지만, 이번 주에 비트코인 구매를 하지 않겠다고 발표했습니다. 이 소식은 비트코인 보유자에게 긍정적이지 않은 정보입니다.
+
+📰 [BTC-USD] Strategy's 855,000 Bitcoin Sit About $23 Billion Below Cost as Shares Fall
+   (Yahoo Finance · 12/28 22:21)
+🏷 악재 | 비트코인, 주식 하락과 연동 | 비트코인 가격 하락으로 인한 영향 | 0
+🔗 https://finance.yahoo.com/markets/crypto/articles/strategys-855-000-bitcoin-sit-132159421.html?.tsrc=rss
+→ 최근 비트코인의 가격이 50,000달러를 넘다가 48,400달러로 하락했습니다. 이는 해당 전략의 주식 가격에도 부정적인 영향을 미치고 있습니다.
+
+📰 [BTC-USD] Strive Buys 94 More Bitcoin, Raising Holdings to 44,444 BTC
+   (bloomingbit · 12/28 22:19)
+🏷 호재 | Strive, 비트코인 94개 추가 매입 | 기관 투자자 수요 증가 | 0
+🔗 https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XNjBJc3JKbTA1YUdBUFAzR1FqVHd5X19MMmdNSUtqX0w1ZkhPZVJ1M21DQmtMUmlmdVFEWHdNSE5QQWJYSm5GOWhuQzZwcWk2ak04cA?oc=5
+→ Strive가 94개의 비트코인을 추가로 매입하여 총 보유량이 44,444 BTC로 증가했습니다. 이는 기관 투자자의 비트코인 수요 확대를 나타냅니다.
+
+🧭 [ETH-USD] 이더리움 클라이언트 업데이트로 네트워크 개선 기대
+
+📰 [ETH-USD] Ethereum developers release eight client updates ahead of January 26 upgrade
+   (Crypto News · 12/28 22:09)
+🏷 호재 | 이더리움 개발자, 클라이언트 업데이트 | 업데이트로 네트워크 향상 기대 | 0
+🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZVE81dzZ6RDFsd0Z3cHZ1WE5PRjJ2YmNTXzllb2JSaXBpOTNSaWtjWFRXYjJDMGNPRnRBZDBwNXVxZklsWGdiVVZBcDI3aTItWE01ZVMwdFBYYnRRUE1qd3RjdHdjNEUwSVdoU2ZtNndzLXhUSUhTbXhCRQ?oc=5
+→ 이더리움 개발자들이 1월 26일 업그레이드를 앞두고 총 8개의 클라이언트 업데이트를 출시했습니다. 이는 이더리움 네트워크의 성능과 안정성을 향상시키는 데 기여할 것으로 기대됩니다.
+
+📰 [ETH-USD] Eight Ethereum Clients Release Versions Supporting the Glamsterdam Upgrade, Expected to Boost Network Capacity to About 3x Current Levels
+   (WEEX · 12/28 22:01)
+🏷 호재 | 글램스다움 업그레이드 기대감 | 네트워크 용량 증가 기대 | 0
+🔗 https://news.google.com/rss/articles/CBMinwJBVV95cUxOUkY0cm52azJNdUFKX2FaWFJReTdSeG1Ea1BMdHZZR1VxNVV2VmszMjJLQkpkUncwaVpqOHBiczNiR1BOZlgzWG5LNnA0dGpNZ3V1a3RkeFRkcU9HX1Y2eThOZVBzRkw5Z0RnWDNZSEo4VXY4WVpueG8wSzhLeWx2VTF0b2JFbEt4cDRqQUYzUnR0VEl4N2tqTFZPamI4ZThTazNLMXF4V2tpQXItZjVYcG0xYktlbVpPRW90aXd0SDEyUkhoLWtnbVpDV1hSVm9QbWNjYWN4dUFoVkFMUG5XbHR6Z2dqeHZRaE5KZVVFT1hvWmJwRlNPajJuTFlvZTdPTmo5TFN5MFZaM1NGZ3ZhQXpQRF8wYmZqMmNXaC0ybw?oc=5
+→ 8개의 이더리움 클라이언트가 글램스다움 업그레이드를 지원하는 버전을 출시했습니다. 이번 업그레이드는 네트워크 용량을 현재의 약 3배로 증가시킬 것으로 기대됩니다.
+
+📰 [ETH-USD] Ethereum price on 28 Dec at 4:00 am ET Prediction & Odds - Ethereum
+   (OG Prediction Markets · 12/28 21:57)
+🏷 제외 | 이더리움 가격 예측 | 예측 내용은 사실이 아님 | 0
+🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE93bk5IXzBfZ0N0S0RjaDZyVTZfeExoSjRuRzJhUEUwbTlHdkY1UEhjTWIyRXdvNnV0OFJpeUhYdFZSenlZSGt0VDgwcWJVQTRMbWE2OUdReE9yZkNIZ0FxMTVpWXk3TFpGc3FWRVJiN2ZfNG1yVEE?oc=5
+→ 기사는 이더리움 가격에 대한 예측을 다루고 있습니다. 그러나 예측 자체는ETH-USD 보유자에게 직접적인 영향이 없습니다.
+
+🧭 [SOL-USD] 솔라나, 하락세 지속하지만 거래소 활성화
+
+📰 [SOL-USD] Solana is down 17% in 30 days as bearish trend holds
+   (Cryptonews.net · 12/28 22:19)
+🏷 악재 | 솔라나, 30일간 17% 하락 | 하락세 지속, 부정적 시장 분위기 | 0
+🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Ea3BLRl9mRXY0elFPY3F1ZERCUGhEX0ktSVBZM24ybjRuOGVJMnBpNkVwYm5iU1EtQXVZQ1BrNVlOeWJZSVc2WWZ5eXJJdTRlUHRUVTFJMzhkcTA?oc=5
+→ 최근 30일 동안 솔라나가 17% 하락하며 약세 추세를 보이고 있습니다. 이는 SOL-USD 보유자에게 부정적인 소식입니다.
+
+📰 [SOL-USD] Solana’s 2027 test: RWA growth, a VPN migration, and a $4B USDC drain
+   (AMBCrypto · 12/28 22:00)
+🏷 중립 | 솔라나, 2027년 도전 과제 | 미래 성장 가능성과 리스크 공존 | 0
+🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxPenQ5RlZPQnBnMWV1UzlZWlg0R1hFendzNm8xY0c4MmpOYnJvbk1BTmJOTkU2MkJBclJyWWtJS0hlUWJqOEZySjFNZ0NxajVTcnZWN3p2b0ZxMGx3MUJvZERUSW9UTzdxV0V4MmRTTlNOdHVuSjAyc0d6SWljVzl6NFVmaHhXWHJZLXpkUlBEdkg?oc=5
+→ 솔라나가 RWA 성장, VPN 이전, 40억 달러의 USDC 유출이라는 2027년 도전에 직면했습니다. 이로 인해 향후 시장 경쟁력에 영향을 줄 수 있습니다.
+
+📰 [SOL-USD] Pump.fun overtakes Axiom as top Solana trading terminal by weekly volume
+   (Crypto Briefing · 12/28 21:48)
+🏷 호재 | Pump.fun, Solana 거래소 1위 | 거래량 증가로 솔라나 활성화 | 0
+🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTFAxSlRQT3ltdEYxZXVyWVBrVkk3eE9HU3ZDT2NnRjBrSmxvcjVaZjMxUmhvVVE4dmxWMTNGVnRFdWZVZGN2bGxrOHFRWUlUZl9kYURaZWF5dWRZZGJPZnVCT2RTU2dXbG9tbDVIVERHMEVkenAtLXVWRkVESQ?oc=5
+→ Pump.fun이 Axiom을 제치고 주간 거래량에서 Solana 거래 터미널 1위에 올랐습니다. 이는 Solana 생태계의 활발한 거래를 나타내며 긍정적인 신호로 해석됩니다.
+
+🧭 [BMNR] BMNR 이더리움 축적 중단 우려만 존재
+
+📰 [BMNR] Bitmine Immersion Technologies (NYSE: BMNR) Sits On $11 Billion Paper Loss As Ethereum Accumulation Halts
+   (www.foreignpolicyjournal.com · 12/28 21:24)
+🏷 악재 | BMNR, 이더리움 축적 중단 | 종이 손실과 축적 중단 우려 | 0
+🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUk1zbVkzbWwwNEpFOUxVei14WGFmZ01LeUduaE55a3BxQzZzN0xGcDJYWjZNR1BJMm9hMlAtYnBOQi14eHBldmo3RXpjekJoQ09tYjMzMVVTaERMc1VzTkhJOEV0ZHo0ajl2RVM4YjlKY2psalJfLUozTzZfWlhVRG45U2habnc3VDd4YkZ4aVI4bEg1M3lPdGNhc3FUMF9KMzkwdzlhU3BSbTdueEJ5VE0tVnFZWXpDLXhsNXJLbUotVWRNTDBrRDJMb05QU2ZPYU9TYnVROVpFVlh5TjA2cFJHQkg?oc=5
+→ BMNR이 이더리움 축적 중단으로 110억 달러의 종이 손실을 겪고 있습니다. 이는 BMNR 보유자에게 우려를 낳을 수 있는 소식입니다.
+
+📰 [BMNR] Bitmine Hits ‘Alchemy Of 5%’ Goal: Tom Lee Claims BMNR Plays ‘An Important Leadership Role’ In Ethereum
+   (Stocktwits · 12/27 22:39)
+🏷 호재 | BMNR, 이더리움에서 중요 역할 | BMNR의 시장 지위 강화 | 0
+🔗 https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVFZGa2c1V1lzSFp3UUR3OWJVQXQydGtld0JzWWRJQUJUb083Wm1wbU9fWXhaanl5Z1ZleHRzVDBiS2xXRWlIZUVBblJIZ2V2Yms5bkpmblZGN1FmcDBaS214RFRwMndDcVBBeEF2dEQ5M2FUZjNRN2Y1ZTJvRlJhRU9ZMkU0Z0N2cGFzY3JXYnF1TnlDR0RNUkhabjdGSERLUUVVVWFOdzBHSzFsOXA1MmJ0dGdyQjdhWExNQXVhWWZaSlNscUtjYTNXTndkSkJZWkZQejBwZUhWM2ducFluTnlNaWFFbUtGb09jTTNWcl9FcnM?oc=5
+→ BMNR이 이더리움에서 중요한 역할을 한다고 톰 리가 주장했습니다. 이는 BMNR의 시장 지위를 강화하는 긍정적인 메시지로 해석될 수 있습니다.
+
+📰 [BMNR] BitMine Immersion Technologies (NYSE American: BMNR) Chairman Tom Lee Defends $188 Million Pay Package In Live TV Interview
+   (Foreign Policy Journal · 12/27 13:24)
+🏷 중립 | BMNR 회장, 급여 패키지 방어 | BMNR 관련 실질적인 변화 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUU9tR3J6YTRWOTVpaHcycnAybWQ5M3VrcjNSMmRQX3VyQXpRUndfZGpsOGVRbXhWekxZMXNhdzE5ZWxCMmlKNVdQQnhfVGotV2VZQm82QWpHWkQxcWRnRms5MjJPZERpMDlpbWVUS1c1RFhrS1llVndTZ1l2Vmt3bGlDS0ZuWGlmMk5ZM2dWRzdNUHRZRkJReU85UkdSd1NmelM1VVdfcjFXY2NzeXlMcTA4YmNBeVRXQWt4RnkzdlVZdUNZQVV6akhGbzZZWFc1NjJEdTFWaDZFY1FXbS1GUThjLXJTbU5kemJfb2dlNTN4NHRpR0JtQlFrR2o?oc=5
+→ BMNR 회장 톰 리가 1억 8천8백만 달러의 급여 패키지에 대해 방송 인터뷰에서 방어하였다. 이 내용이 BMNR 보유자에게 미치는 영향은 미미할 것으로 보인다.
+
+
+🌐 코인시장 PART
+
+[오늘 한눈에]
+오늘 비트코인은 5만 달러 재돌파에 실패하며 하락세를 보였으며, 미국의 군사 작전으로 인해 금융시장에도 불안감이 감돌고 있다.
+
+[핵심 뉴스]
+1. (시세) 비트코인, 5만달러 재돌파 실패 속 하락세
+   → 비트코인이 5만 달러를 재돌파하지 못하고 있으며, ETF 자금과 채굴 난이도가 주요 변수로 작용하고 있다.
+   (제민일보 · 12/28 22:08)
+2. (시세) 美 쿠바 공습에 글로벌 금융시장 긴장
+   → 미국의 쿠바 공습 소식이 전해지면서 글로벌 금융시장에서 불안감이 커지고, 비트코인 가격 역시 급락세를 보이고 있다.
+   (M이코노미뉴스 · 12/28 18:28)
+3. (시세) 비트코인 약세 속 반등 가능성 분석
+   → 비트코인의 약세가 지속되는 가운데 일부 전문가들은 반등 가능성을 언급하며 알트코인으로의 자금 이동을 포착하고 있다.
+   (블루밍비트 · 12/28 21:35)
+4. (시세) 비트코인 4만8000달러선 후퇴
+   → 비트코인 가격이 4만8000달러선으로 후퇴하면서, 투자자들의 우려가 커지고 있다.
+   (뉴스웍스 · 12/28 21:23)
+5. (기타) 스테이블코인 공급량 올해 8% 감소
+   → 올해 스테이블코인 공급량이 8% 감소했으나, 글로벌 금융기관의 진출은 가속화되고 있다.
+   (블루밍비트 · 12/28 21:23)
+
+[흐름·전망]
+• 비트코인이 5만 달러 재돌파에 실패하면서 향후 반등 여부에 대한 주목이 필요하다.
+• 미국의 군사 작전이 향후 금융시장에 미칠 영향과 그에 따른 비트코인 가격 변동성을 주의 깊게 지켜봐야 한다.
+• 스테이블코인 공급 감소가 시장에 미치는 영향과 함께, 이에 따른 알트코인 이동 también 주의할 필요가 있다.
+• 비트코인이 현재 하락세를 보이고 있지만, 단기적인 반등 가능성에 대한 분석이 이어지고 있어 시장의 흐름을 주시할 필요가 있다.
+
+📊 공포탐욕지수
+  - CNN 기준: 50 (Neutral)
+  - 크립토 기준: 13 (Extreme Fear)
+
+
+🏘️ 부동산 PART
+
+[오늘의 부동산 한눈에]
+1월 부동산 시장에서는 분양 물량이 역대급으로 증가하며 전반적인 활기를 보이고 있다. 그러나 서울 임대차 시장에서는 강남 3구에 전세 매물이 집중되며 양극화가 심화되고 있다.
+
+[핵심 뉴스]
+1. (분양청약) 분양 비수기 1월에도 역대급 1.6만가구
+   → 전국에서 내년 1월 총 1만5878가구의 아파트가 분양될 예정이며, 이는 올해 1월 대비 73% 증가한 수치이다. 공급 물량의 73%는 수도권에서 집중적으로 이루어질 예정이다.
+   (매일경제 · 12/28 17:30)
+2. (공급) 땅 닦기 전에 아파트 착공…LH, 1만 가구 닥공 속도전
+   → LH가 주택 공사를 가속화하기 위해 '원형지 신속 착공 방안'을 도입해 1만241가구의 착공 시기를 평균 4개월 앞당길 계획이다. 이로 인해 약 119억 원의 공사비 절감도 예상된다.
+   (매일경제 · 12/28 17:30)
+3. (전세) 서울 전월세 절반은 강남 3구
+   → 서울 아파트 전·월세 매물은 강남 3구에 집중되어 있으며, 이 지역의 전·월세 매물은 전체의 54%를 차지하고 있다. 강남 3구 매물은 14.6% 증가한 반면, 비강남권은 감소세를 보이고 있다.
+   (매일경제 · 12/28 15:14)
+4. (정책) 경기도 저소득층 전세금 대출보증 중단
+   → 경기도는 내년 1월 1일부터 저소득층 전세금 대출 보증 및 이자 지원 사업을 중단한다고 발표하였다. 이는 재정난 때문에 발생한 결정으로, 신규 신청은 31일까지 가능하다.
+   (연합뉴스 · 12/28 14:39)
+5. (전세) 서울 아파트 월세 매물 전세보다 빠르게 늘어
+   → 서울 아파트 월세 매물이 전세의 증가폭을 크게 웃도는 것으로 나타났으며, 이는 집주인들이 세금 부담 증가에 따라 전세에서 월세로 전환하는 현상이 원인으로 분석된다.
+   (매일경제 · 12/28 13:19)
+6. (정책) 오세훈, 재초환 전면 재검토 주장
+   → 오세훈 서울시장은 재건축 초과이익 환수제의 전면 재검토를 촉구하며, 이 제도가 주택 공급을 저해하고 시민의 부담을 증가시킨다고 주장하였다.
+   (매일경제 · 12/28 13:10)
+
+[흐름·전망]
+• 1월에 증가하는 분양 물량이 향후 공급에 긍정적인 영향을 미칠지 관심이 모아진다.
+• 강남 3구의 임대차 시장 양극화가 더욱 심화될 것으로 보이며, 이에 대한 대책이 필요할 것으로 예상된다.
+• 경기도의 저소득층 지원 사업 중단이 지역 내 주거 안정성에 미치는 영향을 주목할 필요가 있다.
+• 전세에서 월세로의 전환 현상이 지속된다면, 시장의 구조 변화와 공급 불균형 문제 해결을 위한 정부의 새로운 정책이 요구될 것이다.
+
+💬 트럼프 PART
+
+[오늘 한눈에]
+트럼프는 최근 쿠바에 대한 정밀 공습을 단행했고, 이는 미국의 안보를 위협하는 드론 및 미사일 프로그램을 겨냥한 것이라고 주장했다. 또한, 그는 중국과의 관계에 피해를 주는 법안을 거부하고, 미국의 높은 이자 비용 문제에 대해 비판했다.
+
+[주요 발언]
+1. (외교) 트럼프는 미국 군이 쿠바에 대한 공습을 단행하여 공격 드론과 미사일 프로그램을 파괴했다고 언급하며, 이는 미국의 직접적인 위협을 막기 위한 것이라고 주장했다.
+   (Truth Social · 12/28 16:08)
+2. (경제) 그는 미국과 중국 간의 관계를 해칠 수 있는 법안을 서명하지 않겠다고 밝혔으며, 이는 미국 농민들에게 심각한 피해를 줄 것이라고 경고했다.
+   (Truth Social · 12/28 06:26)
+3. (경제) 트럼프는 미국의 이자 비용이 세계에서 가장 높다고 언급하며, 연방준비제도(Fed)가 미국의 가장 큰 적이라고 주장했다.
+   (Truth Social · 12/28 06:25)
+4. (국내정치) 트럼프는 바이든 정부와 민주당이 소말리아 스캠범들을 미국에 들여온 문제를 제기하며, 이러한 송금을 금지하는 행정명령을 발동할 것이라고 밝혔다.
+   (Truth Social · 12/28 02:02)
+5. (사법) 그는 뉴욕 타임즈에 대한 명예훼손 소송에서 주요 주장들이 진행될 수 있도록 허가받았다는 법원의 결정을 환영하는 내용을 발표했다.
+   (Truth Social · 12/28 14:31)
+6. (경제) 트럼프는 연휴 시즌에 기록적인 판매 성과를 기록하며 자신의 경제 정책이 효과를 보고 있다고 주장했다.
+   (Truth Social · 12/28 14:30)
+
+[흐름·전망]
+• 쿠바 공습의 결과에 따라 미국의 외교·안보 전략이 어떻게 변화할지를 주목할 필요가 있다.
+• 중국과의 무역 및 외교 관계에서 트럼프의 발언이 어떤 영향을 미칠지 지켜봐야 한다.
+• 이자 비용 및 연방준비제도의 정책 변화가 미국 경제에 미칠 장기적인 영향을 살펴볼 필요가 있다.
+
+※ 트럼프 본인의 소셜미디어 발언으로, 사실 여부는 별도 확인이 필요합니다.
