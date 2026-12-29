@@ -1,0 +1,316 @@
+2026-12-29T17:04:32.419509+09:00
+
+[오늘의 뉴스 요약] 2026-12-29 17:01 KST
+
+💹 경제 PART
+
+[오늘 한눈에]
+오늘 한국 채권시장에서 국고채 금리가 일제히 상승하며, 원/달러 환율은 하락세를 보였다. 또한, 정부의 소득세 물가연동제 도입 결정이 직장인들의 세 부담 완화에 기여할 것으로 기대된다.
+
+[핵심 뉴스]
+1. (금리) 국고채 금리 일제히 상승
+   → 29일, 3년 만기 국고채 금리는 연 3.511%로 4.1bp 상승했으며, 10년물 금리는 3.688%로 6.1bp 올랐다. 증시 반등과 외국인의 매도 영향으로 장기물 국채 금리가 특히 큰 폭으로 상승했다.
+   (연합뉴스 · 12/29 16:49)
+2. (환율) 원/달러 환율 5.5원 내린 1,330.3원
+   → 원/달러 환율이 5.5원 내린 1,330.3원으로 마감하며, 이는 월말 수출업체의 달러 매도로 인해 발생한 하락으로, 2주 만에 최저치를 기록했다.
+   (연합뉴스 · 12/29 16:10)
+3. (정책) 내년 직장인 세금 얼마나 줄까
+   → 정부는 소득세 과세표준 구간을 물가에 연동해 조정하고, 식대 비과세 한도를 월 20만원에서 25만원으로 인상한다고 발표했다. 이를 통해 총급여가 8,500만원인 직장인의 세부담이 최대 55만원 경감될 것으로 예상된다.
+   (연합뉴스 · 12/29 16:37)
+4. (고용) 공공부문 청년 3% 이상 의무고용, 3년 연장
+   → 청년 의무 고용률을 정원의 3% 이상으로 규정한 청년고용촉진법 개정안이 국회 본회의를 통과하여 유효기간이 2029년까지 연장됐다.
+   (연합뉴스 · 12/29 15:44)
+5. (정책) 월급쟁이 세 부담 낮춘다
+   → 정부가 추진하는 소득세 물가연동제는 내년부터 시행되며, 총급여가 8,500만원인 경우 세 부담이 약 40만원 감소할 것으로 보인다.
+   (연합뉴스 · 12/29 15:18)
+
+[흐름·전망]
+• 국고채 금리 상승 추세가 계속될 경우, 채권 시장 및 관련 투자자들의 전략 변화가 예상된다.
+• 환율의 하락세가 지속되면 수출업체의 상승 이익 전망에 긍정적인 영향을 미칠 수 있을 것이다.
+• 소득세 물가연동제 도입으로 인한 세부담 경감 효과가 소비 시장에 미치는 영향과 연동된 소비 증가 여부가 주목된다.
+• 청년 의무 고용 제도 연장이 향후 청년 실업 해소에 긍정적인 영향을 미칠지에 관한 추가 논의가 필요하다.
+
+📈 해외주식 PART
+🧭 [TSLA] 머스크 투자자 기금 종료로 변화 없어
+
+📰 [TSLA] Tesla (TSLA): Court Closes Musk Investor Compensation Fund
+   (GuruFocus · 12/29 16:38)
+🏷 중립 | 법원, 머스크 투자자 기금 종료 | 투자자 보상 기금 종료 사실 | 0
+🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxPUTA3d2k4MTdMQjZwM2ZmR3lKemxUSklMM3o5RkZzdndNaUVacld3QUdnSXBjUG1NTjFPYmdjbHh3UzAtbml1VkdSZW01NXZRZUxaT1llaDVwajVLQXE2Q0ttM1pWMWpZRjY0QlM5M25rZHpfVVprTFRYUGxQOGxMYTN5NVRVRHU3VThITXVPYnpyeXk1NFNXV0tR?oc=5
+→ 법원이 머스크 투자자 보상 기금을 종료했습니다. 이는 Tesla에 직접적인 부정적 영향이 없지만, 투자자들 사이에서 논란이 일어날 수 있습니다.
+
+📰 [TSLA] First Tesla Cybercab 'Customer' Takes Delivery Of Car He Can't Drive
+   (CarScoops · 12/29 16:07)
+🏷 중립 | 첫 테슬라 사이버택시 전달 | 운전 불가능한 첫 차량 인도 | 0
+🔗 https://news.google.com/rss/articles/CBMickFVX3lxTE55bWViVlpQZ1gyTDZ0MFBtb0h4NWp6c2dSYThuNmdxM1VLS3NFNm1EWHhTUWl0V1VsY2NEWEF2TEUtX2hEeEdZVGpRaFZpcUZod01VRmVsWGhCLV9hcTFUOFNUTll1Z1ZaM2ctNFR6QnZCUQ?oc=5
+→ 첫 고객이 사이버택시를 인도 받았으나 운전할 수 없는 상황이다. 이는 테슬라의 자율주행 기술에 대한 의구심을 불러일으킬 수 있다.
+
+📰 [TSLA] Tesla FSD V15.2.1 Rolls Out Soon With Speed and Parking Fixes
+   (BASENOR · 12/29 16:06)
+🏷 호재 | 테슬라 FSD V15.2.1 출시 예정 | 자율주행 기술 발전 | 0
+🔗 https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kT2tOSklNdFpBT0Q0LXV0UEtlc2otZE1NajMtblIySGR3LU9ubVpmc1U1cWFuQ1YxWVpwYW9xcl8zWFV4bEl4S2lOa2JERXBuZHJDUVhRQVJ2U0hrRmVBTW53V2hrdw?oc=5
+→ 테슬라가 FSD V15.2.1 버전을 곧 출시할 예정이며, 이는 속도와 주차 관련 문제를 개선합니다. 이는 자율주행 기술의 발전을 의미하며 테슬라 보유자에게 긍정적인 요소입니다.
+
+🧭 [RDW] RDW, 악재와 호재 섞이며 혼조세 보임
+
+📰 [RDW] Stock Traders Purchase Large Volume of Put Options on Redwire (NYSE:RDW)
+   (MarketBeat · 12/29 16:44)
+🏷 악재 | RDW 풋옵션 대량 거래 발생 | 하락 베팅으로 부정적 신호 | 0
+🔗 https://news.google.com/rss/articles/CBMizAFBVV95cUxNNlpGRGVxNkVLd0xQVmN5S2Y4ZmE5Z2cwa1JGY01Vc3I4VWJTYlhDNGRpV05KaEhuNGJJNjRnMWlrQTJPMUU5NGNSd3FTek1CUnEtQTRhYl9ab2NsNHpoNXo3cGVsMWJHUzFKS0ZYb2xBbHl0SDZwQzFKczI5dFBaNzhVRVVaYnMwY0M2N0M1Y2p1YXZVYW5hcHVGUi1OZ3ZPdVo1X3FLRmhZMkMyMDVaN0ZmSVdodTUxRXpPc3NZcWV3OG9rdk5fLXpoZVQ?oc=5
+→ 최근 RDW에 대한 대량의 풋옵션 거래가 이루어졌습니다. 이는 투자자들이 하락에 베팅하고 있음을 시사합니다.
+
+📰 [RDW] Redwire (RDW) Lands Computing Role On ESA’s First Commercial Servicing Mission
+   (Simply Wall St · 12/29 05:10)
+🏷 호재 | RDW, ESA 상업 서비스 미션 참여 | 신규 계약 체결로 긍정적 영향 | 0
+🔗 https://news.google.com/rss/articles/CBMixwFBVV95cUxQbFVNOGJ0UDlyYUhhWjM2UjI4X0R5S2dUNUwxZ0REWmp2VTZCVGp3ajUyaGpwWEdwRldfR1ZmVVFMNFlsWGgzSHVuc3NpQWZhUDJrcnpzQ0dwcWQ1TjJiRE5mYlpjbkhCNXRwRVJIOFpkc1czRzc0bVJOV3ZmWXZZamhtT0hFYVNUNzg5c2pTUGNZMXZnc2JXaHhUY20wNGFLSHFCN212eXpIV2VIMFBsX1IxVEtaS05KV1B6ajNrdEtnSzhGcG9r0gHMAUFVX3lxTE9VQXZ6VEtjSDZRdTM3c1ZzMjlTWnNhTGczbFdNbnkxRHdFVWh4S3RnXzR4b245aHdWblpTdlo4U2JkbldTR08tenZhU1lGX0tCYkxuTjNpazRiMTAtUGVNaU5VWXJxb1p4Vk9OYmN3T0YyTzR4WVBaSUlvSVpONUdETjZFSHRyaGtyT01jNVRDWGs0bHFVcUVqSjJHWFZDaWx6SUtqeUxlVFJWQWpFbTNBaE5oRkRBc2lYRUljaG5nTFFhRHg4Q2tFd0o5OQ?oc=5
+→ Redwire가 유럽우주국(ESA)의 첫 상업 서비스 미션에서 컴퓨팅 역할을 맡게 되었습니다. 이는 RDW의 기술력과 신뢰성을 강화하는 기회로 보입니다.
+
+📰 [RDW] RDW Picked for ESA RISE Orbital Servicing Computer
+   (GuruFocus · 12/28 22:10)
+🏷 호재 | RDW, ESA RISE 계약 체결 | 계약 수주에 따른 긍정적 신뢰 | 0
+🔗 https://news.google.com/rss/articles/CBMikwFBVV95cUxOSlJMNGpwV3hzeDlPYXI4elM4Ym51MmpsYlJXMUR6bmJQV2xVOEVBZ0JOUExNR1pvMlpQOUFpOW40ZFNER01VcGRGcXNna0lCaUZmUGJkQkNJMDBPM2xVTmstaS1ucVpFZmRxYWxLNzZpYktPenU3R09nckxKT20tNk9hdS1TWDE1NHRrb3Z1anpKNWM?oc=5
+→ RDW가 유럽우주국(ESA)의 RISE 궤도 서비스 컴퓨터 프로젝트에 선정되었습니다. 이는 RDW의 기술력과 신뢰성을 보여주는 긍정적인 소식입니다.
+
+🧭 [IREN] 기관 투자자 신뢰와 AI 클라우드 인수 기대 상승
+
+📰 [IREN] Baillie Gifford Held 37% More IREN Shares, Worth $42M - FourWeekMBA
+   (Howl.Link · 12/29 15:47)
+🏷 호재 | Baillie Gifford IREN 보유량 증가 | 기관 투자자의 신뢰 증가 | 0
+🔗 https://news.google.com/rss/articles/CBMiO0FVX3lxTFBVVjlZNGJCMElQWmR4cGhpUGNMcGpWcTEzbENnMF9lckpzV2x5ekY3OEVjU3NHZTEwTEVn?oc=5
+→ Baillie Gifford가 IREN 주식을 37% 더 보유하게 되어 총 4200만 달러 규모에 이릅니다. 이는 기관 투자자가 IREN에 대한 신뢰를 높였음을 나타냅니다.
+
+📰 [IREN] CRWV, NBIS, IREN In Spotlight: SemiAnalysis Sees At Least 4 AI Cloud Takeovers In 2027 — Puts $500M Floor On Deals
+   (TradingView · 12/29 12:18)
+🏷 호재 | AI 클라우드 인수 예상 보도 | AI 클라우드 인수 기회 증가 | 0
+🔗 https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRzFub0tRZ2VLeFY3X2VUYUd0aHB4R3k2TnB2bWtYbWpvdWlfUlowSm82MjNsTjNvQWtOZHlYU0doSzA0NUdoT01LVThwcUNhbUl4WjFQa3l4eXBFcXJuLXpIQlNYaWdPVWRvd1lTNEJzMGVZSi1kakpVQVltUm5oSU5BSVp2dVFjTDlYRFNkT3ZaRkUyS1Vkc2JxRzhBUDJyNHY3UVAtZ05GQkl0YzVRZWFGS21FQ0Q4Q04xOUhwRTVkcDBlenE4NmdHa3JQU0FSR0dxaWNWVE1iaWtGZ1drbko4c3phUFk4QUNlcGlYS25HWThOVzJ3VndvR2JJQQ?oc=5
+→ SemiAnalysis가 2027년까지 최소 4건의 AI 클라우드 인수를 예상하며, 거래의 최소 규모를 5억 달러로 설정했습니다. 이와 관련해 IREN 역시 주목받고 있습니다.
+
+📰 [IREN] Will Iren Ever Return to Its All-Time High?
+   (Yahoo Finance · 12/29 11:50)
+🏷 제외 | IREN 주가 반등 가능성 | 신뢰할 만한 정보 부족 | 2
+🔗 https://www.fool.com/investing/2026/12/28/will-iren-ever-return-to-its-all-time-high/?.tsrc=rss
+→ IREN의 주가는 9월 말에 상승세를 보였으며, 앞으로 다시 상승할 가능성이 있다. 하지만 현재의 상황에 대한 구체적인 정보는 부족하다.
+
+🧭 [RKLB] RKLB, 성과와 신뢰도 상승으로 기대감 커져
+
+📰 [RKLB] Rocket Lab ends its busiest year yet with 26 launches and a 100% success rate
+   (Starlust.org · 12/29 09:22)
+🏷 호재 | 로켓랩, 성과 가득한 해 마무리 | 신뢰도 향상으로 성장 기대 | 0
+🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUsycEpNUS1jdnZPRVQzNk9feVgyNzkxd09fRXMwc185SGJyQW9ncl9IaGhqT1ZYX1JaN2RQdTZDdW02ekhZNGZURmRUYnJGMEdSbTVtZ0QzbGRCb3pxQXo1Rks5eFF4QjBuQVVMUWx1QWVYTThHOWo3OUdKVWlvUHRTYzAxZkF5SVpzYTFZSFk5cEVZRmd3c0l2LUhmcE0?oc=5
+→ 로켓랩은 올해 26번의 발사를 성공적으로 수행하며 100% 성공률을 기록했습니다. 이는 회사의 신뢰성을 높이며 향후 성장 가능성에 긍정적인 영향을 미칠 것입니다.
+
+📰 [RKLB] ARK’s Rocket Lab (RKLB) Shares Grew 118%; $248M, Now $201M
+   (FourWeekMBA · 12/29 09:11)
+🏷 호재 | RKLB 주가 118% 상승 소식 | 주가 급등 및 시장 관심 증가 | 0
+🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE5YVkdkWWdjcm1kaVNpT2hVOE9QOUhnUzVvYVVGeG94V0lYVzJteDFqcnY3eDFPWVFrZGp6NGt4anVnM0kyanVWTk9Iakk2cldjQm1ncUZuRU9zM0tWYWRjUW9yYXZQbzNPY004cExiOWk3NUJWalE?oc=5
+→ ARK의 로켓랩(RKLB) 주가가 118% 상승하며 현재 201백만 달러에 달하고 있습니다. 이는 주주들에게 긍정적인 신호로 작용할 가능성이 큽니다.
+
+📰 [RKLB] Rocket Lab Completed a Record 26 Launches in 2026. Its Stock Didn't Get the Memo.
+   (Yahoo Finance · 12/29 09:06)
+🏷 중립 | RKLB, 2026년 26회 발사 완료 | 발사 성과와 주가 하락 상반 | 2
+🔗 https://www.fool.com/investing/2026/12/28/rocket-lab-completed-a-record-26-launches-in-2026-its-stock-didn-t-get-the-memo/?.tsrc=rss
+→ Rocket Lab이 2026년 동안 기록적인 26회의 발사를 완료했지만, 주가는 하락세를 보이고 있습니다. 성과에도 불구하고 주주들에게는 부정적인 소식이 전해지고 있습니다.
+
+🧭 [COHR] COHR, AI 수요 증가 속 경쟁 심화 우려
+
+📰 [COHR] Trump needs a coherent plan to replace the malign Cuban regime
+   (The Times · 12/29 06:00)
+🏷 제외 | 트럼프, 쿠바 정권 대안 필요 | COHR에 직접 영향 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxNRUFGSHRDOGxvaFZVYVBrYVFaZGVGM1hFYm41RHlnVzdIVmluZDhNaUFrWUNURjk2cE5YVGxTbzhCcWwzZ25qNTMyRVZHZmpzZXU5MWRQUWZZdDNlbkRDRjdvcE1hNFYxdVlXT2VrQkNzLXRGMEYyYlVLT3VISjI5OTVMMEFzYkVFdWxYUm1aVHprTWE4Y0Q0UjlaSkFaMXNtWkE?oc=5
+→ 트럼프는 쿠바의 악성 정권에 대한 대안을 내놓아야 한다고 강조하고 있습니다. COHR와 직접적인 연관성은 없어 보입니다.
+
+📰 [COHR] PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy?
+   (Yahoo Finance · 12/29 02:19)
+🏷 호재 | COHR, AI 인프라 수요 증가 | AI 수요 증가 및 수익성 개선 | 2
+🔗 https://finance.yahoo.com/technology/ai/articles/pltr-vs-cohr-ai-driven-171900866.html?.tsrc=rss
+→ COHR는 AI 인프라 수요 증가와 개선된 마진, 장기 공급 계약 덕분에 경쟁력이 강화되고 있습니다. 이는 COHR 보유자에게 긍정적인 신호입니다.
+
+📰 [COHR] AAOI Rides on Surging Data Center Demand: Can It Outpace FN & COHR?
+   (Yahoo Finance · 12/29 00:25)
+🏷 악재 | 코히어런트, AAOI와 경쟁 심화 | 경쟁 심화로 COHR 영향 가능성 | 1
+🔗 https://finance.yahoo.com/technology/articles/aaoi-rides-surging-data-center-152500345.html?.tsrc=rss
+→ AAOI가 AI로 인한 데이터 센터 수요 증가로 이익을 보고 있으며, 22억 달러의 공급 계약 체결로 FN 및 COHR에 대한 경쟁력을 강화하고 있습니다.
+
+🧭 [AAOI] AAOI, 수요 증가에도 외부 악재 영향
+
+📰 [AAOI] AAOI Rides on Surging Data Center Demand: Can It Outpace FN & COHR?
+   (Yahoo Finance · 12/29 00:25)
+🏷 호재 | AAOI, 데이터 센터 수요 증가 | 수요 증가 및 대규모 공급 계약 | 0
+🔗 https://finance.yahoo.com/technology/articles/aaoi-rides-surging-data-center-152500345.html?.tsrc=rss
+→ AAOI는 AI 기반의 광학 트랜시버 수요 증가로 혜택을 보고 있으며, 22억 달러 규모의 공급 계약이 FN과 COHR에 대한 경쟁력을 강화하고 있습니다.
+
+📰 [AAOI] Applied Optoelectronics Is Down 14% in a Week. What Will It Take to Get AAOI Stock Back to $37?
+   (Yahoo Finance · 12/26 01:51)
+🏷 중립 | AAOI 주가 14% 하락 원인 | 주가 하락 원인 외부 요인 | 0
+🔗 https://www.tikr.com/blog/applied-optoelectronics-is-down-14-in-a-week-what-will-it-take-to-get-aaoi-stock-back-to-37?ref=yahoofinance&tlnk=yf-261225-2jpv2347&.tsrc=rss
+→ Applied Optoelectronics의 주가가 14% 하락했지만, 이는 외부 요인으로 인한 것이며 회사의 사업에는 영향을 미치지 않았다. 새로운 소식이 없고, AAOI 자체에는 변화가 없다.
+
+📰 [AAOI] Trump Reportedly Says New Chip Export Legislation Could Harm US Industry — Photonic Stocks COHR, AAOI Worst Hit
+   (Yahoo Finance · 12/23 11:27)
+🏷 악재 | 트럼프, 반도체 수출 규제 우려 | 수출 규제는 AAOI에 부정적 | 0
+🔗 https://stocktwits.com/news-articles/markets/equity/trump-reportedly-says-new-chip-export-legislation-could-harm-us-industry-photonic-stocks-cohr-aaoi-worst-hit/cNdK4ahRaIk?.tsrc=rss
+→ 트럼프 대통령이 새로운 반도체 수출 규제가 미국 산업에 악영향을 미칠 수 있다고 언급했습니다. 이는 AAOI와 같은 광전자 회사에 부정적 영향을 줄 수 있는 소식입니다.
+
+
+🪙 코인 PART
+🧭 [BTC-USD] 비트코인 상승 동력 부족 속 긍정적 제안 존재
+
+📰 [BTC-USD] Bitcoin Found A Rally Catalyst In The 2023 Banking Crisis — VanEck’s Matthew Sigel Says That Spark Is Missing This Year
+   (Stocktwits · 12/29 16:39)
+🏷 악재 | 비트코인 상승 동력 결여 | 비트코인 상승 동력 결여 | 0
+🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOHk2X2JfdzFTWWJGbXZxckdMNUNhMHN1RUZzS2ZuWkVjcjRHQXFsX2UzaVpLZmRMTzJDc0xMNlp6VGs4bWo0M2F5aVJzZl9HSUM5X1hrZWpoM1ZBTGVQT0ZfUW4yQmFXc01Nb1IxOXRKQ0xKaFZ3ZjlhbDJzQ3BnVjFXSF9vQWRibTBFeTNYM01jRnVHQ1BqemdzNFdnMTVyRGhQcjlOaUM2TWE5TTdTZmNfOF9iQjViRUEyaU1iMlRfZXNhdVhxUw?oc=5
+→ 2023년 은행 위기 속 비트코인의 상승 동력이 부족하다는 분석이 나왔다. 전문가인 매튜 시겔은 현재 비트코인에 긍정적인 요소가 결여되어 있다고 경고했다.
+
+📰 [BTC-USD] Bitcoin Could Be Near The End Of Crypto Winter, But A Quantum Upgrade May Be Its Next Catalyst, Says VanEck’s Matthew Sigel
+   (Yahoo Finance · 12/29 16:35)
+🏷 중립 | 비트코인, 암호화 겨울 종료 | 확인 필요하다는 의견 포함 | 0
+🔗 https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-catalyst-2023-banking-crisis-vaneck-matthew-sigel/cNdwmgsRaO4?.tsrc=rss
+→ 비트코인이 암호화 겨울의 끝에 가까워졌다는 분석이 나왔다. 그러나 크리스마스 랠리를 위해서는 더 많은 기본적 확인이 필요하다고 언급했다.
+
+📰 [BTC-USD] BIP-360 Standard Proposed for Bitcoin Wallets
+   (ForkLog · 12/29 16:29)
+🏷 호재 | 비트코인 지갑 BIP-360 제안 | 비트코인 생태계 발전 기여 | 0
+🔗 https://news.google.com/rss/articles/CBMieEFVX3lxTFBfTHljUVRtdDFWYjVsdEp4VUFlTGJFZWxNczNaT29LSkNwQl9pVDlYU2wxdE0xUGdaV3hNbDZtaEVTMTNSY3BiRDE1eGtSeFF4ZjEtWFBPSklGWmlnSXNFM2drUVcxcWlYQ2ZzRXRFaGcydkpWOEtBNA?oc=5
+→ BIP-360 표준이 비트코인 지갑을 위한 새로운 제안으로 등장했습니다. 이는 사용자 경험 개선을 목표로 하며, 비트코인 생태계에 긍정적인 영향을 미칠 수 있습니다.
+
+🧭 [ETH-USD] 이더리움 수요 우려와 스테이킹 중단으로 불안
+
+📰 [ETH-USD] Ethereum’s biggest corporate buyer has stopped buying: how bad could it get?
+   (Invezz · 12/29 16:36)
+🏷 악재 | 이더리움 대규모 구매 중단 | 기업 구매 중단으로 수요 우려 | 0
+🔗 https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ05mT0dpZEtwZ1lKYVg0b1BHY3NYdlRWOGpSUXY4VG9mVkFIVFhZVXk0b0x1SVkzU3Z5bkh0Vl8wX0htTUQ2OWpDNjB6YUJjbTR2TlRRanhIUVVRdnI3UlU5SUljVUhmWE9Vb21yamdYeUlSRXBEU0NaZnNKT1ZrRnMtNHZjbVBKbFRWYUZ0a3BZQk9vNFdDZ1lfZlN1dU9yYUJCY3Y4WGZnRm9WQUE?oc=5
+→ 이더리움의 최대 기업 구매자가 더 이상 구매하지 않기로 결정했습니다. 이로 인해 ETH-USD 보유자들은 향후 수요 감소에 대한 우려를 느낄 수 있습니다.
+
+📰 [ETH-USD] Aave proposal seeks faster exit from $477M in leveraged Ethereum loans
+   (Crypto News · 12/29 16:01)
+🏷 호재 | Aave, 이더리움 담보 대출 해결안 제안 | 레버리지 대출 문제 해결 기대감 | 0
+🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTE5XWUhQdnFwVnlDMFlVUzg4MHVhMTdIY0VoUlN5RFdOR3JKTHhMR3RUUG8tUXdtWnQ0bHU2NHg4YWNkdWloN0p6MENnd1JvOXVFQlFWWXY4VGZFTjVNclhJWkFzNnM4UWlMMllINXRXSERRVWl1WE5PX2czVQ?oc=5
+→ Aave가 4억 7700만 달러 규모의 레버리지 이더리움 대출에서 더 빠르게 탈출하기 위한 제안을 했습니다. 이 소식은 ETH 보유자에게 긍정적인 영향을 미칠 것으로 보입니다.
+
+📰 [ETH-USD] Ethereum (ETH) Whale Quits Staking, Sends 125,350 ETH to Binance
+   (Cryptonews.net · 12/29 14:09)
+🏷 악재 | 이더리움 고래, 스테이킹 중단 | 스테이킹 중단으로 시장 불안 | 0
+🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE1taGt0aFhPTnRTRGRvQXkwX3lKV2RZY2RDMldpdEZVTzRVSGFhVTVTZHFDaG01Z2wyam45Q1ZoVDVMdnJ0NjNyYlZkcXk3WTdqLWZpR05GdVZXZw?oc=5
+→ 이더리움의 한 고래가 스테이킹을 중단하고 125,350 ETH를 바이낸스로 송금했습니다. 이러한 대규모 이동은 시장의 불안 요소로 작용할 수 있습니다.
+
+🧭 [SOL-USD] 미국 시장 상승에도 SOL 지분 매각 악재 있어
+
+📰 [SOL-USD] XRP or Solana: Which Has Benefited More From ETF Demand Since Launch?
+   (Yahoo Finance · 12/27 01:53)
+🏷 중립 | ETF 수요, SOL에 미친 영향 | ETF 수요 증가나 가치 하락 | 0
+🔗 https://247wallst.com/investing/cryptocurrency/2026/12/26/xrp-or-solana-which-has-benefited-more-from-etf-demand-since-launch/?.tsrc=rss
+→ XRP와 솔라나의 ETF에 대한 수요가 증가했지만, 두 코인 모두 올해 절반 이상의 가치를 잃었다. ETF 효과가 투자자에게 이득이 되지 않을 수도 있다는 우려도 제기되고 있다.
+
+📰 [SOL-USD] Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto
+   (Yahoo Finance · 12/25 07:41)
+🏷 호재 | 미국 시장, 암호화폐 상승 | 투자자 신뢰 회복으로 상승 | 0
+🔗 https://www.fool.com/coverage/stock-market-today/2026/12/24/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-as-wall-street-s-holiday-optimism-spills-into-crypto/?.tsrc=rss
+→ 미국의 휴일 분위기 덕분에 비트코인, 이더리움, 솔라나 등 암호화폐들이 상승세를 보이고 있다. 투자자들의 신뢰가 회복세를 보이고 있어 긍정적인 영향을 미치고 있다.
+
+📰 [SOL-USD] SOL Strategies Sells 35% of its Solana Holdings to Repay Debt
+   (Yahoo Finance · 12/25 02:08)
+🏷 악재 | SOL Strategies, 솔라나 지분 35% 매각 | 부채 상환을 위한 지분 매각 | 0
+🔗 https://www.cryptoprowl.com/releases/sol-strategies-sells-35-of-its-solana-holdings-to-repay-debt-8537?.tsrc=rss
+→ SOL Strategies가 부채 상환을 위해 35%의 솔라나 지분을 매각했습니다. 이는 SOL-USD 보유자에게 부정적인 신호로 해석될 수 있습니다.
+
+🧭 [BMNR] BMNR, 자산 10.1B 달러 보유는 긍정적
+
+📰 [BMNR] Bitmine (NYSE: BMNR) reports $10.1B in crypto, cash and securities hol…
+   (Rich Picks Daily · 12/29 02:00)
+🏷 호재 | BMNR, 자산 10.1B 달러 보유 | 10.1B 자산 보유는 긍정적 | 0
+🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEUzWXlTZDk2cjBYdHJtakxHRjVtaC1BVzZGZlFlQkQyaXJPWWZpQThCRzRkUnpfVy1TQ0JlYThUSXc2ZFBTWk92WklUZVhjMzNfWWRjU3lWTnVkNTEzTExQVE43YmlyblBxVXZHZjN0TzJ2Q3ozRG1adW9xNXZIRmwyY0JQMzFqUF9iN2IzbjllQjVtN2lV?oc=5
+→ BMNR은 암호화폐와 현금, 증권을 포함해 총 101억 달러의 자산을 보유하고 있다고 발표했다. 이는 BMNR 보유자에게 긍정적인 메시지를 전달할 수 있는 요소로 작용할 수 있다.
+
+📰 [BMNR] BMNR Holds $11.33 Support, Eyes $16.78 Resistance
+   (Stock Traders Daily · 12/29 01:24)
+🏷 제외 | BMNR, 지지선과 저항선 관심 | 주가 변화 예측에 불과함 | 0
+🔗 https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR2F2UW85TmhoNTZraWVyTXYwbDcySENnaDRFWGFyM2F0VDRpUjlNaUtJeFRUQlEwTWJ1NzQwQkJKUkV6NHkwWEh4Mnl4M0ZSRkg3dmNoWjRiWng4akR2M3N3dmRNRmtxYm12UFNfYTVfcXhrZzlNeDBrN3gwVzJnVDFGel9sZ3BBdmZmRWc1clkxRktsekx1WWxOZ3NndG1UTV9IR1FfaHhUaWxvNV9NQXRqNUlZMm5RdmxQam9xOG8wd2hlYXl2VkJQVmpIXzhEMEppWA?oc=5
+→ BMNR 주가는 $11.33 지지선을 유지하며 $16.78 저항선을 목표로 하고 있습니다. 이는 향후 주가 상승에 대한 기대감을 반영합니다.
+
+📰 [BMNR] Is Bitmine Done Buying Ethereum? Holiday Pause or the End of the Bid
+   (Yahoo Finance · 12/28 23:16)
+🏷 중립 | BMNR 이더리움 매수 중단? | BMNR의 매수 전략 변화 없음 | 0
+🔗 https://beincrypto.com/is-bitmine-done-buying-ethereum/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss
+→ BMNR은 최근 이더리움 매수를 거의 중단한 상황이다. 이는 향후 투자 전략 변화의 가능성을 내포할 수 있다.
+
+
+🌐 코인시장 PART
+
+[오늘 한눈에]
+오늘 가상자산 시장은 비트코인이 반등하며 49,000달러를 돌파했지만, 시장의 현물 수요는 여전히 부진한 상황이다.
+
+[핵심 뉴스]
+1. (시세) 비트코인 반등, 49,000달러 넘어
+   → 비트코인이 최근 매도 세력에 따른 하락세를 딛고 49,000달러를 넘어서는 반등을 보였다.
+   (PRESS Insider · 12/29 16:05)
+2. (ETF) 비트코인 ETF에 3일간 3억 7천만 달러 유입
+   → 비트코인 ETF에 상당한 자금이 유입되며 상승세에 대한 기대감을 높이고 있다.
+   (Coinpedia · 12/29 14:57)
+3. (정책) 가상자산 매수·매도 호가 제시 허용
+   → 정부가 가상자산 거래의 활성화를 위해 매수·매도 호가 제시를 허용하는 정책을 발표했다.
+   (Chosunbiz · 12/29 12:09)
+4. (규제) 가상자산 유동성공급자 제도 도입 추진
+   → 공정위가 가상자산 시장의 유동성 공급을 촉진하기 위해 유동성 공급자 제도 도입을 추진하고 있다.
+   (제민일보 · 12/29 13:16)
+5. (기타) 디지털자산 시장의 혹독한 한 해
+   → 2026년 디지털자산 시장이 입법 지연과 해킹 사건 등 어려움을 겪고 있음을 알리는 결산 보고서가 발표됐다.
+   (블록미디어 · 12/29 16:20)
+
+[흐름·전망]
+• 비트코인이 50,000달러 재진입에 실패할 경우, 추가적인 하락세가 우려될 수 있다.
+• ETF 자금 유입이 계속된다면 단기적으로 상승세를 지속할 가능성이 있다.
+• 가상자산 관련 정책 변화가 시장에 미치는 영향에 대한 관찰이 필요하다.
+• 2026년 디지털 자산의 규제와 제도화가 시장 회복에 기여할 지 주목해야 한다.
+
+📊 공포탐욕지수
+  - CNN 기준: 52 (Neutral)
+  - 크립토 기준: 12 (Extreme Fear)
+
+
+🏘️ 부동산 PART
+
+[오늘의 부동산 한눈에]
+새해부터 부동산 세제와 금융 규제가 개편되면서 실거주자에게 유리한 방향으로 변화하고 있다. 그러나 서울 아파트값이 하락세를 보이는 가운데, 전국적으로는 아파트 평균 매매가격이 처음으로 6억원을 넘겼다.
+
+[핵심 뉴스]
+1. (정책) 갭투자 차단, 실거주 유리
+   → 새해부터 실거주자와 무주택 임차인을 위한 부동산 세제 및 금융 규제가 개편되어 실거주자의 세 부담이 경감되고, 갭투자 수요가 차단된다. 2027년부터 1세대 1주택자의 종부세 기본공제액이 14억원으로 상향되고, 양도소득세 중과세율이 한시적으로 인하된다.
+   (매일경제 · 12/29 16:39)
+2. (매매) 서울 아파트값 34개월 전 하락
+   → 12월 서울 아파트 평균 매매가격이 16억4037만원으로 전월 대비 161만원 하락하며, 34개월 만에 처음으로 하락세를 기록했다. 반면 전국 아파트 평균 매매가격은 6억원을 초과하며 상승세를 보이고 있다.
+   (매일경제 · 12/29 15:09)
+3. (기타) 물류센터 침체 터널 끝났나
+   → 미국계 부동산 투자사 하인즈가 수도권 물류센터 5곳을 약 4042억원에 매입하며 국내 물류센터 시장의 회복세를 시사했다. 이 외에도 수도권 물류센터의 임대률이 개선되는 가운데, 상온 물류센터 임대료가 2.6% 상승했다.
+   (매일경제 · 12/29 14:33)
+4. (기타) 내년 집값 전망 갈릴 전망
+   → 주산연과 건산연이 내년 집값 전망에서 엇갈린 결과를 보였으며, 건산연은 3% 상승을 예상하고 주산연은 0.7% 하락을 예고했다. 전세가격 상승과 공급 부족에는 유사한 의견을 보였다.
+   (매일경제 · 12/29 14:12)
+5. (분양청약) 청약 136% 폭주한 지역은?
+   → 규제지역 확대에 따른 비규제지역으로의 청약 수요가 급증하며, 비규제지역 아파트 청약 접수가 136.3% 증가했다. 이에 따라 청약 시장의 격차가 더욱 커지고 있다.
+   (매일경제 · 12/29 14:22)
+6. (금리) 주담대 금리 7개월 만에 하락
+   → 11월 주택담보대출 금리가 4.96%로 7개월 만에 하락하며, 고정형 비중도 증가했다. 이는 시장금리가 장단기적으로 엇갈리면서 발생한 변화이다.
+   (연합뉴스 · 12/29 12:00)
+
+[흐름·전망]
+• 부동산 시장 규제 변화가 실거주자 및 무주택자에게 긍정적인 영향을 미칠 가능성이 높다.
+• 서울 아파트값 하락 추세가 지속되는지 여부와 지방의 가격 흐름이 관전 포인트가 될 것이다.
+• 물류센터 시장의 회복세가 전반적인 경제와 부동산 시장에 어떤 영향을 미칠지가 향후 중요한 이슈가 될 것이다.
+• 가격 변동성 확대 속에서 유망 지역의 투자 기회를 모색하는 것이 중요할 것으로 보인다.
+
+💬 트럼프 PART
+
+[오늘 한눈에]
+트럼프는 쿠바에 대한 공격이 미국 내에서 특히 히스패닉 커뮤니티 사이에서 매우 인기가 있었던 점을 강조했다. 그는 에마뉘엘 마크롱 프랑스 대통령이 쿠바 공격에 반대했다는 사실을 비판하며, 프랑스가 미국의 이익에 대해 신경 쓸 필요가 없다고 주장했다.
+
+[주요 발언]
+1. (외교) 트럼프는 쿠바에 대한 군사 공격이 미국 내 히스패닉 커뮤니티에서 큰 지지를 받았음을 강조하며, 프랑스의 반대 입장을 비판했다.
+   (Truth Social · 12/29 10:23)
+2. (기타) 트럼프는 에마뉘엘 마크롱에게 프랑스 혁명에 집중하라고 언급하며, 쿠바 문제에 간섭할 필요가 없다고 주장했다.
+   (Truth Social · 12/29 06:48)
+
+[흐름·전망]
+• 발언을 통해 미국과 쿠바 간의 외교적 긴장이 더욱 고조될 가능성이 주목된다.
+• 트럼프의 발언이 히스패닉 유권자들에게 어떤 반향을 일으킬지 앞으로의 선거에서 중요한 요소가 될 수 있다.
+
+※ 트럼프 본인의 소셜미디어 발언으로, 사실 여부는 별도 확인이 필요합니다.
