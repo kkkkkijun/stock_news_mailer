@@ -163,9 +163,9 @@
    "cur": {
     "period": "26.12",
     "eps": "$4.85",
-    "eps_range": "$4.78~$4.97",
-    "rev": "$96.67B",
-    "growth": "+17.17%",
+    "eps_range": "$4.76~$4.97",
+    "rev": "$96.64B",
+    "growth": "+17.10%",
     "growth_pos": true
    },
    "rev": {
@@ -222,7 +222,7 @@
      "label": "2026 4Q",
      "reported": false,
      "eps_est": "$4.85",
-     "rev": "$96.67B",
+     "rev": "$96.64B",
      "date": "2027-01-28"
     },
     {
@@ -485,9 +485,9 @@
    ],
    "target": {
     "price": "$290.16",
-    "mean": "$391.76",
+    "mean": "$393.44",
     "range": "$300~$500",
-    "upside": "+35%",
+    "upside": "+36%",
     "upside_pos": true
    },
    "rec": {
