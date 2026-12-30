@@ -1564,5 +1564,23 @@
 "prev": null,
 "act_n": null,
 "cons_n": null
+},
+"65e1d11f-ac3e-4c6e-b062-559d84e1c400": {
+"name": "Producer Price Index ex Food & Energy (YoY)",
+"dt": "2027-02-12T13:30:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
+},
+"711e7c80-db0f-4453-a4d1-9305d99d8991": {
+"name": "Michigan Consumer Sentiment Index",
+"dt": "2027-02-12T15:00:00Z",
+"act": null,
+"cons": null,
+"prev": null,
+"act_n": null,
+"cons_n": null
 }
 }
