@@ -1191,19 +1191,19 @@
 "name": "ISM Manufacturing PMI",
 "dt": "2027-01-05T15:00:00Z",
 "act": null,
-"cons": null,
+"cons": "55.1",
 "prev": "55.4",
 "act_n": null,
-"cons_n": null
+"cons_n": 55.1
 },
 "124d9773-9579-4afa-8bc1-0ebf0e48c525": {
 "name": "ADP Employment Change",
 "dt": "2027-01-06T13:15:00Z",
 "act": null,
-"cons": null,
+"cons": "45K",
 "prev": "76K",
 "act_n": null,
-"cons_n": null
+"cons_n": 45.0
 },
 "da06b4b7-a3cc-40c2-b641-3961b670cba0": {
 "name": "ISM Services PMI",
