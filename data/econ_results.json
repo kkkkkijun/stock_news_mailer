@@ -1200,10 +1200,10 @@
 "name": "ISM Services PMI",
 "dt": "2027-01-07T15:00:00Z",
 "act": null,
-"cons": null,
+"cons": "55.3",
 "prev": "55.8",
 "act_n": null,
-"cons_n": null
+"cons_n": 55.3
 },
 "db5befcf-52ee-478b-9e1d-c77775a9eb34": {
 "name": "FOMC Minutes",

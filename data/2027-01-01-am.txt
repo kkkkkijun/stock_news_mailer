@@ -1,0 +1,312 @@
+2027-01-01T06:34:16.232259+09:00
+
+[오늘의 뉴스 요약] 2027-01-01 06:30 KST
+
+💹 경제 PART
+
+[오늘 한눈에]
+오늘 한국 경제는 금리 인상과 불확실한 환율 전망 속에서 어려움을 겪고 있으며, 반도체 산업의 성장과 물가 상승 압력 간에 균형을 찾기 위한 논의가 활발하다.
+
+[핵심 뉴스]
+1. (금리) 금리 1∼2차례 더 오를듯…환율 1,300원대
+   → 올해 한국은행이 기준금리를 1∼2차례 추가 인상할 것으로 예상되며, 5대 금융지주 회장들은 연말 기준금리를 연 3.25%에서 3.75%로 전망하고 있다. 달러-원 환율은 올해 1,300원대에 머무를 것으로 보인다.
+   (연합뉴스 · 01/01 06:01)
+2. (성장) 새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다
+   → 2027년 한국 경제는 인공지능(AI) 투자에 힘입어 4% 성장률을 달성할 것으로 기대되지만, 고물가와 고금리에 따른 내수 및 고용 회복이 과제로 지적된다.
+   (연합뉴스 · 01/01 05:35)
+3. (환율) 환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대
+   → 외환당국은 3분기 시장 안정 조치의 일환으로 180억 달러를 순매수하였으며, 이는 2019년 이후 최대 규모로, 원/달러 환율이 하락하는 전환점을 맞이하였다.
+   (연합뉴스 · 12/31 18:46)
+4. (물가) 작년 물가상승률 2.7% … 3년 만에 최대폭 상승
+   → 2026년 한국의 소비자물가는 전년 대비 2.7% 상승하며, 이는 3년 만에 가장 큰 폭으로 오르면서 가계의 부담이 커지고 있다.
+   (매일경제 · 12/31 17:08)
+5. (환율) 마지막날 원/달러 환율 1,325.9원…올해 상고하저 '출렁'
+   → 2026년 마지막 거래일 원/달러 환율은 1,325.9원을 기록하였으며, 이는 상반기 1,561.5원에서 하반기에 하락세로 전환된 '상고하저' 흐름을 반영하고 있다.
+   (연합뉴스 · 12/31 16:09)
+
+[흐름·전망]
+• 단기적으로 계속되는 금리 인상과 환율 변동성을 주의 깊게 살펴봐야 할 것이며, 외환시장 안정을 위한 정책 조치가 어떻게 이뤄질지 주목할 필요가 있다.
+• 반도체 산업 호황에도 불구하고 내수 시장의 회복이 더딘 상황에서 정부의 경제 정책이 어떻게 양극화 문제를 해결할 수 있을지 관찰해야 한다.
+• 물가 상승세가 지속될 경우, 소비자 신뢰와 고용시장 회복에 미칠 영향도 분석해야 하며, 정부의 민생안정대책 추진이 중요한 시점이다.
+• 환율이 올해와 유사한 흐름을 보일 것으로 예상되는 가운데, 글로벌 금융 정책 및 국제 정세 변화가 원화에 미칠 영향을 주의 깊게 지켜봐야 한다.
+
+📈 해외주식 PART
+🧭 [TSLA] 테슬라 호재 지속, 성장 기대감 확대
+
+📰 [TSLA] Tesla’s Robotaxi Fleet Passes 20 Million Autonomous Miles. So When Do the Miles Show Up in Revenue?
+   (Yahoo Finance · 01/01 05:26)
+🏷 호재 | 테슬라 로봇택시 2000만 마일 돌파 | 로봇택시 사업 성장 가능성 | 0
+🔗 https://www.tikr.com/blog/teslas-robotaxi-fleet-passes-20-million-autonomous-miles-so-when-do-the-miles-show-up-in-revenue?ref=yahoofinance&tlnk=yf-261231-jhx96934&.tsrc=rss
+→ 테슬라의 로봇택시가 2000만 마일을 초과했지만, 아직 별도의 수익 보고는 없다. 이는 향후 매출에 긍정적인 영향을 미칠 수 있는 지표로 해석될 수 있다.
+
+📰 [TSLA] Musk: Grok Is “Exceeding All Publicly Released Frontier Models” on Some Tests. Grok 5’s Beta Must Prove It
+   (Yahoo Finance · 01/01 05:20)
+🏷 호재 | 머스크, Grok 성과 호평 | 기술력 우수성 강조 | 0
+🔗 https://www.tikr.com/blog/musk-grok-is-exceeding-all-publicly-released-frontier-models-on-some-tests-grok-5s-beta-must-prove-it?ref=yahoofinance&tlnk=yf-261231-cx8ff392&.tsrc=rss
+→ 일론 머스크는 Grok 모델이 테슬라의 엔지니어링 지표에서 기존 모델들을 능가했다고 밝혔습니다. 이는 테슬라의 기술력이 다른 경쟁업체보다 앞서 있음을 시사합니다.
+
+📰 [TSLA] Tesla debuts Optimus V3 in action
+   (Yahoo Finance · 01/01 04:05)
+🏷 호재 | 테슬라, 옵티머스 V3 공개 | 신제품 출시로 기대감 증대 | 0
+🔗 https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html?.tsrc=rss
+→ 테슬라가 세 번째 버전의 옵티머스 휴머노이드 로봇을 처음으로 공개했습니다. 이 발표는 회사가 이전에 계획했던 지연 이후 이루어졌습니다.
+
+🧭 [RDW] RDW, ESA 미션 참여로 우주 서비스 확대
+
+📰 [RDW] Can Redwire's ESA Selection Expand Its In-Orbit Servicing Business?
+   (Yahoo Finance · 12/31 20:33)
+🏷 호재 | RDW, ESA 미션 포함 소식 | 위성 서비스 역할 확대 | 0
+🔗 https://finance.yahoo.com/technology/articles/redwires-esa-selection-expand-orbit-113300041.html?.tsrc=rss
+→ RDW는 ESA의 RISE 미션을 통해 위성 서비스 역할을 확장합니다. 이는 위성 수명 연장을 지원하는 기술을 포함합니다.
+
+📰 [RDW] SpaceX Shoots For The Moon In 2026’s Final Weekly Space Race — SPCX Slips But Beats ECHO, RDW, RKLB, FLY, LUNR And ASTS
+   (Yahoo Finance · 12/31 14:09)
+🏷 중립 | RDW, 경쟁사 대비 성과 양호 | 경쟁사 성과 소식, RDW 영향 미미 | 1
+🔗 https://stocktwits.com/news-articles/markets/equity/spacex-shoots-for-moon-2026-final-weekly-space-race-spcx-slips-beats-echo-rdw-rklb-fly-lunr-asts/cN3GvtdRaX1?.tsrc=rss
+→ 2026년 로켓랩은 26개의 미션을 성공적으로 완료하고 2027년에는 100건 이상의 발사가 예약되어 있는 상황이다. RDW 보유자에게는 상대적인 성과로 긍정적으로 작용할 수 있다.
+
+📰 [RDW] What Does Redwire (RDW) Gain From Its Space Biotech Push?
+   (Simply Wall St · 12/31 10:11)
+🏷 호재 | RDW, 우주 생명공학 추진 효과 | 우주 생명공학 추진 긍정적 | 0
+🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxQSTJpS1A4VkxxcHJLb3dERTVkT0VsTTYxd3RyUDFDcUNEZGlQOGZjVHV4Qk5uZnF1Wlc5LVpCU1BOOUdCRE9TN09IdjJCWGJnTlZ3XzM3N0Z0TG1wVTFtVFowUkh3TW9hSXotRXdTREhwRG1pbC1YcXphXzZUUmhPTjVrS2VKcVhVTzBpbTgxaWVyeUw5VVRiSm96UUZleUdpWENuU1p4WE9YRGtQMHIzWXF2MUFnazBCRGFDNEFkSdIBxAFBVV95cUxPWXhYSWRCUVVvWkc5Ri1FNVNEdHJVSWZOYWNwNkIySlNPak5xNFU0c0F3dEFkS096a2JLQlIxOVBjcnlVWGxnTVZaNVM1a2lyWjZlSTFReWRGZGpuR1FGX0pJS2p4aW03UklTYVFFV0Vnb0pvSndfX25tQnEzYWtuYUdDU3dMc0RJYVI5WEszRi1BUzd5WllzVEF6ay1NOElpaVZDWTZiNTg5dUdBSkg3aEpsSDY1WUR0TndnOVlFRWhadUxX?oc=5
+→ RDW는 우주 생명공학 분야에서의 추진이 긍정적인 효과를 가져올 것으로 예상하고 있습니다. 이로 인해 향후 성장 가능성이 증가할 것으로 보입니다.
+
+🧭 [IREN] 새로운 재료 없이 전반적 불안정한 흐름
+
+📰 [IREN] What to Know About the Texas Grid Dispute Pressuring IREN Stock Heading into 2027
+   (Barchart.com · 01/01 05:04)
+🏷 악재 | 텍사스 전력망 분쟁과 IREN | 전력망 분쟁으로 인한 압박 | 0
+🔗 https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWHZoOFNxX1lmV29fUENTcWloUUE5cEJaSzlHd1o4SGNhRDU4eFFlcWN4SjMwNUM1YWpRZWxGNm0tZ19samp6R01GalMyLVRtTEYtUjliLUs1R2t4TXVDZEdSQkZrSXh5aG1haUNOdm9nMDhMcW9DZllhRHFkTmtJWTJKaHBrUnQ4aXM0SVdHTk82eXZzcUNEWHZNTDlvekFLQUNwZHFGTWFxMzFGRExFT3RUR19UcHdjcE5RT2R1YmNQdmM?oc=5
+→ 텍사스의 전력망 분쟁이 IREN 주식에 압박을 가하고 있는 상황이다. 이 분쟁이 주가에 미치는 영향이 우려된다.
+
+📰 [IREN] IREN's AI Cloud Pivot: Microsoft and Nvidia Contracts in Hand, but a $6 Billion Funding Gap Keeps Investors at Bay
+   (BigGo Finance · 01/01 03:05)
+🏷 중립 | IREN, MS·NV 계약 체결 소식 | 계약 체결과 자금 부족 혼재 | 0
+🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE5uTU5UNzhKdmhWRGJwV1ZWTV9IR3Z0Y1FPVnJGN3dRZzNVYmpndldna2xfMEw3S0wyc2cwc2U5cFpid3ZvWWFBODNNV1F3ZEExU1BUVlRQSzZucVlLTGJudkI1OGhQUUs5UHVjVHB3eUlDRk85MXc?oc=5
+→ IREN은 Microsoft와 Nvidia와의 계약을 체결했으나, 60억 달러의 자금 부족으로 투자자들이 주저하고 있습니다. 이러한 계약 체결은 긍정적이나 자금 조달 문제로 인해 불안 요소가 존재합니다.
+
+📰 [IREN] Why IREN, Nebius and CoreWeave shares are down on Thursday?
+   (TradingView · 01/01 02:59)
+🏷 중립 | IREN 주가 하락 원인 분석 | 주가 원인 분석으로 정보 부족 | 0
+🔗 https://news.google.com/rss/articles/CBMitAFBVV95cUxNdi1GQnNUdm9kdlNiV21XM3RkLUV4c0tqMHg0RWp6NDZ3cWl2WTZVRzJNRGVkVjB3TGFtSkpHMHlrUmgyeTAwRk91XzRjUzlSTUFrOF9IaWJUazZ4bEU5Sm52dFprWXYtTlhHR0N3eFNiUG96MlE3V2trcWpXa2FiUnhIR3Ztc29JN0FUOHZCUFhBd0pCbmJBVWNkaU4ybkVVc0FnVG9MNkkwY2ZqSHE2WnpuelE?oc=5
+→ IREN, Nebius, CoreWeave의 주가가 하락한 이유를 분석하는 기사입니다. 하지만 IREN의 구체적인 악재나 긍정적인 소식은 언급되지 않았습니다.
+
+🧭 [RKLB] 로켓랩, 긍정적 전망에도 불구하고 주가 하락 중
+
+📰 [RKLB] Rocket Lab's Biggest Business Isn't Rockets
+   (Yahoo Finance · 01/01 05:08)
+🏷 중립 | 로켓랩의 주요 사업 분석 | 장기적 관점 강조로 긍정적이나 구체적 사실 부족 | 0
+🔗 https://www.fool.com/investing/2026/12/31/rocket-lab-s-biggest-business-isn-t-rockets/?.tsrc=rss
+→ 로켓랩의 기회에 대한 장기적 관점이 강조되고 있으며, 투자자들에게 긍정적인 시각을 제공합니다. 주식 가치에 대한 신뢰가 필요합니다.
+
+📰 [RKLB] Cathie Wood Holds Rocket Lab in Three ARK Funds. Today It’s Dropping 4% as Space Stocks Retreat, Leaving It Down 26% for 2026
+   (Yahoo Finance · 01/01 04:51)
+🏷 중립 | ARK, RKLB 보유 지속하나 하락 | ARK 보유 지속, 주가는 하락 중 | 0
+🔗 https://247wallst.com/investing/2026/12/31/cathie-wood-holds-rocket-lab-in-three-ark-funds-today-its-dropping-4-as-space-stocks-retreat-leaving-it-down-26-for-2026/?.tsrc=rss
+→ Cathie Wood의 ARK 펀드가 Rocket Lab을 계속 보유하고 있지만, 현재 주가는 하락세에 있습니다. 우주 주식 전반의 침체와 예약된 발사일이 불확실해 RKLB에 대한 신뢰가 시험대에 올랐습니다.
+
+📰 [RKLB] Beyond SpaceX. This Space Stock Is Building a Space Empire of Its Own.
+   (Yahoo Finance · 01/01 01:21)
+🏷 호재 | 로켓랩, 우주 산업 강자로 도약 | 인수로 경쟁력 강화 | 0
+🔗 https://www.fool.com/investing/2026/12/31/beyond-spacex-this-space-stock-is-building-a-space-empire-of-its-own/?.tsrc=rss
+→ 로켓랩의 최근 인수가 빠르게 성장하는 우주 경제에서 중요한 경쟁력을 부여하고 있습니다. 이러한 발전은 RKLB 보유자에게 긍정적인 신호로 작용할 수 있습니다.
+
+🧭 [COHR] Coherent의 계약 체결 소식은 긍정적이나 재고 증가로 수익성 우려 있어
+
+📰 [COHR] Guangzhi Technology signs $601 million InP substrate supply deal with Coherent
+   (Crypto Briefing · 12/31 18:09)
+🏷 호재 | Coherent, 601백만 달러 계약 체결 | 대규모 공급 계약 체결 | 0
+🔗 https://news.google.com/rss/articles/CBMieEFVX3lxTE9OdFk2eFNOVlZPUGV4YXlDdUNIX0NscFdubWY0djJOclZSRTRtb0h4WEtqQ1FkaXEzQXNrS2VEeGNUSGkwQU82ZVo2dmdIb01hMHJ2MVQxZ2oxZEIwa0hmaGhlOWY2ZlliRGFrZWgyNzVkUVJwMGxNQg?oc=5
+→ Guangzhi Technology가 Coherent와 601백만 달러 규모의 InP 기판 공급 계약을 체결했습니다. 이는 COHR 보유자에게 긍정적인 소식으로, 향후 매출 증가가 기대됩니다.
+
+📰 [COHR] CUHK CineLong Generates Coherent 148-Second AV Narratives
+   (AI Weekly · 12/31 16:58)
+🏷 중립 | COHR 보유자에게 중립적인 소식 | COHR에 직접 영향이 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxNZGdkdnNCNlhtM19Cbk40OUhOS3BPZTJxWjYyWEllUlpRcFU0Tl9ndkE4eVNCeWdReXcwNFd6azJ6QlplN2YwbWFpd21UM3F5WmxUWHNmVGNCWVNCWHd5Y0R6ekVGdFhvVWNWUTg4M2lkdWNKZGMtVHlveTRVclBKRHo5LWVTUE5rUDRKaA?oc=5
+→ CUHK CineLong이 148초 AV 내러티브를 생성하는 기술을 발표했습니다. 그러나 이 기술이 COHR의 사업에 직접적인 영향을 미친다는 증거는 없습니다.
+
+📰 [COHR] Can Coherent's $3.34B Inventory Build Fuel Future Revenue Growth?
+   (Yahoo Finance · 12/31 02:41)
+🏷 중립 | COHR, 33.4억 달러 재고 증가 | 향후 수익성 불확실성 존재 | 1
+🔗 https://finance.yahoo.com/markets/stocks/articles/coherents-3-34b-inventory-build-174100713.html?.tsrc=rss
+→ COHR의 33.4억 달러 재고 증가는 광통신 수요 증가를 반영하지만, 생산 확장이 수익성으로 이어질지는 미지수다.
+
+🧭 [AAOI] AAOI 주가 하락 지속, 경영 불확실성 커짐
+
+📰 [AAOI] Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide
+   (Yahoo Finance · 01/01 04:53)
+🏷 악재 | AAOI 주식 수 증가 요청 | 주식 희석 우려 및 주가 하락 | 1
+🔗 https://247wallst.com/investing/2026/12/31/applied-optoelectronics-falls-4-as-it-sets-a-shareholder-vote-to-raise-its-authorized-share-count-extending-a-31-monthly-slide/?.tsrc=rss
+→ Applied Optoelectronics가 주주 투표에서 발행 가능한 주식 수를 늘리기 위한 요청을 했습니다. 이는 회사의 주가에 부정적인 영향을 미치고 있습니다.
+
+📰 [AAOI] Applied Optoelectronics Is Down 30% in a Month. What Will It Take to Get AAOI Stock Back to $42?
+   (Yahoo Finance · 01/01 00:12)
+🏷 악재 | AAOI, 한 달간 30% 하락 | 주가 하락 및 경영 불확실성 | 1
+🔗 https://www.tikr.com/blog/applied-optoelectronics-is-down-28-in-a-month-what-will-it-take-to-get-aaoi-stock-back-to-42?ref=yahoofinance&tlnk=yf-261231-9q6fr5vj&.tsrc=rss
+→ Applied Optoelectronics 주가가 한 달 새 30% 하락하며 52주 최저치를 기록했습니다. 이는 AI 하드웨어 주식의 전반적인 매도와 관련이 있습니다.
+
+📰 [AAOI] Lumentum's Component Business Accelerates: Can It Beat AAOI and FN?
+   (Yahoo Finance · 12/31 23:04)
+🏷 중립 | Lumentum, AAOI에 도전장? | AAOI에 직접 영향 작음 | 2
+🔗 https://finance.yahoo.com/markets/stocks/articles/lumentums-component-business-accelerates-beat-140400526.html?.tsrc=rss
+→ Lumentum의 컴포넌트 사업이 AI 광학 수요로 급성장하고 있습니다. AAOI와 FN은 데이터 센터에서 강력한 성장을 보고하고 있습니다.
+
+
+🪙 코인 PART
+🧭 [BTC-USD] 비트코인 긍정적 전망과 채굴 중단 혼재 중
+
+📰 [BTC-USD] Bitcoin 2026 a year seen through Trend Regimes for CRYPTO:BTCUSD by AIQgenesis
+   (TradingView · 01/01 06:19)
+🏷 호재 | 비트코인 2026년 전망 분석 | 2026년 긍정적 트렌드 예상 | 0
+🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxPVlZEMXlrQlRkVmp6MVZaQTU3N0h5dGUwanViaEJpbkFOa3dDZTJmMERJV1ZNVWxiNFNlNHl2Y1JhOTZkb3YydEtzVTV1UHYzLXJXakRaRm10VDhjZ0h5aVpDTWEtRXVMRW4zbHRhMVV4ZEtxZkt4U2FVRWdFSDNGaVhpOTV3REo1T29CZkZ5RVdvcThOQzdGOHRLWmdDQQ?oc=5
+→ AIQgenesis의 분석에 따르면, 비트코인은 2026년에 긍정적인 트렌드를 보일 것으로 예상됩니다. 이는 BTC-USD 보유자에게 희망적인 신호입니다.
+
+📰 [BTC-USD] Digi Power X Issues Shareholder Letter: 2026 Accomplishments, Financial Position and 2027 Growth Plan
+   (Yahoo Finance · 01/01 06:10)
+🏷 악재 | Digi Power X, 비트코인 채굴 중단 | 비트코인 채굴 중단 발표 | 0
+🔗 https://finance.yahoo.com/technology/ai/articles/digi-power-x-issues-shareholder-211000266.html?.tsrc=rss
+→ Digi Power X가 2026년 비트코인 채굴을 중단하고 AI 인프라로 전환했음을 발표했습니다. 이는 비트코인 생태계에 대한 지원 저하로 볼 수 있습니다.
+
+📰 [BTC-USD] The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared.
+   (Business Insider · 01/01 06:01)
+🏷 중립 | 2026년 S&P 6% 상승 분석 | 비트코인 동향 정보 부족 | 0
+🔗 https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1FpTzV3WVhhRUFEVVBOSndPUXZOVUdQV0lIeTF1WjItWllua3YteXl0QV9xQ3FhNmlIcG85SXVWRkxIeElyZWxPU2J1SU41RUpaSXo0LXdmRDNsX1ZGQXM4dGtXeFdsd0xmMXNnNGNXYmZtT09MNlh0dl9xOXhFNzZORlBDSWtvMW1kU2lRcE5hX0o3Yk1yYlFYMmRDMms?oc=5
+→ 2026년 S&P 500이 6% 상승한 가운데, 비트코인(BTC)과 다른 자산들의 실적도 검토됐다. 비트코인에 대한 직접적인 뉴스는 없지만 시장 분위기가 긍정적이다.
+
+🧭 [ETH-USD] 이더리움 업그레이드로 보유자 위험 증가
+
+📰 [ETH-USD] What Could $10,000 in XRP or Ethereum Be Worth by 2029?
+   (24/7 Wall St. · 01/01 06:27)
+🏷 제외 | 2029년 ETH 가치 전망 | 기술 전망이지만 구체적 사실 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxOZGcxVXFyZEI5SGU0RGE4ZnR6cmt4ZGZsTGFDc2o0c3ZVY0Z6Uy1QX3c5LTVZZ28yX01YTXAxR3k1ZmtaeXp4Q1BZS0JISk5WUlZGdHh1d2NqVVIzb01qTFpWT0ttWXBKTXVMRm93WV9XdTZ3emptSzNUTmtBVE9IaXBCdS1CeVhqak04ZW0yQnZIYzlaMGxDMmVIRUdydkdQcGl4Y3NNZF9UNnItR3VHRQ?oc=5
+→ 2029년까지 이더리움의 가치에 대한 예측이 논의되고 있습니다. 전문가들은 기술 발전과 시장 수요가 ETH의 장기적인 성장에 긍정적인 영향을 미칠 것으로 보입니다.
+
+📰 [ETH-USD] Ethereum Plans to Retire Legacy 0x00 Staking Credentials
+   (Cryptonews.net · 01/01 05:48)
+🏷 중립 | 이더리움, 구버전 스테이킹 자격 폐지 | ETH 보유자에게 직접적 영향 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMiWkFVX3lxTE44al9fanZvdGxMdThRWmhEa2NQU052TkZ0RVFaSXczY01RbU0zbTg0TnhjeWstZktDRk9JdjRXRTlWOVJOczRxQ25jTlVubm5wd0lXRDNMWDFDdw?oc=5
+→ 이더리움이 구버전인 0x00 스테이킹 자격을 폐지할 계획을 발표했습니다. 이에 따라 보유자들은 새로운 인증 체계로 전환해야 합니다.
+
+📰 [ETH-USD] Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk
+   (BigGo Finance · 01/01 04:55)
+🏷 악재 | 2027년 업그레이드로 ETH 위험 | 검증자 블록으로 ETH 위험 증가 | 0
+🔗 https://news.google.com/rss/articles/CBMidkFVX3lxTE15VE9ZWG4wbW96enF4UVBBb3c4ZF9iM1BFTnhfQTlKWkpqRG00djVDRV9FSzF2eG1yRkZUUThOWHVibTlHZ251dzJvazM5bzR4ZzRDY3pNM0FKY2pER0FTV0RtVnUtVjlhN1JfdEttVWp3ZDE2b0E?oc=5
+→ 2027년 Hegotá 업그레이드에서 새로운 0x00 검증자 블록으로 312,232 ETH가 위험에 처하게 됩니다. 이는 ETH-USD 보유자에게 부담이 될 수 있습니다.
+
+🧭 [SOL-USD] 솔라나, 버그 공지에도 악재 지속 중
+
+📰 [SOL-USD] Coinbase Says Solana Deposit Bug Did Not Affect Customer Funds
+   (WEEX · 01/01 04:25)
+🏷 호재 | 코인베이스, 솔라나 버그 발표 | 버그로 인한 자금 손실 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOWV0bWxjNHJkYTZUdk5IVlpfV3h0cFRNOUR2Q1REWTdVZ0o0bFVPNVl5YXdMU3l4eXd6MG9kX2NJOTE2b3hMdEZVX2FMNzNBSWJQWlR3RmkxcGQzNlNVTzZ0LWZCRUFxLU01T3haUUx2OVgwQWMxd0l5Wm1rNDJ1N3VDZU0wd29VSEZBZEhocE1UYXpMZHBhamptSW9sZkNqSFp3M1NDdkszdk1qdVV3ck9pbU1jXzVkbE54NDE2cUtyQQ?oc=5
+→ 코인베이스는 솔라나 입금 버그가 고객 자금에 영향을 미치지 않았다고 발표했다. 이는 SOL-USD 보유자에게 긍정적인 소식으로 작용할 수 있다.
+
+📰 [SOL-USD] 21Shares’ Solana Staking ETF Faces Staking Delays As Liquidation Approaches - TalkMarkets
+   (Howl.Link · 01/01 04:25)
+🏷 악재 | 솔라나 스테이킹 ETF 지연 소식 | 스테이킹 지연 및 청산 위기 | 0
+🔗 https://news.google.com/rss/articles/CBMiO0FVX3lxTE54QTcyZy0zYldXMDdHLTBoNk5iZ0VCYzJ5UnRzemMxVVdaYnF1Q3RLZTZUNGR3bzNmMnU0?oc=5
+→ 21Shares의 솔라나 스테이킹 ETF가 청산 위기에 처하면서 스테이킹 지연 문제가 발생했습니다. 이 소식은 SOL-USD 보유자에게 부정적인 영향을 미칠 수 있습니다.
+
+📰 [SOL-USD] Solana Closes Its Worst Quarter Since 2022 as Network Fees Fall 68%
+   (PrimeXBT · 01/01 04:03)
+🏷 악재 | 솔라나, 2022년 이후 최악 분기 | 수익성 감소로 가치 하락 가능 | 0
+🔗 https://news.google.com/rss/articles/CBMilwFBVV95cUxNMWRuc0JwZHZVb2RrV2wxZGhaS2JHMVd1VG9pcVlFeDhvNngtTlNZYlVDdUt0ZDRuUUFZdTJlNEJPc2hKOHl3LUgzREhpR0lMcHlJcWdHMWFrTlExVWxvMnlUOF9tYjFjcmZMYUxRTTNRcmVwWlBmYXpuQ2JPaWgtbHprblJhcENaR1B0bUtYUXdxZ3VuLVJR?oc=5
+→ 솔라나가 네트워크 수수료 감소로 2022년 이후 최악의 분기를 마감했습니다. 이로 인해 SOL-USD 보유자들에게는 우려가 커질 수 있습니다.
+
+🧭 [BMNR] 이더리움 상승에 힘입어 BMNR 긍정 전망
+
+📰 [BMNR] Reaching $34 For Bitmine Immersion Technologies (NASDAQ: BMNR) Requires Ether To Surpass Its Previous Peak
+   (www.foreignpolicyjournal.com · 01/01 06:19)
+🏷 중립 | BMNR, 이더리움 상승 필요 | BMNR 주가에 이더리움 영향 | 0
+🔗 https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdXUzcjQ5NnplM016UmJXNGNoNTZRTEQ2TXBvRUhfOTNqaGVXeVhPY1hLazdZVFdaWW55TjRpRU1hU1dPM0ZsOEwxSzRLSEZaY1g2MlpGWUxjRGVYeUtYVmpUSGZaOVVxZnhQUERxeE1qVTk4ZjBfcHBYTU5GWC1hUkNxVzJiXzZha3B5cFpETm5FOWFpZnVOYkxwMU9ybks3dDlULXlLMnl5YldYR2pTZTgxU204U2R3M01kWURWdmF6cUlOZmRwX2ZpRWlLNWFfVGc1aHlsb0s4Y1JMNk41dEJrc3Mydw?oc=5
+→ BMNR 주가가 34달러에 도달하기 위해서는 이더리움의 이전 최고가를 넘어서야 한다는 분석이 나왔다. 이는 BMNR 보유자에게 이더리움의 동향이 중요함을 시사한다.
+
+📰 [BMNR] BMNR Stock Rises as Ether Tops $1,600: What BitMine’s 6.1 Million ETH Means
+   (FinanceFeeds · 01/01 04:05)
+🏷 호재 | BMNR 주가 상승 소식 | 이더리움 가격 상승으로 유리 | 0
+🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxNeDUyb253UUlzdU0wYS0xc1RLS05lR1NsNnNzUG1jYnFObUFkdExYM0JYYnVVTGJjNF9VTDN5cWxiZ19fWjFmTEtLUXdPT3FYVVBrVkZ2WnpvM1RMM0s2Y0IzdTEwUld0djRfN1BPOGpmemFjX2hjSEVaZDFxSEJWeWdtUG1vdC15al9VX0g1WEg3SE1FSWJELXVBVlNKUQ?oc=5
+→ 비트마인(BMNR)의 주가가 이더리움(Ether) 가격이 1,600달러를 넘어서며 상승했습니다. 비트마인은 610만 ETH를 보유하고 있어 이더리움의 상승이 긍정적인 영향을 미치고 있습니다.
+
+📰 [BMNR] Bitmine Immersion: I'm Still Bullish In The Long Run (Earnings Preview) (NYSE:BMNR)
+   (Seeking Alpha · 12/31 22:15)
+🏷 호재 | BMNR 장기 긍정 전망 발표 | 긍정적인 장기 전망 발표 | 0
+🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxNMzFKNWFyQWw4Vm9BWlFpc21HMVA3d3NiSDBmaE9JZzVacU5hYzVEQ3pPWW1weUpsbFdybGZEcU5EaVhfNzczY08zTFd6TlVNVkVvTVRQa3EydGJTRFc1RHlDc0Flai1oUFQxSml4b05faVdUZHoyekt1M0J4aHp4bXFjUHdpZ1RVNnBRY1dxNHpfR1RMUThaOEpIbjBxZlZaT2RNLW9vT3lMS05R?oc=5
+→ BMNR에 대한 장기적인 긍정적인 전망이 발표되었습니다. 이는 보유자에게 긍정적인 신호로 해석될 수 있습니다.
+
+
+🌐 코인시장 PART
+
+[오늘 한눈에]
+오늘 비트코인은 $50,000을 회복하며 기술적 반등을 보이고 있으며, 특히 안정적인 가격 추세를 유지하기 위한 주요 관전 포인트가 마련되고 있다.
+
+[핵심 뉴스]
+1. (시세) 비트코인 $50,000 회복
+   → 비트코인이 $50,000의 가격을 회복하며 새로운 기술적 동향을 보이고 있다. 이는 시장의 낙관적인 투자 심리를 반영하고 있다.
+   (Bloomberg · 01/01 01:56)
+2. (규제) 가상 자산 법안, 발행 및 투자 자문 법 테두리로
+   → 가상 자산이 법적인 틀 안으로 들어오며 발행과 장외 거래, 투자 자문에 대한 규제가 강화될 전망이다.
+   (Chosunbiz · 01/01 06:04)
+3. (정책) 재무부, 안정코인 발행 제한
+   → 재무부는 질 좋은 안정코인 발행업체의 전환 발행에 대해 200%의 한도를 설정했다.
+   (Forkast News · 12/31 21:30)
+4. (규제) NY 안정코인 규정, GENIUS 법안과 일치
+   → 뉴욕의 안정코인 규정이 GENIUS 법안과 일치하여 12개월의 전환 기간을 제공하고 있다.
+   (FinanceFeeds · 12/31 20:30)
+5. (정책) 안정코인 새로운 규정 발표
+   → 새로운 규정이 발표되며 안정코인의 작동 방식에 대한 중요한 변화가 예고되고 있다.
+   (Yahoo Finance · 01/01 00:24)
+
+[흐름·전망]
+• 비트코인이 $50,000을 유지할 수 있을지에 대한 논의가 활발해질 것으로 보인다.
+• 새로 발표된 규제가 안정코인 시장에 미칠 영향을 주의 깊게 살펴봐야 한다.
+• 투자자들은 규제 변화에 따른 시장 반응에 주목해야 할 것이다.
+• 향후 안정코인 관련 법안의 시행이 시장에 미치는 주요 시사점을 점검할 필요가 있다.
+
+📊 공포탐욕지수
+  - CNN 기준: 41 (Fear)
+  - 크립토 기준: 19 (Extreme Fear)
+
+
+🏘️ 부동산 PART
+
+[오늘의 부동산 한눈에]
+오늘 부동산 시장은 서울 아파트값의 하락 전망이 엇갈리는 가운데, 공급 증가와 전월세 시장 안정 대책이 발표되어 전체적인 분위기는 조정 국면에 진입한 모습이다.
+
+[핵심 뉴스]
+1. (매매) 서울 아파트값 하락 전망 엇갈려
+   → 5대 금융지주 회장들은 올해 서울 아파트값 전망에 대해 하락과 보합, 상승 등으로 엇갈린 반응을 보였으며, 서울 아파트는 최대 1% 하락할 것으로 예상하고 있다.
+   (연합뉴스 · 01/01 06:01)
+2. (전세) 서울시, 전월세 안정 대책 발표
+   → 서울시는 내년 전월세 안정 대책으로 정비사업 이주 수요에 대한 관리와 청년·신혼부부를 위한 1.2만 가구의 공공주택 공급 계획을 발표했다.
+   (매일경제 · 12/31 20:13)
+3. (매매) 수도권 매수 열기 둔화
+   → 수도권의 매수 열기가 둔화되고 있으며, 서울 아파트값이 5주 연속 하락하고 있는 가운데, 강남을 중심으로 하락세가 이어지고 있다.
+   (매일경제 · 12/31 17:09)
+4. (공급) 서울 주택 공급 증가세
+   → 서울의 지난해 주택 인허가는 36% 증가했으나, 준공 물량은 22% 줄어들어 전월세 시장의 공급 잠재력이 제한되는 상황이다.
+   (매일경제 · 12/31 16:53)
+
+[흐름·전망]
+• 단기적으로 서울 아파트값의 하락 지속 가능성과 이에 따른 매수 심리 변화를 주의 깊게 살펴보아야 한다.
+• 전월세 안정 대책의 효과가 시장에 미치는 영향을 면밀히 관찰하며, 청년 및 신혼부부를 위한 주택공급 확대가 주효할지 여부도 중요한 관전 포인트이다.
+• 수도권 매수 열기 둔화의 원인으로 작용하는 금리 인상 및 증시 변동성 확대가 향후 부동산 시장에 미칠 영향을 살펴야 할 필요가 있다.
+• 전국적으로 미분양 주택 증가와 지방 주택 공급 감소가 시장에 미치는 중장기적인 영향도 주목해야 한다.
+
+💬 트럼프 PART
+
+[오늘 한눈에]
+트럼프는 리 젤딘을 유엔 대사직에 임명하며, 그의 역할이 미국의 평화와 안정에 기여할 것이라고 강조했다. 또한 자신에 대한 허위 보도를 반박하며, 미국이 전세계에서 승리를 거두고 있다고 주장했다.
+
+[주요 발언]
+1. (인사) 트럼프는 리 젤딘을 EPA 관리자 외에 유엔 대사직에도 임명한다고 발표하며 그의 능력을 높이 평가했다.
+   (Truth Social · 01/01 06:05)
+2. (사법) 트럼프는 자신이 전쟁 포르노를 받았다는 주장을 허위로 반박하며, 이런 이야기가 정치적 사안으로 변질되었다고 주장했다.
+   (Truth Social · 01/01 04:19)
+3. (기타) 트럼프는 미국이 전례 없는 방식으로 승리를 거두고 있다고 강조하며 자부심을 표했다.
+   (Truth Social · 01/01 04:19)
+
+[흐름·전망]
+• 트럼프의 유엔 대사 임명 발표는 앞으로의 외교 정책에 있어 미국의 입장이 더욱 강화될 가능성을 시사한다.
+• 트럼프가 반박한 허위 보도는 향후 정치적 논란을 일으킬 수 있으며, 그의 지지층과 비판층 간의 갈등이 심화될 수 있다.
+
+※ 트럼프 본인의 소셜미디어 발언으로, 사실 여부는 별도 확인이 필요합니다.
