@@ -255,7 +255,8 @@ _EASY_RULE = (
     "- easy는 경제를 처음 접하는 사람에게 기사의 핵심이 무슨 뜻인지 "
     "어려운 용어를 풀어 일상어 한 문장(50자 이내)으로 설명하라. "
     "요약을 반복하거나 근거 없는 영향·전망·투자 조언을 덧붙이지 마라. "
-    "사실과 예상을 구분하고 근거가 부족하면 빈 문자열로 둬라.\n"
+    "선정한 기사마다 작성하고, 근거가 제목뿐이면 제목에서 확인되는 사실만 쉽게 풀어라. "
+    "사실과 예상을 구분하라. 접두어 없이 설명 문장만 출력하라.\n"
 )
 
 
@@ -412,7 +413,8 @@ def refine_with_bodies(picks: list[dict[str, Any]], client: Any, *, role: str, s
         # 본문을 확보한 항목만 덮어쓴다(나머지는 1단계 요약 유지)
         if 0 <= i < len(picks) and s and picks[i].get("_body"):
             picks[i]["summary"] = s
-            picks[i]["easy"] = _easy_line(it)
+            if easy := _easy_line(it):
+                picks[i]["easy"] = easy
     for p in picks:
         p.pop("_body", None)
 
@@ -444,7 +446,7 @@ def render_section(header: str, today: str, picks: list[dict[str, Any]],
             if p["summary"]:
                 lines.append(f"   → {p['summary']}")
             if p.get("easy"):
-                lines.append(f"   쉽게 말해: {p['easy']}")
+                lines.append(f"   즉: {p['easy']}")
             meta = " · ".join(x for x in (p["publisher"], p["when"]) if x)
             if meta:
                 lines.append(f"   ({meta})")

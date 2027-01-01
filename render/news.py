@@ -177,7 +177,7 @@ def _render_part(pid, icon, name, lines, hero=False, quotes=None, prev_sets=None
             desc = f'<p>{_e(it["desc"])}</p>' if it["desc"] else ""
             cls = "news hero" if is_hero else "news"
             if it.get("easy"):
-                desc += f'<p class="easy"><strong>쉽게 말해</strong> {_e(it["easy"])}</p>'
+                desc += f'<p class="easy"><strong>즉</strong> {_e(it["easy"])}</p>'
             if pid in ("eco", "cm", "re") and watch:
                 desc += related_stocks(it, watch)
             h.append(f'<div class="{cls}"><div class="news-meta">{key}{new}{badge}{src}'

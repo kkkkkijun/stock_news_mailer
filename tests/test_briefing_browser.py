@@ -62,6 +62,7 @@ def test_briefing_browser(tmp_path, monkeypatch):
                 page.get_by_role("button", name=tab, exact=True).click()
                 line = page.locator(".panel.on .easy:visible").first
                 assert "금리가 <그대로>예요." in line.inner_text()
+                assert line.locator("strong").inner_text() == "즉"
                 assert page.locator(".panel.on .easy").count() == (2 if tab == "뉴스" else 1)
             page.locator("#re .related summary").click()
             page.locator("#re [data-stock=TSLA]").click()
