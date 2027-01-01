@@ -15,9 +15,10 @@ from render.files import (_load_earnings, _load_econ_events, _load_fundamentals,
                           _load_backtest, _load_reports, _load_score_history, _load_screen, _load_universe,
                           _load_us_holidays, _slug)
 from render.home import render_home
+from render.insights import calendar_range, calendar_status, weekly
 from render.growth import _render_growth, write_growth_fragments
 from render.news import _render_part
-from render.parse import _fear_greed, _mood_color, _prev_item_tokensets, _split_sections
+from render.parse import _fear_greed, _mood_color, _parse_part, _prev_item_tokensets, _split_sections
 from render.rwamap import _render_rwa
 
 HEAD = """<meta charset="utf-8">
@@ -596,7 +597,7 @@ a:hover{opacity:.72;}
 .ern-none{font-size:12px;color:var(--faint);padding:10px 2px;}
 .page{width:100%;max-width:820px;background:var(--page);color:var(--ink);
  border:1px solid var(--border);border-radius:18px;
- box-shadow:0 12px 44px var(--shadow);overflow:hidden;}
+ box-shadow:0 12px 44px var(--shadow);overflow:clip;}
 .hd{padding:30px 40px;background:var(--header);color:#fff;
  padding-top:calc(30px + env(safe-area-inset-top,0px));}
 .hd-top{display:flex;justify-content:space-between;align-items:center;gap:10px;}
@@ -776,6 +777,116 @@ a:hover{opacity:.72;}
   .nav::-webkit-scrollbar{display:none;}
   .nav a,.nav button{flex:1 0 auto;white-space:nowrap;font-size:12px;padding:8px 9px;}
 }
+/* 본문 중심의 읽기 화면 */
+:root{--faint:#556579;--accent:#275fc0;--rule:#d5dee9}
+:root[data-theme="dark"]{--rule:#354153;--accent:#91baff}
+::selection{background:var(--hover);color:var(--ink)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hd :focus-visible{outline-color:#b3d4ff}
+.page{max-width:1000px;min-width:0}
+.wrap{padding-block:20px}
+.nav{overflow-x:auto;scrollbar-width:thin;scrollbar-color:var(--muted-2) var(--nav-track)}
+.nav button,.sub-tab,.sub-pill .sub-tab,.hm-more,.cal-nv,.imp-chip,.hd-links>*{min-height:44px}
+.hd-links>*{display:inline-flex;align-items:center}
+.hd .hd-target{color:#b2bfd3}
+.hd-links #theme{position:static;box-shadow:none;width:44px;height:44px;justify-content:center;font-size:18px;background:rgba(255,255,255,.12);border:none}
+.hd{padding-block:18px}
+.hd h1{margin-top:8px}
+.nav button{font-size:15px;flex:1 0 auto;white-space:nowrap}
+.navwrap{border-bottom:1px solid var(--border);padding-block:8px}
+.nav-t:focus-visible,.qtab:focus-visible{outline-offset:-4px}
+.nav-t.on:focus-visible{outline-color:var(--page)}
+.part{scroll-margin-top:86px}
+.hm [hidden]{display:none}
+.hm-h b,.part-head h2{font-size:19px;letter-spacing:-.02em}
+.hm-h span,.hm-ev-d,.hm-ev-x,.hm-i span,.hm-my-t span,.fresh,.news .src{font-size:13px}
+.hm-i b,.hm-my-t b,.hm-ev b,.hm-more,.hm-sm-k,.ev-body .ev-n,.sub-tab,.note{font-size:15px}
+.hm-sm-p,.summary p,.news p,.outlook-item,.nb-body p{font-size:16px;line-height:1.72;word-break:keep-all;overflow-wrap:anywhere}
+.hm-sm{grid-template-columns:90px 1fr;padding:13px 0;align-items:baseline}
+.hm-my-t span{white-space:normal;line-height:1.55}
+.hm-card{padding:18px 22px}
+.hm-ev{grid-template-columns:115px 1fr}
+.hm-ev b,.ev-body,.news,.hm-sm-p,.hm-my-t,.weekly{overflow-wrap:anywhere;min-width:0}
+.hm-ix{grid-template-columns:repeat(auto-fit,minmax(89px,1fr))}
+.hm-i{border:0;border-radius:0;background:transparent;padding-inline:2px}
+.hm-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+#eco,#re,#cm,#trump{max-width:820px;margin-inline:auto}
+.summary{margin-bottom:0;padding:18px 20px}
+.summary-label{font-size:14px;letter-spacing:0}
+.news-list{gap:0;margin-top:12px}
+.news,.news.hero{border:0;border-radius:0;box-shadow:none;padding:26px 0;background:none}
+.news+.news{border-top:1px solid var(--rule)}
+.news-meta{flex-wrap:wrap;row-gap:5px}
+.news h3,.news.hero h3{font-size:clamp(19px,2.2vw,22px);line-height:1.44;letter-spacing:-.022em;text-wrap:balance;word-break:keep-all;margin:0 0 9px}
+.news p{max-width:75ch;color:var(--ink-2)}
+.news p.easy{margin-top:12px;color:var(--ink);background:var(--chip);padding:12px 16px;border-radius:10px}
+.easy strong{color:var(--chip-ink);margin-right:.5em}
+.related,.meaning{font-size:15px;color:var(--muted);line-height:1.65}
+.related summary,.meaning summary,.weekly summary{cursor:pointer;min-height:44px;padding-block:10px;font-weight:700;color:var(--chip-ink)}
+.related summary:hover,.meaning summary:hover,.weekly summary:hover{text-decoration:underline;text-underline-offset:4px}
+.related button{background:none;min-height:44px;padding:0 10px;border:0;font:inherit;font-weight:700;color:var(--chip-ink);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.weekly{padding:10px 22px;background:var(--chip);border-radius:14px}
+.weekly summary{font-size:18px}
+.weekly small{font-size:13px;font-weight:500;margin-left:14px}
+.weekly b{display:block;font-size:16px;margin-top:8px;color:var(--ink);line-height:1.6}
+.weekly p,.weekly li,.notice,.updates p{font-size:16px;line-height:1.65;color:var(--ink-2);margin:6px 0}
+.weekly h3{font-size:17px;margin:22px 0 10px}
+.weekly ol{padding:0;margin:0 0 12px}
+.weekly li{display:flex;gap:16px;padding-top:9px;border-top:1px solid var(--rule)}
+.weekly time{flex:0 0 46px;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600;color:var(--chip-ink)}
+.updates,.notice{padding:10px 16px;background:var(--chip);border-radius:12px}
+.updates{margin:18px 40px 0}
+.cal-nv{width:44px}
+.ev-t,.ev-pre,.ev-res{font-size:14px}
+.ev{align-items:baseline}
+.ev-t{min-width:75px}
+.imp-chip{font-size:14px;min-width:44px;opacity:1;color:var(--muted)}
+.imp-chip.on{background:var(--chip);border-color:var(--chip-ink)}
+.sched-tz2{font-size:12px;line-height:1.6}
+.cal-dn{font-size:13px}
+.cal-c:focus-visible{outline-offset:-3px}
+.cal-bar,.cal-dets{scroll-margin-top:86px}
+@media(max-width:800px){
+ .wrap{padding:0}
+ .hm-two{grid-template-columns:minmax(0,1fr)}
+ .page{border:0;border-radius:0}
+ .hd-top{flex-wrap:wrap}
+ .hd-links{flex-wrap:wrap;max-width:100%}
+ .hd-links>*{display:inline-flex;align-items:center}
+ .hm-card,.weekly{padding:14px}
+ .hm-sm{display:flex;flex-direction:column;gap:4px}
+ .hm-ix{grid-template-columns:repeat(3,minmax(0,1fr));overflow-x:auto}
+ .gauges{gap:8px;padding-top:10px}
+ .gauge{min-width:0;padding:10px}
+ .gauge-row{flex-wrap:wrap;gap:4px}
+ .gauge-num{font-size:18px}
+ .gauge-mood{padding:2px 5px}
+ .hd-slogan{font-size:13px}
+ .hd-pct,.hd-uptxt{font-size:12px}
+ .hd-sub{gap:6px}
+ .hd-bar{width:118px}
+ .dowb{margin-right:0;padding:3px 5px}
+ .hd-links .hd-archive,.auth-slot{padding-inline:9px}
+ .hd-top{gap:8px}
+ .hd{padding-top:calc(15px + env(safe-area-inset-top,0px))}
+ .hm-i{flex-basis:85px}
+ .hm-i b{font-size:13px}
+ .weekly small{display:block;margin:6px 0 0}
+ .updates{margin:14px 16px 0}
+ .news-meta .src{white-space:normal;overflow-wrap:anywhere}
+ .news,.news.hero{padding-block:20px}
+ .navwrap{padding-inline:10px;display:flex;gap:6px;align-items:center}
+ .navwrap .nav{flex:1;min-width:0}
+ .navwrap #top{display:none;position:static;box-shadow:none;width:44px;height:44px}
+ .navwrap #top.show{display:block}
+ .nav button{padding-inline:12px}
+ .nav::-webkit-scrollbar{display:block;height:4px}
+ .nav::-webkit-scrollbar-thumb{background:var(--muted-2)}
+ .ev{flex-wrap:wrap;gap:6px}
+ .ev .ev-body{flex-basis:100%;order:5}
+ .ev-t{min-width:0}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
 """
 
 
@@ -809,6 +920,8 @@ _TOP_JS = """<script>
 (function(){
   var t=document.getElementById('top');
   if(!t)return;
+  var nav=document.querySelector('.navwrap');
+  if(nav) nav.appendChild(t);
   function s(){ t.classList.toggle('show', window.pageYOffset>200); }
   window.addEventListener('scroll',s,{passive:true}); s();
   t.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
@@ -819,6 +932,8 @@ _TOP_JS = """<script>
 _THEME_JS = """<script>
 (function(){
   var b=document.getElementById('theme'); if(!b)return;
+  var links=document.querySelector('.hd-links');
+  if(links) links.appendChild(b);
   function ic(){ b.textContent =
     document.documentElement.getAttribute('data-theme')==='dark' ? '☀️' : '🌙'; }
   ic();
@@ -864,11 +979,19 @@ def _shell(title, inner, extra_head="", script="", rail="", asset_prefix=""):
 
 _TAB_JS = """<script>
 document.querySelectorAll('.nav-t').forEach(function(b){
+  b.setAttribute('aria-pressed',String(b.classList.contains('on')));
+  b.setAttribute('aria-controls',b.dataset.p);
   b.addEventListener('click', function(){
-    document.querySelectorAll('.nav-t').forEach(function(x){x.classList.remove('on');});
+    document.querySelectorAll('.nav-t').forEach(function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false');});
+    b.setAttribute('aria-pressed','true');
+    var bar=b.parentElement;
+    if(bar.scrollWidth>bar.clientWidth) bar.scrollLeft+=b.getBoundingClientRect().left-bar.getBoundingClientRect().left-(bar.clientWidth-b.offsetWidth)/2;
+    var wasSticky=bar.closest('.navwrap').getBoundingClientRect().top<=1;
     document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on');});
     b.classList.add('on');
-    document.getElementById(b.getAttribute('data-p')).classList.add('on');
+    var panel=document.getElementById(b.getAttribute('data-p'));
+    panel.classList.add('on');
+    if(wasSticky) window.scrollBy(0,panel.getBoundingClientRect().top-bar.parentElement.offsetHeight);
   });
 });
 document.querySelectorAll('.sub-tab').forEach(function(b){
@@ -888,6 +1011,19 @@ function nbCenter(){ document.querySelectorAll('.quotes.qtabs').forEach(function
   var s=c.querySelector('.qtab.sel'); if(s && c.scrollWidth>c.clientWidth && c.offsetParent)
     c.scrollLeft=s.offsetLeft-(c.clientWidth-s.offsetWidth)/2; }); }
 document.addEventListener('click', function(ev){
+  var link=ev.target.closest('[data-stock]');
+  if(link){
+    var stock=document.getElementById('os');
+    if(!stock) return;
+    var panel=stock.closest('.panel'), sub=panel.querySelector('[data-sub="os"]');
+    document.querySelector('.nav-t[data-p="'+panel.id+'"]').click();
+    if(sub) sub.click();
+    stock.querySelectorAll('.qtab').forEach(function(btn){
+      if(btn.dataset.t===link.dataset.stock){btn.click();btn.focus({preventScroll:true});}
+    });
+    stock.scrollIntoView({block:'start'});
+    return;
+  }
   var q=ev.target.closest('.qtab');
   if(q){ var part=q.closest('.part'), t=q.getAttribute('data-t');
     part.querySelectorAll('.qtab').forEach(function(x){ var on=x===q; x.classList.toggle('sel',on); x.setAttribute('aria-selected',on?'true':'false'); });
@@ -975,6 +1111,8 @@ def _render_gauges(sections: list[tuple[str, list[str]]]) -> str:
 def _render_parts(sections: list[tuple[str, list[str]]], qmap: dict[str, Any],
                    prev_sets: dict[str, set[str]] | None) -> dict[str, str]:
     """본문에 실제로 존재하는 파트만 렌더링해 {part_id: html} 딕셔너리로 반환."""
+    stocks = next((ls for title, ls in sections if "해외주식 PART" in title), [])
+    watch = list(dict.fromkeys(item["label"] for item in _parse_part(stocks)[1] if item["kind"] == "ticker"))
     rendered = {}
     for pid, icon, name, key in PARTS:
         lines = next((ls for t, ls in sections if key in t), None)
@@ -982,7 +1120,7 @@ def _render_parts(sections: list[tuple[str, list[str]]], qmap: dict[str, Any],
             rendered[pid] = _render_part(pid, icon, name, lines,
                                          hero=(pid in HERO_PARTS),
                                          quotes=qmap.get(pid),
-                                         prev_sets=prev_sets,
+                                         prev_sets=prev_sets, watch=watch,
                                          group_by_ticker=(pid in {"os", "coin"}))
     return rendered
 
@@ -1046,10 +1184,23 @@ def _render_extra_panels(now: datetime, schedule: bool,
     _now_live = clock.now()
     months = _load_econ_events(_now_live) if schedule else []
     sched_html = ""
-    if months:
+    if schedule:
+        ym = _now_live.strftime("%Y-%m")
+        missing = not any(key == ym for key, _, _ in months)
+        if missing:
+            months = sorted([*months, [ym, f"{_now_live.year}년 {_now_live.month}월", []]])
         earns = _load_earnings(_now_live)
         sched_html = _render_calendar(months, earns, _load_reports(), _now_live,
                                       _load_us_holidays())
+        if missing:
+            sched_html = (f'<p class="sched-src">{ym}에 표시할 경제지표가 없습니다.</p>'
+                          + sched_html)
+        coverage = calendar_range()
+        if coverage:
+            sched_html += f'<p class="sched-tz2">{_e(coverage)}</p>'
+        issue = calendar_status(_now_live)
+        if issue:
+            sched_html = f'<p class="notice">{_e(issue)}</p>' + sched_html
         res_html, fresh = _render_earn_results(earns, _now_live)
         nb = '<span class="ev-new">NEW</span>' if fresh else ''
         navs.append('<button class="nav-t" data-p="tpS">일정</button>')
@@ -1114,11 +1265,19 @@ def render_html(body: str, now: datetime | None = None, links: str = "",
             tab_of["sched"] = "tpS"
         _now_live = clock.now()
         home = render_home(sections, qmap, _now_live, _load_econ_events(_now_live),
-                           _load_earnings(_now_live), tab_of)
+                           _load_earnings(_now_live), tab_of, weekly(now, sections))
+        warnings = [calendar_status(_now_live)]
+        for title, lines in sections:
+            for line in lines:
+                if line.startswith("※") and ("실패" in line or "불러오지" in line or "요약 없이" in line):
+                    warnings.append(f"{title.split(' PART')[0]} · {line[1:].strip()}")
+        if any(warnings):
+            home = '<div class="updates" role="status">' + "".join(
+                f'<p>{_e(msg)}</p>' for msg in warnings if msg) + '</div>' + home
         navs.insert(0, '<button class="nav-t on" data-p="tpHome">홈</button>')
         panels.insert(0, f'<div class="panel on" id="tpHome">{home}</div>')
 
-    nav_html = (f'<div class="navwrap"><nav class="nav">{"".join(navs)}</nav></div>'
+    nav_html = (f'<div class="navwrap"><nav class="nav" aria-label="브리핑 메뉴">{"".join(navs)}</nav></div>'
                 if navs else "")
 
     scripts = (assets.tag("tab.js", asset_prefix)

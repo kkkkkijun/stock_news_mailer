@@ -97,10 +97,14 @@ def fetch_news_articles(ticker: str) -> list[dict]:
         f"&hl=en-US&gl=US&ceid=US:en"
     )
 
+    failures = 0
     for src_url, src_name in ((yahoo_url, "Yahoo Finance"), (google_url, "Google News")):
         try:
             feed = feedparser.parse(src_url)
+            if getattr(feed, "status", 200) >= 400 or (getattr(feed, "bozo", False) and not feed.entries):
+                raise ValueError("invalid feed")
         except Exception:
+            failures += 1
             continue
         for entry in feed.entries:
             title = _clean(entry.get("title", ""))
@@ -120,6 +124,9 @@ def fetch_news_articles(ticker: str) -> list[dict]:
                     "related_ticker": ticker,
                 }
             )
+
+    if failures and not articles:
+        raise ConnectionError("news sources unavailable")
 
     # --- 기사 아닌 페이지 제외(시세·차트·옵션 가격표) ---
     articles = [a for a in articles if not _is_quote_page(a["title"])]

@@ -1,10 +1,18 @@
 
 document.querySelectorAll('.nav-t').forEach(function(b){
+  b.setAttribute('aria-pressed',String(b.classList.contains('on')));
+  b.setAttribute('aria-controls',b.dataset.p);
   b.addEventListener('click', function(){
-    document.querySelectorAll('.nav-t').forEach(function(x){x.classList.remove('on');});
+    document.querySelectorAll('.nav-t').forEach(function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false');});
+    b.setAttribute('aria-pressed','true');
+    var bar=b.parentElement;
+    if(bar.scrollWidth>bar.clientWidth) bar.scrollLeft+=b.getBoundingClientRect().left-bar.getBoundingClientRect().left-(bar.clientWidth-b.offsetWidth)/2;
+    var wasSticky=bar.closest('.navwrap').getBoundingClientRect().top<=1;
     document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on');});
     b.classList.add('on');
-    document.getElementById(b.getAttribute('data-p')).classList.add('on');
+    var panel=document.getElementById(b.getAttribute('data-p'));
+    panel.classList.add('on');
+    if(wasSticky) window.scrollBy(0,panel.getBoundingClientRect().top-bar.parentElement.offsetHeight);
   });
 });
 document.querySelectorAll('.sub-tab').forEach(function(b){
@@ -24,6 +32,19 @@ function nbCenter(){ document.querySelectorAll('.quotes.qtabs').forEach(function
   var s=c.querySelector('.qtab.sel'); if(s && c.scrollWidth>c.clientWidth && c.offsetParent)
     c.scrollLeft=s.offsetLeft-(c.clientWidth-s.offsetWidth)/2; }); }
 document.addEventListener('click', function(ev){
+  var link=ev.target.closest('[data-stock]');
+  if(link){
+    var stock=document.getElementById('os');
+    if(!stock) return;
+    var panel=stock.closest('.panel'), sub=panel.querySelector('[data-sub="os"]');
+    document.querySelector('.nav-t[data-p="'+panel.id+'"]').click();
+    if(sub) sub.click();
+    stock.querySelectorAll('.qtab').forEach(function(btn){
+      if(btn.dataset.t===link.dataset.stock){btn.click();btn.focus({preventScroll:true});}
+    });
+    stock.scrollIntoView({block:'start'});
+    return;
+  }
   var q=ev.target.closest('.qtab');
   if(q){ var part=q.closest('.part'), t=q.getAttribute('data-t');
     part.querySelectorAll('.qtab').forEach(function(x){ var on=x===q; x.classList.toggle('sel',on); x.setAttribute('aria-selected',on?'true':'false'); });

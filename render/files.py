@@ -170,17 +170,28 @@ def _load_score_history():
     return _load_json_quiet(config.SCORE_HISTORY_FILE, {})
 
 
+def _calendar_cache():
+    raw = _load_json_quiet(os.path.join(config.DATA_DIR, "econ_calendar.json"), {})
+    return raw if isinstance(raw, dict) else {}
+
+
+def _calendar_csv():
+    if os.path.isdir(config.ECON_DIR):
+        return sorted(fn for fn in os.listdir(config.ECON_DIR) if fn.endswith(".csv"))
+    return []
+
+
 def _load_us_holidays():
     """경제지표 CSV의 미국 공휴일 행(Impact=NONE, USD) → {미국 날짜: 영문 이름}.
 
     서머타임 전환처럼 공휴일이 아닌 NONE 행은 제외. 날짜는 미국 기준이라 UTC 날짜를 쓴다
     (FXStreet는 미국 공휴일을 05:00 UTC로 기록 → KST로 바꾸면 같은 날이지만 의미상 미국 날짜)."""
     out: dict[date, str] = {}
-    if not os.path.isdir(config.ECON_DIR):
-        return out
-    for fn in sorted(os.listdir(config.ECON_DIR)):
-        if not fn.endswith(".csv"):
-            continue
+    cache = _calendar_cache()
+    for event in cache.get("events", {}).values():
+        if event["cur"] == "USD" and event["impact"] == "NONE" and "Daylight" not in event["name"]:
+            out[date.fromisoformat(event["dt"][:10])] = event["name"]
+    for fn in _calendar_csv():
         try:
             with open(os.path.join(config.ECON_DIR, fn), encoding="utf-8-sig") as f:
                 for row in csv.DictReader(f):
@@ -195,20 +206,19 @@ def _load_us_holidays():
                                               "%m/%d/%Y %H:%M:%S").date()
                     except ValueError:
                         continue
-                    out[d] = name
+                    if d.isoformat() not in cache.get("covered", []):
+                        out[d] = name
         except OSError:
             log.warning("failed to read econ csv: %s", fn, exc_info=True)
     return out
 
 
 def _load_econ_events(now):
-    """data/econ/*.csv 병합 → MEDIUM/HIGH만, UTC→KST, 'now 이후' 임박순."""
-    if not os.path.isdir(config.ECON_DIR):
-        return []
+    """FXStreet 자동 수집 구간 우선, 나머지는 기존 CSV를 사용한다."""
+    cache = _calendar_cache()
+    covered = set(cache.get("covered", []))
     rows = {}
-    for fn in os.listdir(config.ECON_DIR):
-        if not fn.endswith(".csv"):
-            continue
+    for fn in _calendar_csv():
         try:
             with open(os.path.join(config.ECON_DIR, fn), encoding="utf-8-sig") as f:
                 for row in csv.DictReader(f):
@@ -224,12 +234,17 @@ def _load_econ_events(now):
                                               "%m/%d/%Y %H:%M:%S")).astimezone(KST)
                     except ValueError:
                         continue
+                    if dt.astimezone(pytz.utc).date().isoformat() in covered:
+                        continue
                     key = row.get("Id") or (row.get("Start", "") + row.get("Name", ""))
                     rows[key] = {"dt": dt, "name": (row.get("Name") or "").strip(),
                                  "impact": imp, "cur": ccy}
         except OSError:
             log.warning("failed to read econ csv: %s", fn, exc_info=True)
             continue
+    for key, ev in cache.get("events", {}).items():
+        if ev["impact"] in ("HIGH", "MEDIUM", "LOW") and ev["cur"] in config._ECON_CCY:
+            rows[key] = {**ev, "dt": datetime.fromisoformat(ev["dt"]).astimezone(KST)}
     # B 로직: 이번 달=오늘 이후만 · 미래 달=전체 · 지난 달=제외
     #   + 높음(HIGH) 지표는 지난 7일치(결과 있는 것)를 남겨 '발표 결과'를 보여준다.
     try:

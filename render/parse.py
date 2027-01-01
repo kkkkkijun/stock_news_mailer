@@ -114,6 +114,8 @@ def _parse_part(lines):
         if cur is not None:
             if s.startswith("→"):
                 cur["desc"] = s.lstrip("→").strip()
+            elif s.startswith("쉽게 말해:"):
+                cur["easy"] = s.partition(":")[2].strip()
             elif s.startswith("(") and s.endswith(")"):
                 cur["src"] = s[1:-1].strip()
     return summary, items, blocks, note

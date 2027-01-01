@@ -6,6 +6,7 @@ import re
 
 from render.common import _e, _spark_svg, _text_on, _ticker_color
 from render.config import _TICKER_KO
+from render.insights import related_stocks
 from render.parse import _is_new, _parse_part
 
 
@@ -135,7 +136,7 @@ def _render_ticker_tabs(pid, quotes, items):
 
 
 def _render_part(pid, icon, name, lines, hero=False, quotes=None, prev_sets=None,
-                 group_by_ticker=False):
+                 group_by_ticker=False, watch=()):
     summary, items, blocks, note = _parse_part(lines)
     h = [f'<section class="part" id="{pid}">',
          f'<div class="part-head"><span class="part-icon">{icon}</span>'
@@ -175,6 +176,10 @@ def _render_part(pid, icon, name, lines, hero=False, quotes=None, prev_sets=None
             src = f'<span class="src">{_e(it["src"])}</span>' if it["src"] else ""
             desc = f'<p>{_e(it["desc"])}</p>' if it["desc"] else ""
             cls = "news hero" if is_hero else "news"
+            if it.get("easy"):
+                desc += f'<p class="easy"><strong>쉽게 말해</strong> {_e(it["easy"])}</p>'
+            if pid in ("eco", "cm", "re") and watch:
+                desc += related_stocks(it, watch)
             h.append(f'<div class="{cls}"><div class="news-meta">{key}{new}{badge}{src}'
                      f'</div><h3>{_e(it["title"])}</h3>{desc}</div>')
         h.append("</div>")
@@ -189,5 +194,7 @@ def _render_part(pid, icon, name, lines, hero=False, quotes=None, prev_sets=None
         h.append("</div></div>")
     if note:
         h.append(f'<div class="note">{_e(note)}</div>')
+    elif not (summary or items or blocks):
+        h.append('<p class="notice">이번 회차에 표시할 뉴스가 없습니다.</p>')
     h.append("</section>")
     return "".join(h)

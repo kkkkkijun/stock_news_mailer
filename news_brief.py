@@ -134,8 +134,21 @@ def news_window() -> str:
 # =========================================================
 # 수집
 # =========================================================
+def _rss(url, failures):
+    try:
+        feed = feedparser.parse(url)
+        if getattr(feed, "status", 200) >= 400 or (feed.bozo and not feed.entries):
+            raise ValueError("unavailable feed")
+        return feed.entries
+    except Exception:
+        log.warning("RSS 수집 실패: %s", url, exc_info=True)
+        if failures is not None:
+            failures.append(url)
+        return []
+
+
 def fetch_google_pool(queries: Sequence[tuple[str, str, str, str]],
-                      pool_per_query: int = 30) -> list[dict[str, Any]]:
+                      pool_per_query: int = 30, failures=None) -> list[dict[str, Any]]:
     """구글 뉴스 RSS 다중 쿼리 → 기사 풀(리드 없음). 포털 재게시 출처는 제외.
 
     queries: (query, hl, gl, ceid) 튜플 목록. query 안의 'when:1d' 는 실행 시각에
@@ -147,12 +160,7 @@ def fetch_google_pool(queries: Sequence[tuple[str, str, str, str]],
         q = q.replace("when:1d", f"when:{window}")
         url = (f"https://news.google.com/rss/search?q={quote(q)}"
                f"&hl={hl}&gl={gl}&ceid={ceid}")
-        try:
-            feed = feedparser.parse(url)
-        except Exception as e:
-            log.warning(f"구글 뉴스 RSS 파싱 실패({url}): {e}")
-            continue
-        for e in feed.entries[:pool_per_query]:
+        for e in _rss(url, failures)[:pool_per_query]:
             title = clean(e.get("title", ""))
             if not title:
                 continue
@@ -169,16 +177,11 @@ def fetch_google_pool(queries: Sequence[tuple[str, str, str, str]],
 
 
 def fetch_publisher_pool(feeds: Sequence[tuple[str, str]], keywords: Sequence[str],
-                         max_age_days: int = 2, lead_chars: int = 220) -> list[dict[str, Any]]:
+                         max_age_days: int = 2, lead_chars: int = 220, failures=None) -> list[dict[str, Any]]:
     """언론사 RSS에서 주제 키워드에 맞는 최근 기사 + '리드 문단'을 수집."""
     out, now = [], time.time()
     for name, url in feeds:
-        try:
-            f = feedparser.parse(url)
-        except Exception as e:
-            log.warning(f"언론사 RSS 파싱 실패({name} {url}): {e}")
-            continue
-        for e in f.entries:
+        for e in _rss(url, failures):
             title = clean(e.get("title", ""))
             if not title:
                 continue
@@ -248,6 +251,19 @@ def dedupe_picks(picks: list[dict[str, Any]], head_overlap: float = 0.6,
 # =========================================================
 # 분석(LLM) · 렌더링
 # =========================================================
+_EASY_RULE = (
+    "- easy는 경제를 처음 접하는 사람에게 기사의 핵심이 무슨 뜻인지 "
+    "어려운 용어를 풀어 일상어 한 문장(50자 이내)으로 설명하라. "
+    "요약을 반복하거나 근거 없는 영향·전망·투자 조언을 덧붙이지 마라. "
+    "사실과 예상을 구분하고 근거가 부족하면 빈 문자열로 둬라.\n"
+)
+
+
+def _easy_line(item):
+    value = item.get("easy")
+    return " ".join(value.split()) if isinstance(value, str) else ""
+
+
 def analyze(pool: list[dict[str, Any]], client: Any, *, role: str, theme_options: str, top_n: int,
             scope: str = "", today_hint: str = "오늘 상황 요약 2~3문장(무슨 일/전반 분위기)",
             pick_criteria: str = "중요한 순으로") -> tuple[str, list[dict[str, Any]], list[str]]:
@@ -269,8 +285,9 @@ def analyze(pool: list[dict[str, Any]], client: Any, *, role: str, theme_options
         f"{scope}브리핑을 작성해라. 반드시 아래 JSON 형식으로만 출력:\n"
         f'{{"today":"{today_hint}",'
         '"picks":[{"index":정수,"theme":"분류","headline":"간결한 한국어 제목",'
-        '"summary":"1~2문장 요약"}],'
+        '"summary":"1~2문장 요약","easy":"쉬운 설명"}],'
         '"outlook":["단기 흐름·관전 포인트 문장","..."]}\n'
+        f"{_EASY_RULE}"
         "- theme 은 다음 중 정확히 하나만 고르라(여러 개 나열·구분자 표기 금지): "
         f"{theme_options}\n"
         f"- picks 는 {pick_criteria} {top_n + 3}건까지 제시하라"
@@ -287,7 +304,7 @@ def analyze(pool: list[dict[str, Any]], client: Any, *, role: str, theme_options
     resp = client.chat.completions.create(
         model=SUMMARY_MODEL,
         messages=[{"role": "user", "content": prompt}],
-        max_tokens=1400,
+        max_tokens=2400,
         response_format={"type": "json_object"},
     )
     data = json.loads(resp.choices[0].message.content)
@@ -302,6 +319,7 @@ def analyze(pool: list[dict[str, Any]], client: Any, *, role: str, theme_options
             # 모델이 "금리|정책" 처럼 여러 개를 넣는 경우가 있어 첫 항목만 사용
             "theme": re.split(r"[|,/·]", (p.get("theme") or ""))[0].strip(),
             "headline": (p.get("headline") or "").strip(),
+            "easy": _easy_line(p),
             "summary": (p.get("summary") or "").strip(),
             "publisher": src.get("publisher", ""),
             "when": when_str(src.get("ts", 0)),
@@ -368,8 +386,9 @@ def refine_with_bodies(picks: list[dict[str, Any]], client: Any, *, role: str, s
         "본문에 실제로 있는 사실만 사용해 요약과 전망을 다시 작성하라. "
         f"{scope}관점으로 작성하고, 반드시 아래 JSON 형식으로만 출력:\n"
         f'{{"today":"{today_hint}",'
-        '"items":[{"i":정수,"summary":"1~2문장 요약"}],'
+        '"items":[{"i":정수,"summary":"1~2문장 요약","easy":"쉬운 설명"}],'
         '"outlook":["단기 흐름·관전 포인트 문장","..."]}\n'
+        f"{_EASY_RULE}"
         "- summary 는 본문의 구체적 수치·주체·시점을 살려 1~2문장으로 작성.\n"
         "- i 는 위 대괄호 번호를 그대로 사용하고, 제시된 기사마다 하나씩 작성.\n"
         "- outlook 은 3~4개, 단정적 예측·투자권유가 아니라 '관전 포인트/시사점'으로 서술.\n"
@@ -379,7 +398,7 @@ def refine_with_bodies(picks: list[dict[str, Any]], client: Any, *, role: str, s
     resp = client.chat.completions.create(
         model=SUMMARY_MODEL,
         messages=[{"role": "user", "content": prompt}],
-        max_tokens=1400,
+        max_tokens=2400,
         response_format={"type": "json_object"},
     )
     data = json.loads(resp.choices[0].message.content)
@@ -393,6 +412,7 @@ def refine_with_bodies(picks: list[dict[str, Any]], client: Any, *, role: str, s
         # 본문을 확보한 항목만 덮어쓴다(나머지는 1단계 요약 유지)
         if 0 <= i < len(picks) and s and picks[i].get("_body"):
             picks[i]["summary"] = s
+            picks[i]["easy"] = _easy_line(it)
     for p in picks:
         p.pop("_body", None)
 
@@ -423,6 +443,8 @@ def render_section(header: str, today: str, picks: list[dict[str, Any]],
             lines.append(f"{i}. {tag}{p['headline']}")
             if p["summary"]:
                 lines.append(f"   → {p['summary']}")
+            if p.get("easy"):
+                lines.append(f"   쉽게 말해: {p['easy']}")
             meta = " · ".join(x for x in (p["publisher"], p["when"]) if x)
             if meta:
                 lines.append(f"   ({meta})")
@@ -450,26 +472,32 @@ def build_briefing(*, header: str, queries: Sequence[tuple[str, str, str, str]],
     """주제별 브리핑 섹션 문자열 반환. 실패해도 빈 값은 반환하지 않는다."""
     if client is None:
         client = get_openai_client()
+    failures = []
     try:
         pool = merge_pool(
             fetch_publisher_pool(feeds, keywords,
                                  max_age_days=feed_max_age_days,
-                                 lead_chars=lead_chars)
-            + fetch_google_pool(queries, pool_per_query=pool_per_query)
+                                 lead_chars=lead_chars, failures=failures)
+            + fetch_google_pool(queries, pool_per_query=pool_per_query, failures=failures)
         )
-    except Exception as e:  # noqa
-        return f"{header}\n(뉴스 수집 실패: {e})"
+    except Exception:
+        log.exception("뉴스 수집 실패")
+        return f"{header}\n※ 뉴스를 불러오지 못했습니다. 다음 브리핑에서 다시 확인해 주세요."
     if not pool:
-        return f"{header}\n{empty_msg}"
+        message = "뉴스 수집에 실패해 기사를 확인할 수 없습니다." if failures else empty_msg
+        return f"{header}\n※ {message}"
+    warning = "\n※ 일부 뉴스 출처를 불러오지 못해 확인된 기사만 표시합니다." if failures else ""
     if client is None:
-        return _fallback_headlines(pool, header, top_n)
+        return _fallback_headlines(pool, header, top_n, "※ AI 요약 없이 제목만 표시합니다.") + warning
     try:
         today, picks, outlook = analyze(
             pool, client, role=role, theme_options=theme_options, top_n=top_n,
             scope=scope, today_hint=today_hint, pick_criteria=pick_criteria)
-    except Exception as e:  # noqa
-        return _fallback_headlines(pool, header, top_n,
-                                   note=f"(요약 생성 실패: {e})")
+        if not picks:
+            raise ValueError("no picks")
+    except Exception:
+        log.exception("요약 실패")
+        return _fallback_headlines(pool, header, top_n, "※ 요약 생성에 실패해 제목만 표시합니다.") + warning
 
     # [2단계] 선정 기사의 원문 본문을 근거로 요약·전망 보강.
     # 본문 수집/재작성이 실패해도 1단계 결과를 그대로 사용한다.
@@ -482,4 +510,4 @@ def build_briefing(*, header: str, queries: Sequence[tuple[str, str, str, str]],
         except Exception as e:  # noqa
             log.warning(f"[2단계] 원문 본문 보강 실패(1단계 결과 유지): {e}")
 
-    return render_section(header, today, picks, outlook, today_label)
+    return render_section(header, today, picks, outlook, today_label) + warning

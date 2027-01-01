@@ -45,7 +45,11 @@ def fetch_and_summarize_news(ticker: str, client: Any = None) -> list[str]:
       🏷 판정 | 한글 헤드라인 | 근거 | 같은 내용 다른 출처 수   (판정 실패 시 생략 → 예전 형식과 같음)
       🔗 원문 URL
       → 요약"""
-    articles = fetch_news_articles(ticker)
+    try:
+        articles = fetch_news_articles(ticker)
+    except ConnectionError:
+        log.warning("종목 뉴스 수집 실패 %s", ticker)
+        return [f"📰 [{ticker}] 뉴스 수집 실패\n※ {ticker} 뉴스를 불러오지 못했습니다.\n"]
     if not articles:
         return [f"📰 [{ticker}] 수집된 뉴스가 없습니다.\n"]
     name = TICKER_NAMES.get(ticker, "")
@@ -184,8 +188,9 @@ def _section_economy(client: Any = None) -> str:
     try:
         from topic_briefing import build_economy_section
         return build_economy_section(client=client) + "\n\n"
-    except Exception as e:
-        return f"💹 경제 PART\n(생성 실패: {e})\n\n"
+    except Exception:
+        log.exception("브리핑 생성 실패")
+        return "💹 경제 PART\n※ 브리핑 생성에 실패했습니다.\n\n"
 
 
 def _section_crypto_market(client: Any = None) -> str:
@@ -193,8 +198,9 @@ def _section_crypto_market(client: Any = None) -> str:
     try:
         from topic_briefing import build_crypto_market_section
         return "\n\n" + build_crypto_market_section(client=client)
-    except Exception as e:
-        return f"\n\n🌐 코인시장 PART\n(생성 실패: {e})"
+    except Exception:
+        log.exception("브리핑 생성 실패")
+        return "\n\n🌐 코인시장 PART\n※ 브리핑 생성에 실패했습니다."
 
 
 def _section_realestate(client: Any = None) -> str:
@@ -204,8 +210,9 @@ def _section_realestate(client: Any = None) -> str:
     try:
         from realestate_briefing import build_realestate_section
         return "\n\n" + build_realestate_section(client=client)
-    except Exception as e:
-        return f"\n\n🏘️ 부동산 PART\n(생성 실패: {e})"
+    except Exception:
+        log.exception("브리핑 생성 실패")
+        return "\n\n🏘️ 부동산 PART\n※ 브리핑 생성에 실패했습니다."
 
 
 def _section_trump(client: Any = None) -> str:
@@ -213,8 +220,9 @@ def _section_trump(client: Any = None) -> str:
     try:
         from trump_briefing import build_trump_section
         return "\n\n" + build_trump_section(client=client)
-    except Exception as e:
-        return f"\n\n💬 트럼프 PART\n(생성 실패: {e})"
+    except Exception:
+        log.exception("브리핑 생성 실패")
+        return "\n\n💬 트럼프 PART\n※ 브리핑 생성에 실패했습니다."
 
 
 def _build_growth_universe() -> None:
@@ -231,7 +239,22 @@ def _build_growth_universe() -> None:
 def build_body(client: Any = None) -> str:
     now = datetime.now(KST)
     body = f"[오늘의 뉴스 요약] {now.strftime('%Y-%m-%d %H:%M KST')}\n\n"
-    body += _section_economy(client)
+    economy = _section_economy(client)
+    body += economy
+    if client is not None:
+        try:
+            from render.insights import week_prompt
+            from settings import SUMMARY_MODEL
+            prompt = week_prompt(now, economy)
+            if prompt:
+                response = client.chat.completions.create(
+                    model=SUMMARY_MODEL, messages=[{"role": "user", "content": prompt}],
+                    max_tokens=350, timeout=25)
+                line = " ".join((response.choices[0].message.content or "").split())
+                if line:
+                    body += f"주간 흐름: {line}\n\n"
+        except Exception:
+            log.exception("주간 요약 실패, 저장된 날짜별 요약으로 대체")
     body += _section_ticker_news("📈 해외주식 PART\n", stock_tickers, client) + "\n\n"
     body += _section_ticker_news("🪙 코인 PART\n", crypto_tickers, client)
     body += _section_crypto_market(client)

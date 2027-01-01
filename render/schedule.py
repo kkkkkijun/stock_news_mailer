@@ -226,8 +226,48 @@ def _impact_gauge(imp):
             + "".join(f'<i style="background:{c}"></i>' for c in seg) + "</span>")
 
 
+# 이름의 구체적인 부분을 먼저 검사한다. 같은 약칭이라도 임금과 일자리 수는 구분한다.
+_GUIDE = (
+    ("Gross Domestic Product Price", "국내에서 생산한 상품과 서비스의 가격이 얼마나 변했는지 보여줘요."),
+    ("Gross Domestic", "한 나라에서 생산한 상품과 서비스의 가치를 합쳐 경제가 얼마나 커졌는지 봐요."),
+    ("Personal Consumption Expenditures - Price", "사람들이 실제로 구매하는 상품과 서비스의 가격 변화를 봐요. 미국 연준이 참고하는 물가 지표예요."),
+    ("Consumer Price", "가계가 자주 사는 상품과 서비스의 가격이 얼마나 변했는지 보여줘요."),
+    ("Tokyo CPI", "도쿄의 생활 물가가 얼마나 변했는지 보여줘요."),
+    ("Producer Price", "생산자가 물건이나 서비스를 팔 때 받는 가격의 변화를 보여줘요."),
+    ("Average Hourly", "일하는 사람이 한 시간에 받는 임금의 변화예요."),
+    ("Nonfarm Payrolls", "미국에서 농업 등을 제외한 일자리가 얼마나 늘거나 줄었는지 보여줘요."),
+    ("ADP Employment", "미국 민간 기업의 급여 자료로 추정한 일자리 변화예요."),
+    ("Unemployment Rate", "일할 의사가 있는 경제활동인구 중 일자리를 구하지 못한 사람의 비율이에요."),
+    ("Jobless Claims", "실업급여를 신청한 사람 수로 고용 상황을 살펴봐요."),
+    ("JOLTS", "기업이 사람을 얼마나 구하고 있고 직원이 얼마나 자주 옮기는지 살펴봐요."),
+    ("Retail Sales", "소매점에서 물건이 얼마나 팔렸는지 보여줘요. 가격 변화도 판매액에 영향을 줘요."),
+    ("PMI", "기업 구매 담당자에게 경기를 물어봐요. 보통 50을 넘으면 전월보다 활동이 늘었다는 뜻이에요."),
+    ("Michigan Consumer Sentiment", "미국 소비자가 지금과 앞으로의 경제 상황을 어떻게 느끼는지 보여줘요."),
+    ("Interest Rate Decision", "중앙은행이 대출과 예금 이자에 영향을 주는 기준금리를 정해요."),
+    ("FOMC Minutes", "미국 중앙은행이 금리를 결정할 때 어떤 의견이 오갔는지 공개해요."),
+    ("BoJ", "일본 중앙은행이 금리와 경기를 어떻게 보는지 확인할 수 있어요."),
+    ("FOMC", "미국 중앙은행이 물가와 고용, 앞으로의 금리 방향을 어떻게 보는지 확인해요."),
+    ("Fed Monetary", "미국 중앙은행의 금리 결정 이유와 경제 전망을 설명해요."),
+)
+
+
+def _indicator_help(name):
+    meaning = next((text for key, text in _GUIDE if key in name), "")
+    if not meaning:
+        return ""
+    if "ex Food" in name or name.startswith("Core Personal"):
+        meaning += " 변동이 큰 식품과 에너지는 제외해요."
+    if "(YoY)" in name:
+        meaning += " 지난해 같은 기간과 비교해요."
+    elif "(MoM)" in name:
+        meaning += " 지난달과 비교해요."
+    return f'<details class="meaning"><summary>어떤 지표인가요?</summary>{meaning}</details>'
+
+
 def _econ_row(e):
-    t = e["dt"].strftime("%I:%M %p").lstrip("0")
+    t = e["dt"].strftime("%H:%M")
+    if e.get("tentative"):
+        t = "시간 미정"
     name = _ECON_KO.get(e["name"], e["name"])
     cc = _CUR_CC.get(e["cur"])
     # 국기는 사이트 자체(docs/flags/)에서 같은 출처로 로드(외부 의존 0).
@@ -264,7 +304,7 @@ def _econ_row(e):
         cls += " past"
     return (f'<div class="ev{cls}" data-imp="{e["impact"]}"><span class="ev-t">{t}</span>'
             f'{flag}<div class="ev-body"><span class="ev-n">{_e(name)}{badge}</span>'
-            f'{extra}</div>{_impact_gauge(e["impact"])}</div>')
+            f'{extra}{_indicator_help(e["name"])}</div>{_impact_gauge(e["impact"])}</div>')
 
 
 # 캘린더 칸에 넣을 높음 지표 '계열 약칭'. 전월比/전년比·근원 등 변형은 한 계열로 묶는다.
@@ -307,9 +347,9 @@ document.querySelectorAll('.cal').forEach(function(cal){
     return (t.getMonth()+1)+'월 '+t.getDate()+'일 ('+WD[t.getDay()]+')'; }
   function pick(d){
     sel=d;
-    cal.querySelectorAll('.cal-c.sel').forEach(function(x){ x.classList.remove('sel'); });
+    cal.querySelectorAll('.cal-c.sel').forEach(function(x){ x.classList.remove('sel'); x.setAttribute('aria-pressed','false'); });
     var c=cal.querySelector('.cal-c[data-d="'+d+'"]');
-    if(c) c.classList.add('sel');
+    if(c){ c.classList.add('sel'); c.setAttribute('aria-pressed','true'); }
     var shown=false;
     dets.forEach(function(x){
       var on=x.getAttribute('data-d')===d;
@@ -342,11 +382,15 @@ document.querySelectorAll('.cal').forEach(function(cal){
   navs.forEach(function(b){ b.addEventListener('click', function(){
     show(idx+parseInt(b.getAttribute('data-dir'),10)); }); });
   cal.querySelectorAll('.cal-c[data-d]').forEach(function(c){
+    c.setAttribute('aria-pressed','false');
+    c.setAttribute('aria-label',label(c.dataset.d)+' '+c.textContent.slice(String(+c.dataset.d.slice(-2)).length));
     c.addEventListener('click', function(){ pick(c.getAttribute('data-d')); });
   });
   cal.querySelectorAll('.imp-chip[data-k]').forEach(function(ch){
+    ch.setAttribute('aria-pressed','false');
     ch.addEventListener('click', function(){
       ch.classList.toggle('on');
+      ch.setAttribute('aria-pressed',String(ch.classList.contains('on')));
       cal.classList.toggle('s-'+ch.getAttribute('data-k'), ch.classList.contains('on'));
       mark(); if(sel) pick(sel);
     });

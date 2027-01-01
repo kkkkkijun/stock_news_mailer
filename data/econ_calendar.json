@@ -1,0 +1,3654 @@
+{
+"checked": "2027-01-01T15:06:34.901955+00:00",
+"failed": [],
+"covered": [
+"2026-12-23",
+"2026-12-24",
+"2026-12-25",
+"2026-12-26",
+"2026-12-27",
+"2026-12-28",
+"2026-12-29",
+"2026-12-30",
+"2026-12-31",
+"2027-01-01",
+"2027-01-02",
+"2027-01-03",
+"2027-01-04",
+"2027-01-05",
+"2027-01-06",
+"2027-01-07",
+"2027-01-08",
+"2027-01-09",
+"2027-01-10",
+"2027-01-11",
+"2027-01-12",
+"2027-01-13",
+"2027-01-14",
+"2027-01-15",
+"2027-01-16",
+"2027-01-17",
+"2027-01-18",
+"2027-01-19",
+"2027-01-20",
+"2027-01-21",
+"2027-01-22",
+"2027-01-23",
+"2027-01-24",
+"2027-01-25",
+"2027-01-26",
+"2027-01-27",
+"2027-01-28",
+"2027-01-29",
+"2027-01-30",
+"2027-01-31",
+"2027-02-01",
+"2027-02-02",
+"2027-02-03",
+"2027-02-04",
+"2027-02-05",
+"2027-02-06",
+"2027-02-07",
+"2027-02-08",
+"2027-02-09",
+"2027-02-10",
+"2027-02-11",
+"2027-02-12",
+"2027-02-13",
+"2027-02-14"
+],
+"success": "2027-01-01T15:06:34.901955+00:00",
+"events": {
+"8d6be8ff-ddc3-42e9-966c-de29d94a0a08": {
+"dt": "2026-12-23T12:00:00+00:00",
+"name": "MBA Mortgage Applications",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"9d4f728e-3549-4cc4-9c64-a3abe7dcf231": {
+"dt": "2026-12-23T13:30:00+00:00",
+"name": "Continuing Jobless Claims",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"bd94bae2-28e0-4140-8fc9-19bee4ac9692": {
+"dt": "2026-12-23T13:30:00+00:00",
+"name": "Core Personal Consumption Expenditures - Price Index (MoM)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"8333849d-bc3a-4ad4-ba4f-53ce6a3ba79c": {
+"dt": "2026-12-23T13:30:00+00:00",
+"name": "Core Personal Consumption Expenditures - Price Index (YoY)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"c3bc9b8a-4219-458f-86c8-97d354b79904": {
+"dt": "2026-12-23T13:30:00+00:00",
+"name": "Core Personal Consumption Expenditures (QoQ)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"d535e2ae-4931-4332-8ff1-6b51025fc98d": {
+"dt": "2026-12-23T13:30:00+00:00",
+"name": "Durable Goods Orders",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"bce888bc-c6d4-45c8-8333-52d4674613e7": {
+"dt": "2026-12-23T13:30:00+00:00",
+"name": "Durable Goods Orders ex Defense",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"9786df41-2ce7-4775-86bf-bba1577eeed4": {
+"dt": "2026-12-23T13:30:00+00:00",
+"name": "Durable Goods Orders ex Transportation",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"a35881ea-8f95-4f27-99d1-fd78893eeb66": {
+"dt": "2026-12-23T13:30:00+00:00",
+"name": "Gross Domestic Product Annualized",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"0016bbcc-9425-4899-a1be-efe70ea4ea15": {
+"dt": "2026-12-23T13:30:00+00:00",
+"name": "Gross Domestic Product Price Index",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"c4bcf9ed-5d44-499d-9d65-df4cc6d7857d": {
+"dt": "2026-12-23T13:30:00+00:00",
+"name": "Initial Jobless Claims",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"ab5b3a5b-c5b6-4bf5-8dfd-d610d9d81fb9": {
+"dt": "2026-12-23T13:30:00+00:00",
+"name": "Initial Jobless Claims 4-week average",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"91152470-fd35-419c-b663-4415c9548ef4": {
+"dt": "2026-12-23T13:30:00+00:00",
+"name": "Nondefense Capital Goods Orders ex Aircraft",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"aae3d45c-d716-42f0-8c67-463b2b45625a": {
+"dt": "2026-12-23T13:30:00+00:00",
+"name": "Personal Consumption Expenditures - Price Index (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"c6b0b6ab-4bc5-486c-8d1d-244c220d7aca": {
+"dt": "2026-12-23T13:30:00+00:00",
+"name": "Personal Consumption Expenditures - Price Index (YoY)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"89ad942e-db7b-4982-a8d8-7ca656665e22": {
+"dt": "2026-12-23T13:30:00+00:00",
+"name": "Personal Consumption Expenditures Prices (QoQ)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"04962c5f-cd9c-495b-8c2c-aca2f1afa8e4": {
+"dt": "2026-12-23T13:30:00+00:00",
+"name": "Personal Income (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"0ab24b97-55ed-45ff-92c4-d47e3a925b60": {
+"dt": "2026-12-23T13:30:00+00:00",
+"name": "Personal Spending",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"5c0d46a7-ee7f-4ba1-8995-7f04f92b8ef1": {
+"dt": "2026-12-23T15:00:00+00:00",
+"name": "New Home Sales (MoM)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"eedbe494-c11f-478f-ba23-71b839182400": {
+"dt": "2026-12-23T15:00:00+00:00",
+"name": "New Home Sales Change (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"d38ffc7f-4385-43cd-9c52-86141a22f5af": {
+"dt": "2026-12-23T15:30:00+00:00",
+"name": "EIA Crude Oil Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"cb4eae3a-6dfc-41f4-98b2-42bb28e2f663": {
+"dt": "2026-12-23T15:30:00+00:00",
+"name": "EIA Distillate Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"f4a707b7-c87c-4b0a-b112-b21329dd2b05": {
+"dt": "2026-12-23T15:30:00+00:00",
+"name": "EIA Gasoline Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"4eb0e847-d939-4fb5-95e6-d8e4f5147566": {
+"dt": "2026-12-23T15:30:00+00:00",
+"name": "EIA Heating Oil Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"0cce440a-270e-44b4-8dd3-772e5cfa2d7d": {
+"dt": "2026-12-23T15:30:00+00:00",
+"name": "EIA Natural Gas Storage Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"cba09b8d-9c27-4cea-9c92-18fab5057394": {
+"dt": "2026-12-23T18:00:00+00:00",
+"name": "20-Year Bond Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"e848f502-e72a-4c19-829b-5c8388026f00": {
+"dt": "2026-12-23T18:00:00+00:00",
+"name": "5-year TIPS Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"d1e546be-0734-45f0-b9cb-e11a2bedc79c": {
+"dt": "2026-12-23T18:00:00+00:00",
+"name": "Baker Hughes US Oil Rig Count",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"b53bd8d3-5d87-4f90-9775-2ea0b71fa387": {
+"dt": "2026-12-23T21:00:00+00:00",
+"name": "Consumer Sentiment Index",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"ec52750d-878b-403b-9c23-575d7f07b77c": {
+"dt": "2026-12-23T23:50:00+00:00",
+"name": "Corporate Service Price Index (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"9d93b22a-d793-4e55-9c1f-05b84a686972": {
+"dt": "2026-12-23T23:50:00+00:00",
+"name": "Foreign Bond Investment",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"fa3adea9-d5aa-4f22-b158-2f296f8a76a1": {
+"dt": "2026-12-23T23:50:00+00:00",
+"name": "Foreign Investment in Japan Stocks",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"f78e4046-819e-4add-9fd6-c2561aaaff16": {
+"dt": "2026-12-24T03:30:00+00:00",
+"name": "BoJ Governor Ueda speech",
+"impact": "HIGH",
+"cur": "JPY",
+"tentative": false
+},
+"8cadaf39-18ea-450f-814a-a5190637d054": {
+"dt": "2026-12-24T05:00:00+00:00",
+"name": "Coincident Index",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"365d0dc0-318f-47a0-a5a2-74b3e98cec9c": {
+"dt": "2026-12-24T05:00:00+00:00",
+"name": "Leading Economic Index",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"fe3a0d9c-b1cf-4932-98f6-c75acf920903": {
+"dt": "2026-12-24T15:00:00+00:00",
+"name": "Christmas Day ",
+"impact": "NONE",
+"cur": "KRW",
+"tentative": false
+},
+"68296ca4-2eea-4505-ba99-f1021b927247": {
+"dt": "2026-12-24T16:30:00+00:00",
+"name": "4-Week Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"e7bd1158-4dac-4d16-bb65-dcc2ce902794": {
+"dt": "2026-12-24T23:30:00+00:00",
+"name": "Jobs / Applicants Ratio",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"f841777e-c6d7-4363-82fe-fe47222c5773": {
+"dt": "2026-12-24T23:30:00+00:00",
+"name": "Tokyo Consumer Price Index (YoY)",
+"impact": "HIGH",
+"cur": "JPY",
+"tentative": false
+},
+"bcc0c66a-9096-4ce6-af63-09339aa3b722": {
+"dt": "2026-12-24T23:30:00+00:00",
+"name": "Tokyo CPI ex Food, Energy (YoY)",
+"impact": "HIGH",
+"cur": "JPY",
+"tentative": false
+},
+"312b5837-57d5-43bb-9310-57674cdb025c": {
+"dt": "2026-12-24T23:30:00+00:00",
+"name": "Tokyo CPI ex Fresh Food (YoY)",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"3053aaa5-7ec9-4ec4-98cd-b977fc9f8fb6": {
+"dt": "2026-12-24T23:30:00+00:00",
+"name": "Unemployment Rate",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"b7b39695-8c2c-40e9-a9e9-8fe73561c3b2": {
+"dt": "2026-12-25T05:00:00+00:00",
+"name": "Annualized Housing Starts",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"d0a5cf7e-7b29-4dc4-8a58-606a671fadc1": {
+"dt": "2026-12-25T05:00:00+00:00",
+"name": "Construction Orders (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"fceea8be-2a86-4c39-b0a9-a658affaabb3": {
+"dt": "2026-12-25T05:00:00+00:00",
+"name": "Housing Starts (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"2f471ca0-31f8-4029-82a8-26dd29e8179f": {
+"dt": "2026-12-25T05:00:00+00:00",
+"name": "Christmas Day",
+"impact": "NONE",
+"cur": "USD",
+"tentative": false
+},
+"dfa2e1d2-6585-4cec-99ea-2df20e9414ce": {
+"dt": "2026-12-27T23:50:00+00:00",
+"name": "BoJ Summary of Opinions",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"63f61a72-e9cc-44d7-8c91-9de4135281f3": {
+"dt": "2026-12-27T23:50:00+00:00",
+"name": "Industrial Production (MoM)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"2cad1088-1b19-4970-ba45-a1d2a9f7df94": {
+"dt": "2026-12-27T23:50:00+00:00",
+"name": "Industrial Production (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"f2dd832c-4a95-4777-9502-4f5a8cc032da": {
+"dt": "2026-12-27T23:50:00+00:00",
+"name": "Large Retailer Sales",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"a4916511-a0ee-45a9-af95-b4b9e84133ef": {
+"dt": "2026-12-27T23:50:00+00:00",
+"name": "Retail Trade (YoY)",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"7468ae82-a627-47ad-a916-750dd8432bd4": {
+"dt": "2026-12-27T23:50:00+00:00",
+"name": "Retail Trade s.a (MoM)",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"61ada45f-92fc-479c-bec0-6a161ba472f9": {
+"dt": "2026-12-28T13:30:00+00:00",
+"name": "Goods Trade Balance",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"94893656-545f-479e-b475-1a36f05cd3c0": {
+"dt": "2026-12-28T13:30:00+00:00",
+"name": "Wholesale Inventories",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"a3d052fb-2495-47fd-8775-871a121fa26f": {
+"dt": "2026-12-28T15:30:00+00:00",
+"name": "Dallas Fed Manufacturing Business Index",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"5d241340-5500-4c6b-b933-0ac9023f5504": {
+"dt": "2026-12-28T16:30:00+00:00",
+"name": "3-Month Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"7f1d8626-73c9-4ac7-abc5-3e9fb2d08c6a": {
+"dt": "2026-12-28T16:30:00+00:00",
+"name": "6-Month Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"8edd5b5d-4593-4212-9938-8a2ebdba6d78": {
+"dt": "2026-12-28T18:00:00+00:00",
+"name": "2-Year Note Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"c6c4e68f-a915-4646-a3d1-a63bdfa5fe5d": {
+"dt": "2026-12-28T18:00:00+00:00",
+"name": "5-Year Note Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"01c8da33-5e3a-4b8a-a91d-308ea6b73677": {
+"dt": "2026-12-28T20:30:00+00:00",
+"name": "CFTC JPY NC Net Positions",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"db19dc43-ecbf-408e-993e-20b8bd110d14": {
+"dt": "2026-12-28T20:30:00+00:00",
+"name": "CFTC Gold NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"755de4ed-c75a-4270-843e-9813a9c8eed7": {
+"dt": "2026-12-28T20:30:00+00:00",
+"name": "CFTC Oil NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"67c320ce-9f47-4112-8c81-c25cfb5e58b1": {
+"dt": "2026-12-28T20:30:00+00:00",
+"name": "CFTC S&P 500 NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"1eaa6755-7a83-4e33-8f25-63d404d4ae2e": {
+"dt": "2026-12-28T21:00:00+00:00",
+"name": "BOK Manufacturing BSI",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"2cd9a1db-94c0-49cf-aa1c-75f2af145270": {
+"dt": "2026-12-29T14:00:00+00:00",
+"name": "Housing Price Index (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"3b3e4fe9-88bb-449b-90cf-d2b16cf2209e": {
+"dt": "2026-12-29T14:00:00+00:00",
+"name": "S&P/Case-Shiller Home Price Indices (YoY)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"90f77d6c-b275-4a23-a5e6-3c624ab8a679": {
+"dt": "2026-12-29T14:05:00+00:00",
+"name": "Redbook Index (YoY)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"77bb9962-9137-4a9e-b0eb-20c745a0c548": {
+"dt": "2026-12-29T18:00:00+00:00",
+"name": "7-Year Note Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"4ff084fd-1814-4401-88c5-0def12e0d1a4": {
+"dt": "2026-12-29T21:30:00+00:00",
+"name": "API Weekly Crude Oil Stock",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"663a36e3-d4b4-49c6-93cc-9693957d3c5f": {
+"dt": "2026-12-29T23:00:00+00:00",
+"name": "Industrial Output (YoY)",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"b1eb3a83-81f6-4288-9d6e-0cdaf76e91cb": {
+"dt": "2026-12-29T23:00:00+00:00",
+"name": "Industrial Output Growth",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"ed1d1086-3f79-441c-98aa-917fecbe556d": {
+"dt": "2026-12-29T23:00:00+00:00",
+"name": "Service Sector Output",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"80b60a6c-38b9-4479-a336-a8935ce75f3b": {
+"dt": "2026-12-30T14:45:00+00:00",
+"name": "Chicago PMI",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"3e5fe1b4-c1d6-4b28-bc48-1dafa309b994": {
+"dt": "2026-12-30T15:30:00+00:00",
+"name": "EIA Crude Oil Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"b047c1fc-fba9-4594-a72f-2b0381b1f16c": {
+"dt": "2026-12-30T15:30:00+00:00",
+"name": "EIA Distillate Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"cf674847-fd46-4acb-84d2-f85086648157": {
+"dt": "2026-12-30T15:30:00+00:00",
+"name": "EIA Gasoline Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"26f8ae5c-d889-4d98-9700-b7b0b6738188": {
+"dt": "2026-12-30T15:30:00+00:00",
+"name": "EIA Heating Oil Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"ae1dd4fc-da7f-47ac-939d-5b40c342bb9f": {
+"dt": "2026-12-30T18:00:00+00:00",
+"name": "Baker Hughes US Oil Rig Count",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"6c64cbb4-5d70-4064-a298-5880763fe0b5": {
+"dt": "2026-12-30T19:00:00+00:00",
+"name": "FOMC Minutes",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"abd4fca6-cc7b-45e1-ae10-a90d30d265ff": {
+"dt": "2026-12-30T23:00:00+00:00",
+"name": "Consumer Price Index Growth (MoM)",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"9e11a2be-5d17-42e1-93f3-2c272c2e6e28": {
+"dt": "2026-12-30T23:00:00+00:00",
+"name": "Consumer Price Index Growth (YoY)",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"c0e1d088-3a3a-4f51-ae8e-40ac7bf9be65": {
+"dt": "2026-12-31T13:30:00+00:00",
+"name": "Continuing Jobless Claims",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"0a3b2a6a-1eb0-45e7-b9eb-60b697859588": {
+"dt": "2026-12-31T13:30:00+00:00",
+"name": "Initial Jobless Claims",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"4385fefc-0eac-4653-b5c0-168033774ab7": {
+"dt": "2026-12-31T13:30:00+00:00",
+"name": "Initial Jobless Claims 4-week average",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"99f681c0-ee03-4d00-b75c-b5930826f33d": {
+"dt": "2026-12-31T15:00:00+00:00",
+"name": "New Year's Day",
+"impact": "NONE",
+"cur": "JPY",
+"tentative": false
+},
+"a4b5eb28-6dd4-4c41-97a8-97bd507e0175": {
+"dt": "2026-12-31T15:00:00+00:00",
+"name": "New Year's Day",
+"impact": "NONE",
+"cur": "KRW",
+"tentative": false
+},
+"e05a1327-3e9e-4beb-862b-fd71e5b569b9": {
+"dt": "2026-12-31T15:30:00+00:00",
+"name": "EIA Natural Gas Storage Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"3a229598-1dd9-4d0a-9554-20731c26d9ff": {
+"dt": "2026-12-31T16:30:00+00:00",
+"name": "4-Week Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"e0239234-fc59-4f5c-8c01-e70c5d3642e7": {
+"dt": "2027-01-01T00:00:00+00:00",
+"name": "Trade Balance",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"dff7a500-37a9-4850-9c8d-fcc407194d9f": {
+"dt": "2027-01-01T05:00:00+00:00",
+"name": "New Year's Day",
+"impact": "NONE",
+"cur": "USD",
+"tentative": false
+},
+"b354051d-b80a-4356-92ce-c0daf518df46": {
+"dt": "2027-01-04T00:30:00+00:00",
+"name": "Jibun Bank Manufacturing PMI",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"566d2bf4-bb2e-4808-bef8-8b4f1e382a39": {
+"dt": "2027-01-04T00:30:00+00:00",
+"name": "S&P Global Manufacturing PMI",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"d2abfbca-47e6-40a1-9d9d-f3349629b4ed": {
+"dt": "2027-01-04T14:45:00+00:00",
+"name": "S&P Global Manufacturing PMI",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"f2600b0e-099f-4c76-a0cb-dea4c44cdacf": {
+"dt": "2027-01-04T15:00:00+00:00",
+"name": "Construction Spending (MoM)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"a0b06f4e-0950-4012-9219-5ead757d738b": {
+"dt": "2027-01-04T16:30:00+00:00",
+"name": "3-Month Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"3b7e7f02-f917-4822-8b52-eb6e7db7fd61": {
+"dt": "2027-01-04T16:30:00+00:00",
+"name": "6-Month Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"577a059f-f58a-4779-ae8f-dea272b718e5": {
+"dt": "2027-01-04T20:30:00+00:00",
+"name": "CFTC JPY NC Net Positions",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"6be3921d-86b1-4955-ba8c-625553e18927": {
+"dt": "2027-01-04T20:30:00+00:00",
+"name": "CFTC Gold NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"854c7b75-1598-4ef5-abd3-66c5b28dda31": {
+"dt": "2027-01-04T20:30:00+00:00",
+"name": "CFTC Oil NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"48d0b1d0-c4cd-478f-b523-20ad99ccc649": {
+"dt": "2027-01-04T20:30:00+00:00",
+"name": "CFTC S&P 500 NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"dc5f7779-3dba-43a1-ab4b-2cdcc88f381f": {
+"dt": "2027-01-04T23:50:00+00:00",
+"name": "Monetary Base (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"2944034f-2d4e-45e5-99c3-d5ccef9badbf": {
+"dt": "2027-01-05T03:35:00+00:00",
+"name": "10-y Bond Auction",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"00c80777-b9fb-42e2-86a7-1e120d9d9f27": {
+"dt": "2027-01-05T13:55:00+00:00",
+"name": "Redbook Index (YoY)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"32059714-d592-49b8-bd74-eb242994f4ce": {
+"dt": "2027-01-05T15:00:00+00:00",
+"name": "ISM Manufacturing Employment Index",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"aa5d6a14-d213-4ec0-ba62-f26596db3c2d": {
+"dt": "2027-01-05T15:00:00+00:00",
+"name": "ISM Manufacturing New Orders Index",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"11142892-63d4-4722-993a-052125f49c2a": {
+"dt": "2027-01-05T15:00:00+00:00",
+"name": "ISM Manufacturing PMI",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"01ee7c7e-2e50-40b8-ba5a-52e00f999f98": {
+"dt": "2027-01-05T15:00:00+00:00",
+"name": "ISM Manufacturing Prices Paid",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"6acaa0c9-2418-4f73-968e-c6237bfd449c": {
+"dt": "2027-01-05T15:00:00+00:00",
+"name": "JOLTS Job Openings",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"6be96a4a-db03-46f5-90a9-e109805be733": {
+"dt": "2027-01-05T20:30:00+00:00",
+"name": "Total Vehicle Sales",
+"impact": "LOW",
+"cur": "USD",
+"tentative": true
+},
+"01b73bfa-eb4e-49da-8fdb-a29253f34133": {
+"dt": "2027-01-05T21:00:00+00:00",
+"name": "FX Reserves",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"4001bbbe-8fe1-451a-aa50-ee515f4fcc70": {
+"dt": "2027-01-05T21:30:00+00:00",
+"name": "API Weekly Crude Oil Stock",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"3f0bdbb3-868e-4d83-a25e-7a313ea26af6": {
+"dt": "2027-01-06T05:00:00+00:00",
+"name": "Consumer Confidence Index",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"bea0b01f-0356-4f36-9317-0e616c048887": {
+"dt": "2027-01-06T12:00:00+00:00",
+"name": "MBA Mortgage Applications",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"124d9773-9579-4afa-8bc1-0ebf0e48c525": {
+"dt": "2027-01-06T13:15:00+00:00",
+"name": "ADP Employment Change",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"48002cb4-4d76-4408-a455-75c9a138e04d": {
+"dt": "2027-01-06T13:30:00+00:00",
+"name": "Fed's Barkin speech",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"693858c9-a05e-4208-8353-a6b7ead42782": {
+"dt": "2027-01-06T14:45:00+00:00",
+"name": "S&P Global Composite PMI",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"80c22502-0607-46f6-a10b-55d39aa3c835": {
+"dt": "2027-01-06T14:45:00+00:00",
+"name": "S&P Global Services PMI",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"0e5e5ee4-17af-4263-a4aa-a6a179682bd3": {
+"dt": "2027-01-06T15:30:00+00:00",
+"name": "EIA Crude Oil Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"9493b928-9383-489c-b888-467fd2096f84": {
+"dt": "2027-01-06T15:30:00+00:00",
+"name": "EIA Distillate Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"2fe52b32-5152-41e4-8ec2-c0a04466f99c": {
+"dt": "2027-01-06T15:30:00+00:00",
+"name": "EIA Gasoline Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"fad9426e-6077-4413-95f5-7f0ace760136": {
+"dt": "2027-01-06T15:30:00+00:00",
+"name": "EIA Heating Oil Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"80d49a52-6a74-4a5a-a0c5-45c456f52274": {
+"dt": "2027-01-06T18:00:00+00:00",
+"name": "Fed's Daly speech",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"2e705612-0fa1-4115-98d7-8379f81e0209": {
+"dt": "2027-01-06T23:00:00+00:00",
+"name": "Current Account Balance",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"336a5856-bcae-477d-aeb2-9f028c9d6047": {
+"dt": "2027-01-06T23:30:00+00:00",
+"name": "Labor Cash Earnings (YoY)",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"9a2a4091-6ec0-43b5-8255-dfa1725c8db1": {
+"dt": "2027-01-06T23:50:00+00:00",
+"name": "Foreign Bond Investment",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"332004c8-404a-43d1-8968-fddb729044c6": {
+"dt": "2027-01-06T23:50:00+00:00",
+"name": "Foreign Bond Investment",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"5bf148fa-1b3d-4aae-ba2c-6d1117b56886": {
+"dt": "2027-01-06T23:50:00+00:00",
+"name": "Foreign Investment in Japan Stocks",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"d5103a77-0598-4074-8574-20346c5b8128": {
+"dt": "2027-01-06T23:50:00+00:00",
+"name": "Foreign Investment in Japan Stocks",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"9db52dc6-6e24-48e0-a6fb-369b2abd8e1d": {
+"dt": "2027-01-07T00:30:00+00:00",
+"name": "Jibun Bank Services PMI",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"544e5f99-11b1-4315-be1f-228b1e6a68f5": {
+"dt": "2027-01-07T10:30:00+00:00",
+"name": "Challenger Job Cuts",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"7346082b-a6d7-423f-a970-64aa2e87384b": {
+"dt": "2027-01-07T13:30:00+00:00",
+"name": "Continuing Jobless Claims",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"93ca2172-954a-4f04-9724-c3dd62b1a47e": {
+"dt": "2027-01-07T13:30:00+00:00",
+"name": "Goods and Services Trade Balance",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"1072b0a8-eab9-4fcf-a96f-c86b37abcc91": {
+"dt": "2027-01-07T13:30:00+00:00",
+"name": "Goods Trade Balance",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"e8abc21c-06b7-4bb6-b0e5-98914a5df8c4": {
+"dt": "2027-01-07T13:30:00+00:00",
+"name": "Initial Jobless Claims",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"de2032bf-888b-4ad4-af3c-80d28b1f2f15": {
+"dt": "2027-01-07T13:30:00+00:00",
+"name": "Initial Jobless Claims 4-week average",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"dfe26632-3fb7-44e4-b2cd-47afc27a9425": {
+"dt": "2027-01-07T15:00:00+00:00",
+"name": "Factory Orders (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"8e751f99-8136-45bd-820d-9d6f53c7acbf": {
+"dt": "2027-01-07T15:00:00+00:00",
+"name": "ISM Services Employment Index",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"e87e46de-8fb1-4569-ae7d-a7e5e6c77e12": {
+"dt": "2027-01-07T15:00:00+00:00",
+"name": "ISM Services New Orders Index",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"da06b4b7-a3cc-40c2-b641-3961b670cba0": {
+"dt": "2027-01-07T15:00:00+00:00",
+"name": "ISM Services PMI",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"8248d600-9194-465f-aa1f-3a66e7ff1751": {
+"dt": "2027-01-07T15:00:00+00:00",
+"name": "ISM Services Prices Paid",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"3a991a68-4799-4905-994f-929ab6e07a88": {
+"dt": "2027-01-07T15:30:00+00:00",
+"name": "EIA Natural Gas Storage Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"7b0eb077-27ef-44cb-91db-e1a45dc88952": {
+"dt": "2027-01-07T16:30:00+00:00",
+"name": "4-Week Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"6a6524dd-6e47-4610-a383-f1a1271c735a": {
+"dt": "2027-01-07T23:30:00+00:00",
+"name": "Overall Household Spending (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"b3f10eb1-f297-4747-a3dd-db5205c0f72b": {
+"dt": "2027-01-07T23:50:00+00:00",
+"name": "JP Foreign Reserves",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"d16a1f52-c970-478f-b74e-a327cfd29c06": {
+"dt": "2027-01-08T05:00:00+00:00",
+"name": "Coincident Index",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"cf28ae4b-3674-4c1b-8402-4000c098781e": {
+"dt": "2027-01-08T05:00:00+00:00",
+"name": "Leading Economic Index",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"0652c2ec-abdd-4bf3-8a4e-09ee31fb3ccf": {
+"dt": "2027-01-08T13:30:00+00:00",
+"name": "Average Hourly Earnings (MoM)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"983aad37-8ae4-43cf-a1d3-08640fd76477": {
+"dt": "2027-01-08T13:30:00+00:00",
+"name": "Average Hourly Earnings (YoY)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"17779eea-21c5-474c-a6cf-2cea57f3669d": {
+"dt": "2027-01-08T13:30:00+00:00",
+"name": "Average Weekly Hours",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"8f3add65-ca16-4bd7-a4a4-3fe73e0a7fc6": {
+"dt": "2027-01-08T13:30:00+00:00",
+"name": "Labor Force Participation Rate",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"14cabcee-65bb-4584-89f0-c77bf5452f78": {
+"dt": "2027-01-08T13:30:00+00:00",
+"name": "Nonfarm Payrolls",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"984c1b4b-3f98-4387-afd2-6c2d58d679ad": {
+"dt": "2027-01-08T13:30:00+00:00",
+"name": "U6 Underemployment Rate",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"b9c4d656-c336-4c49-bd86-088615ad9fc0": {
+"dt": "2027-01-08T13:30:00+00:00",
+"name": "Unemployment Rate",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"c284b768-1462-4025-bb2d-9c2408acc0e4": {
+"dt": "2027-01-08T15:00:00+00:00",
+"name": "Consumer Confidence",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"425d30d6-5fd7-4f03-b51c-c35f18f8dbf0": {
+"dt": "2027-01-08T15:00:00+00:00",
+"name": "Michigan Consumer Expectations Index",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"744ee24d-ad3c-4701-86ec-4965b324a3f2": {
+"dt": "2027-01-08T15:00:00+00:00",
+"name": "Michigan Consumer Sentiment Index",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"bb085c3f-e76c-468c-8e88-1e4512eca9e1": {
+"dt": "2027-01-08T15:00:00+00:00",
+"name": "UoM 1-year Consumer Inflation Expectations",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"0f94da05-4206-45a8-8ecf-18c168a5c79e": {
+"dt": "2027-01-08T15:00:00+00:00",
+"name": "UoM 5-year Consumer Inflation Expectation",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"536986db-be7d-4d8f-a07d-77b7db434df3": {
+"dt": "2027-01-08T15:00:00+00:00",
+"name": "Wholesale Inventories",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"f30afd9c-03a7-49c4-b42b-5503d1c8c646": {
+"dt": "2027-01-08T18:00:00+00:00",
+"name": "Baker Hughes US Oil Rig Count",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"d6959b80-f699-4ead-a8a3-85c6940c6564": {
+"dt": "2027-01-08T20:00:00+00:00",
+"name": "Consumer Credit Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"97d6ad7e-f34b-4672-957b-ba8a2e49bbdd": {
+"dt": "2027-01-08T20:30:00+00:00",
+"name": "CFTC JPY NC Net Positions",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"22b88b9a-7ef7-4e81-ad56-b6dfb62309c6": {
+"dt": "2027-01-08T20:30:00+00:00",
+"name": "CFTC Gold NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"72019245-f962-4e85-ae05-cacc0b2d8021": {
+"dt": "2027-01-08T20:30:00+00:00",
+"name": "CFTC Oil NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"260ce50c-7bf1-4bf6-86a9-903afc5c6db1": {
+"dt": "2027-01-08T20:30:00+00:00",
+"name": "CFTC S&P 500 NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"0302045b-dd9e-4393-8504-5b21c5591f51": {
+"dt": "2027-01-10T15:00:00+00:00",
+"name": "Coming-of-Age Day",
+"impact": "NONE",
+"cur": "JPY",
+"tentative": false
+},
+"35f780fe-19ea-4b7e-83bc-e7786df5f9bf": {
+"dt": "2027-01-11T16:30:00+00:00",
+"name": "3-Month Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"874546ac-091a-4af2-972d-a2d686891795": {
+"dt": "2027-01-11T16:30:00+00:00",
+"name": "6-Month Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"1d5276bf-8191-4fb1-8ee3-19508a9d88aa": {
+"dt": "2027-01-11T18:00:00+00:00",
+"name": "3-Year Note Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"ba16b146-361a-40a5-98de-86860b101c6c": {
+"dt": "2027-01-11T23:50:00+00:00",
+"name": "Bank Lending (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"a834defa-796c-4108-be84-f610ab6e6268": {
+"dt": "2027-01-11T23:50:00+00:00",
+"name": "Current Account n.s.a.",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"fb09c7f9-ab2c-4ba4-ad83-b084007d9d21": {
+"dt": "2027-01-11T23:50:00+00:00",
+"name": "Trade Balance - BOP Basis",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"6905d94c-3083-409b-9290-3109bab7d6fc": {
+"dt": "2027-01-12T01:30:00+00:00",
+"name": "BoJ's Uchida speech",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"c4bd0c09-ac91-4a82-9758-d8145419036e": {
+"dt": "2027-01-12T05:00:00+00:00",
+"name": "Eco Watchers Survey: Current",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"ee1ffab6-6cd1-4c42-a8ec-bf75cf853481": {
+"dt": "2027-01-12T05:00:00+00:00",
+"name": "Eco Watchers Survey: Outlook",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"808198ca-b751-4f71-a9f2-5e87169d1525": {
+"dt": "2027-01-12T11:00:00+00:00",
+"name": "NFIB Business Optimism Index",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"ac5333e8-da45-4233-acbd-55374ed50450": {
+"dt": "2027-01-12T13:15:00+00:00",
+"name": "ADP Employment Change 4-week average",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"1442a687-00b5-49de-b46f-4c9abe6d7cf7": {
+"dt": "2027-01-12T13:55:00+00:00",
+"name": "Redbook Index (YoY)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"08041b3d-d564-4b20-917c-03c83db4361d": {
+"dt": "2027-01-12T15:00:00+00:00",
+"name": "RealClearMarkets/TIPP Economic Optimism (MoM)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"22c092f1-44ee-407c-a203-aed590c51122": {
+"dt": "2027-01-12T17:00:00+00:00",
+"name": "USDA WASDE Report",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"30f82e10-536e-44ab-92d3-870f745bb483": {
+"dt": "2027-01-12T18:00:00+00:00",
+"name": "10-Year Note Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"6c56ddc7-1167-429d-890b-93f6082dd75a": {
+"dt": "2027-01-12T19:00:00+00:00",
+"name": "Monthly Budget Statement",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"0982e0c6-cdf8-43d0-8604-b71a194b5e23": {
+"dt": "2027-01-12T21:30:00+00:00",
+"name": "API Weekly Crude Oil Stock",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"660a76c1-3b69-4e66-95cc-14b129572632": {
+"dt": "2027-01-12T23:50:00+00:00",
+"name": "Money Supply M2+CD (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"1999cb48-b363-48d6-b75c-81ee7db6ead8": {
+"dt": "2027-01-13T06:00:00+00:00",
+"name": "Machine Tool Orders (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"d714d231-a054-47bc-ab3b-7e0d5423f182": {
+"dt": "2027-01-13T12:00:00+00:00",
+"name": "MBA Mortgage Applications",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"8b587f98-a24c-4fb3-9a02-2eac50afc7e2": {
+"dt": "2027-01-13T13:30:00+00:00",
+"name": "Consumer Price Index (MoM)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"f997a3c2-69c3-4785-b3cf-0fd2365f6cbf": {
+"dt": "2027-01-13T13:30:00+00:00",
+"name": "Consumer Price Index (YoY)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"f98f0317-666c-4e30-87e4-808460864f99": {
+"dt": "2027-01-13T13:30:00+00:00",
+"name": "Consumer Price Index Core s.a",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"02c6975e-eef6-43d8-8b6a-c2f2ef1f3c4b": {
+"dt": "2027-01-13T13:30:00+00:00",
+"name": "Consumer Price Index ex Food & Energy (MoM)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"d7916369-143f-4fc8-9ecd-a5a7cefb90c2": {
+"dt": "2027-01-13T13:30:00+00:00",
+"name": "Consumer Price Index ex Food & Energy (YoY)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"e3887aca-7a99-4036-96c3-896c58390926": {
+"dt": "2027-01-13T13:30:00+00:00",
+"name": "Consumer Price Index n.s.a (MoM)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"a04de9ad-22da-4a98-8446-c9b350ce3097": {
+"dt": "2027-01-13T15:30:00+00:00",
+"name": "EIA Crude Oil Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"c0c2234c-22e9-476f-81da-03e51ff44353": {
+"dt": "2027-01-13T15:30:00+00:00",
+"name": "EIA Distillate Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"e5b92c80-9eb6-402d-9450-32f9bfc371e5": {
+"dt": "2027-01-13T15:30:00+00:00",
+"name": "EIA Gasoline Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"5589d1cc-d681-4237-958c-3f227af7cbf3": {
+"dt": "2027-01-13T15:30:00+00:00",
+"name": "EIA Heating Oil Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"e952d6e5-283d-4094-8389-aa4dc539a07a": {
+"dt": "2027-01-13T16:00:00+00:00",
+"name": "Fed's Goolsbee speech",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"51560ab0-b98e-455d-b488-45c90377adbc": {
+"dt": "2027-01-13T18:00:00+00:00",
+"name": "30-Year Bond Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"7ec3278e-0037-4946-9ebe-ed2dbd084403": {
+"dt": "2027-01-13T23:50:00+00:00",
+"name": "Producer Price Index (MoM)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"1cf5640f-cb70-48ed-a0cd-e4d5fdd1b085": {
+"dt": "2027-01-13T23:50:00+00:00",
+"name": "Producer Price Index (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"ab8fc22f-8695-47d3-b0b3-ad28c81b6167": {
+"dt": "2027-01-14T01:00:00+00:00",
+"name": "BoK Interest Rate Decision",
+"impact": "MEDIUM",
+"cur": "KRW",
+"tentative": false
+},
+"e3cc6793-b740-4273-90ad-550b4c639e03": {
+"dt": "2027-01-14T13:30:00+00:00",
+"name": "Continuing Jobless Claims",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"5d24f77b-6de2-4790-b0a6-421e3c7041ae": {
+"dt": "2027-01-14T13:30:00+00:00",
+"name": "Initial Jobless Claims",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"3e5f9bd8-8454-4ea2-a2f3-beb29c8d9400": {
+"dt": "2027-01-14T13:30:00+00:00",
+"name": "Initial Jobless Claims 4-week average",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"135822a9-bd43-403d-ac36-649bcb51e21b": {
+"dt": "2027-01-14T13:30:00+00:00",
+"name": "Producer Price Index (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"fd6f7695-63a9-4d3b-96e3-86386cdc70ce": {
+"dt": "2027-01-14T13:30:00+00:00",
+"name": "Producer Price Index (YoY)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"e6799b19-9dc8-4760-b966-683d1b5c5b8d": {
+"dt": "2027-01-14T13:30:00+00:00",
+"name": "Producer Price Index ex Food & Energy (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"72d17361-91b6-424a-ac84-b02edfa0eaa5": {
+"dt": "2027-01-14T13:30:00+00:00",
+"name": "Producer Price Index ex Food & Energy (YoY)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"d996ee37-1162-4bc5-a45e-cd23eb3312b8": {
+"dt": "2027-01-14T15:30:00+00:00",
+"name": "EIA Natural Gas Storage Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"d12ffba5-25f4-4b80-adc6-dee3ede6317d": {
+"dt": "2027-01-14T16:30:00+00:00",
+"name": "4-Week Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"f3bc975b-32b2-4d3d-8553-3786e8de38f2": {
+"dt": "2027-01-14T21:00:00+00:00",
+"name": "Export Price Growth (YoY)",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"81e336b6-5163-4c8f-95d2-df71c499deec": {
+"dt": "2027-01-14T21:00:00+00:00",
+"name": "Import Price Growth (YoY)",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"2ba5653e-4cd9-4721-9193-3f481328cf61": {
+"dt": "2027-01-14T23:50:00+00:00",
+"name": "Foreign Bond Investment",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"96c501fe-21f6-4d22-bd0c-1b88ec1d2ebd": {
+"dt": "2027-01-14T23:50:00+00:00",
+"name": "Foreign Investment in Japan Stocks",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"44d3c910-71fd-41f7-ab1f-4006422b654e": {
+"dt": "2027-01-14T23:55:00+00:00",
+"name": "Trade Balance",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"8ac453dc-1d89-499c-9c00-37398ffc3037": {
+"dt": "2027-01-15T03:00:00+00:00",
+"name": "Money Supply Growth",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"c0ab69c4-3153-4bcb-b5c4-ef620dda098d": {
+"dt": "2027-01-15T04:30:00+00:00",
+"name": "Capacity Utilization",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"9fc649ce-1915-4b61-93e7-d8df21644cf4": {
+"dt": "2027-01-15T04:30:00+00:00",
+"name": "Industrial Production (MoM)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"1ffc57df-f752-465a-9c6e-79da002385b6": {
+"dt": "2027-01-15T04:30:00+00:00",
+"name": "Industrial Production (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"6f208b31-83bd-4adb-a1fa-374b3bbf3a2a": {
+"dt": "2027-01-15T04:30:00+00:00",
+"name": "Tertiary Industry Index (MoM)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"5d05fa87-054f-4edd-8c8d-17a383d0c04a": {
+"dt": "2027-01-15T13:30:00+00:00",
+"name": "Export Price Index (MoM)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"78a6a420-8d61-4e71-8046-6651c346869c": {
+"dt": "2027-01-15T13:30:00+00:00",
+"name": "Export Price Index (YoY)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"2b019fae-3ab8-41b4-815e-614a4b94fc72": {
+"dt": "2027-01-15T13:30:00+00:00",
+"name": "Import Price Index (MoM)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"06f89bea-e902-42a3-9a8f-411a11a284b5": {
+"dt": "2027-01-15T13:30:00+00:00",
+"name": "Import Price Index (YoY)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"121f2acd-118c-424c-a7eb-06803fceec6d": {
+"dt": "2027-01-15T13:30:00+00:00",
+"name": "NY Empire State Manufacturing Index",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"2d3c413c-3bbb-4eba-9564-829cece732c8": {
+"dt": "2027-01-15T13:30:00+00:00",
+"name": "Retail Sales (MoM)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"b087325a-8f33-4118-99e2-bcb4dfffb82a": {
+"dt": "2027-01-15T13:30:00+00:00",
+"name": "Retail Sales (YoY)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"8433253b-360d-455f-83a7-6bf4dabb3ed4": {
+"dt": "2027-01-15T13:30:00+00:00",
+"name": "Retail Sales Control Group",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"27348f82-7923-4177-8e83-34e73837a646": {
+"dt": "2027-01-15T13:30:00+00:00",
+"name": "Retail Sales ex Autos (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"2e971a21-fee8-44cd-b733-0e2b65c6f58f": {
+"dt": "2027-01-15T14:15:00+00:00",
+"name": "Capacity Utilization",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"d56b7f95-3cdd-47ab-92e8-c683cf088c92": {
+"dt": "2027-01-15T14:15:00+00:00",
+"name": "Industrial Production (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"daf5bb37-2aca-417e-a30a-834de4330720": {
+"dt": "2027-01-15T15:00:00+00:00",
+"name": "Business Inventories",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"e082d42f-d7d8-4b77-8c0f-89e6a430d831": {
+"dt": "2027-01-15T18:00:00+00:00",
+"name": "Baker Hughes US Oil Rig Count",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"e1dc5303-2bab-4c37-a482-89db3e37755a": {
+"dt": "2027-01-15T20:30:00+00:00",
+"name": "CFTC JPY NC Net Positions",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"59fffe72-2910-42b9-87c0-add67a104b84": {
+"dt": "2027-01-15T20:30:00+00:00",
+"name": "CFTC Gold NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"c62eade5-05a5-46c5-9834-111abd641416": {
+"dt": "2027-01-15T20:30:00+00:00",
+"name": "CFTC Oil NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"25d3e281-f888-44dd-b400-8264fe5e1436": {
+"dt": "2027-01-15T20:30:00+00:00",
+"name": "CFTC S&P 500 NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"a8fa161b-1b0b-4ffe-979e-9b543d7ff0c0": {
+"dt": "2027-01-15T23:00:00+00:00",
+"name": "Unemployment Rate",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"414137e3-867d-4cd0-9610-16fd90962097": {
+"dt": "2027-01-17T23:50:00+00:00",
+"name": "Machinery Orders (MoM)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"8dd16026-c821-40b3-8c32-f1f9b10f2eee": {
+"dt": "2027-01-17T23:50:00+00:00",
+"name": "Machinery Orders (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"3bc61cb7-8016-4001-b37f-0b984aa35bdc": {
+"dt": "2027-01-18T05:00:00+00:00",
+"name": "Martin L. King's Birthday",
+"impact": "NONE",
+"cur": "USD",
+"tentative": false
+},
+"cd0f197a-5605-4c4b-a883-ce6fa37fb639": {
+"dt": "2027-01-18T15:00:00+00:00",
+"name": "NAHB Housing Market Index",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"49796f53-cdb7-49c8-9cce-d1b5d41af116": {
+"dt": "2027-01-18T16:30:00+00:00",
+"name": "3-Month Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"16990ca9-52a0-4db4-8bec-f84220c376d1": {
+"dt": "2027-01-18T16:30:00+00:00",
+"name": "6-Month Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"294bc416-09a2-4058-bf19-af57c038bdd7": {
+"dt": "2027-01-19T13:15:00+00:00",
+"name": "ADP Employment Change 4-week average",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"ebc22175-d069-4d30-bb14-35588caf2409": {
+"dt": "2027-01-19T13:30:00+00:00",
+"name": "Building Permits (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"944608d9-7d82-4a7d-a27d-c0ce32a2e158": {
+"dt": "2027-01-19T13:30:00+00:00",
+"name": "Building Permits Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"e1145c6c-f6e9-447e-83d9-19f0f48773aa": {
+"dt": "2027-01-19T13:30:00+00:00",
+"name": "Housing Starts (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"9e87b1e8-b1de-437c-8ef7-4d5bb29d9185": {
+"dt": "2027-01-19T13:30:00+00:00",
+"name": "Housing Starts Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"45c45675-0f7c-449e-8162-ec6a113f5c0e": {
+"dt": "2027-01-19T13:55:00+00:00",
+"name": "Redbook Index (YoY)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"53b0d906-4a10-4a07-9f8e-88f35cfe31f2": {
+"dt": "2027-01-19T15:30:00+00:00",
+"name": "52-Week Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"42c0001f-c7e8-499f-82db-af61519fbd73": {
+"dt": "2027-01-19T21:00:00+00:00",
+"name": "Net Long-Term TIC Flows",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"9b89acd8-a06c-4af2-b3ae-2838d9bbd96c": {
+"dt": "2027-01-19T21:00:00+00:00",
+"name": "Total Net TIC Flows",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"e684d2bf-f3f6-4836-8619-f5d8cb7688c5": {
+"dt": "2027-01-19T23:00:00+00:00",
+"name": "Gross Domestic Product Growth (QoQ) ",
+"impact": "MEDIUM",
+"cur": "KRW",
+"tentative": false
+},
+"c540d57a-3ab8-4a88-856c-79d8ad4c1ab7": {
+"dt": "2027-01-19T23:00:00+00:00",
+"name": "Gross Domestic Product Growth (YoY)",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"13b86c80-da9c-4ae7-ab75-5d350bdf7d7d": {
+"dt": "2027-01-19T23:50:00+00:00",
+"name": "Adjusted Merchandise Trade Balance",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"27d95fc4-6563-4652-b549-83ea02357922": {
+"dt": "2027-01-19T23:50:00+00:00",
+"name": "Exports (YoY)",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"b419883b-f539-49b5-9b78-e680500b0703": {
+"dt": "2027-01-19T23:50:00+00:00",
+"name": "Imports (YoY)",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"f3dbffb2-ef00-4b14-b629-e8e667027e0a": {
+"dt": "2027-01-19T23:50:00+00:00",
+"name": "Merchandise Trade Balance Total",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"ed8ed30d-c9cb-4e83-a2d2-c891fd8e4460": {
+"dt": "2027-01-20T12:00:00+00:00",
+"name": "MBA Mortgage Applications",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"6d50e025-46be-4153-b04a-fcf5024c6cd9": {
+"dt": "2027-01-20T18:00:00+00:00",
+"name": "20-Year Bond Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"a2114235-fead-4174-b1d2-3a950182f3e4": {
+"dt": "2027-01-20T21:00:00+00:00",
+"name": "BOK Manufacturing BSI",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"b53b24d5-6b81-4f72-b073-8703ed855e74": {
+"dt": "2027-01-20T21:00:00+00:00",
+"name": "Consumer Sentiment Index",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"0ea48dd1-99ab-4536-9d65-5a1008fed120": {
+"dt": "2027-01-20T21:30:00+00:00",
+"name": "API Weekly Crude Oil Stock",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"df8b748b-6665-4140-af29-86a7f04cff14": {
+"dt": "2027-01-20T23:50:00+00:00",
+"name": "Foreign Bond Investment",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"d0f281bb-539f-4090-9c6d-e78c245339c1": {
+"dt": "2027-01-20T23:50:00+00:00",
+"name": "Foreign Investment in Japan Stocks",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"05c42640-ccf0-46db-bf62-35c1a5d148d2": {
+"dt": "2027-01-21T13:30:00+00:00",
+"name": "Continuing Jobless Claims",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"74073b65-4ff4-4d2a-8630-9b5a08c8d59a": {
+"dt": "2027-01-21T13:30:00+00:00",
+"name": "Initial Jobless Claims",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"e48ae8a6-7dbf-49ae-9747-87282f9620a9": {
+"dt": "2027-01-21T13:30:00+00:00",
+"name": "Initial Jobless Claims 4-week average",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"15ad13ea-5c2d-44df-b710-3c27a36ec8c9": {
+"dt": "2027-01-21T13:30:00+00:00",
+"name": "Philadelphia Fed Manufacturing Survey",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"a2337d07-47b2-42f1-9b02-c6188c88107f": {
+"dt": "2027-01-21T15:00:00+00:00",
+"name": "Existing Home Sales (MoM)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"c2753756-aec3-47d7-82ee-e3cd15b3de98": {
+"dt": "2027-01-21T15:00:00+00:00",
+"name": "Existing Home Sales Change (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"0a720d86-4156-46e0-953a-2ff598157a75": {
+"dt": "2027-01-21T15:00:00+00:00",
+"name": "Pending Home Sales (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"2e3b3f20-a5c0-4680-a948-df4f6976f147": {
+"dt": "2027-01-21T15:00:00+00:00",
+"name": "Pending Home Sales (YoY)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"0d161329-d146-412f-9805-8c891c9131b7": {
+"dt": "2027-01-21T15:30:00+00:00",
+"name": "EIA Natural Gas Storage Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"979dd37b-10c0-47e5-bf8a-f8f0a029383f": {
+"dt": "2027-01-21T16:00:00+00:00",
+"name": "Kansas Fed Manufacturing Activity",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"8703d4ad-3e68-4d8e-a389-2471db40c94c": {
+"dt": "2027-01-21T16:30:00+00:00",
+"name": "4-Week Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"817bc8a7-5fd6-4cb0-9dc3-d5a86e011a04": {
+"dt": "2027-01-21T17:00:00+00:00",
+"name": "EIA Crude Oil Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"b5fad78c-2518-4b84-b112-97068baf16bd": {
+"dt": "2027-01-21T17:00:00+00:00",
+"name": "EIA Distillate Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"52b0c9f3-abf0-4bdc-8b78-2681f6af3561": {
+"dt": "2027-01-21T17:00:00+00:00",
+"name": "EIA Gasoline Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"10c88436-131c-47fd-85f6-5118155aae1d": {
+"dt": "2027-01-21T17:00:00+00:00",
+"name": "EIA Heating Oil Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"93801c55-c632-46cb-9971-0a6f60a5b4c3": {
+"dt": "2027-01-21T18:00:00+00:00",
+"name": "10-year TIPS Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"caaabc7d-137e-4ac8-bca6-b86d9342cb09": {
+"dt": "2027-01-21T21:00:00+00:00",
+"name": "Producer Price Index Growth (MoM)",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"1300b748-1173-40fb-9234-2f2352932d15": {
+"dt": "2027-01-21T21:00:00+00:00",
+"name": "Producer Price Index Growth (YoY)",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"a8f29af7-49fa-46b8-bdab-d78043acd1d2": {
+"dt": "2027-01-21T23:30:00+00:00",
+"name": "National Consumer Price Index (YoY)",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"168d21d0-c54b-4ef1-9379-1cec38b522e6": {
+"dt": "2027-01-21T23:30:00+00:00",
+"name": "National CPI ex Food, Energy (YoY)",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"0316620e-48b1-4460-b409-077bc6ab033a": {
+"dt": "2027-01-21T23:30:00+00:00",
+"name": "National CPI ex Fresh Food (YoY)",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"e410ac24-9049-448f-b9a4-d7c632e5e718": {
+"dt": "2027-01-22T03:00:00+00:00",
+"name": "BoJ Interest Rate Decision",
+"impact": "HIGH",
+"cur": "JPY",
+"tentative": true
+},
+"fb13c00d-5d12-4ceb-96bd-799e8da55ec5": {
+"dt": "2027-01-22T03:00:00+00:00",
+"name": "BoJ Monetary Policy Statement",
+"impact": "HIGH",
+"cur": "JPY",
+"tentative": true
+},
+"88c04f66-c240-4d70-8106-bc0fbdc59ba6": {
+"dt": "2027-01-22T03:00:00+00:00",
+"name": "BoJ Outlook Report",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"7c4e00a2-e0f3-492b-85d9-082887b85f1f": {
+"dt": "2027-01-22T06:30:00+00:00",
+"name": "BoJ Press Conference",
+"impact": "HIGH",
+"cur": "JPY",
+"tentative": false
+},
+"a5cf364c-70cd-4c94-9efb-067a07fce7fe": {
+"dt": "2027-01-22T14:45:00+00:00",
+"name": "S&P Global Composite PMI",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"47d00c14-9844-4747-8d71-29f7c448973a": {
+"dt": "2027-01-22T14:45:00+00:00",
+"name": "S&P Global Manufacturing PMI",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"6a48d145-101f-40e4-8a2c-37d8b52ed30f": {
+"dt": "2027-01-22T14:45:00+00:00",
+"name": "S&P Global Services PMI",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"3a810fee-e014-4d27-b166-71c717e8f5b8": {
+"dt": "2027-01-22T15:00:00+00:00",
+"name": "Michigan Consumer Expectations Index",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"69453115-7ccc-4d5e-bc61-2acfc620b950": {
+"dt": "2027-01-22T15:00:00+00:00",
+"name": "Michigan Consumer Sentiment Index",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"90bf0848-135f-4321-8207-73f639244821": {
+"dt": "2027-01-22T15:00:00+00:00",
+"name": "UoM 1-year Consumer Inflation Expectations",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"e9d39565-8a2b-43ee-a912-b21ce21b9191": {
+"dt": "2027-01-22T15:00:00+00:00",
+"name": "UoM 5-year Consumer Inflation Expectation",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"71d0c644-db32-4f93-b6a1-3f525963339e": {
+"dt": "2027-01-22T18:00:00+00:00",
+"name": "Baker Hughes US Oil Rig Count",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"d006c396-2999-4cc8-9bdd-a9cf9c1bbd1a": {
+"dt": "2027-01-22T20:30:00+00:00",
+"name": "CFTC JPY NC Net Positions",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"92016598-8f08-4e88-9da1-ece6c0af8c58": {
+"dt": "2027-01-22T20:30:00+00:00",
+"name": "CFTC Gold NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"a7803e92-c878-493d-b056-143b0e53fb10": {
+"dt": "2027-01-22T20:30:00+00:00",
+"name": "CFTC Oil NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"1e4b98f5-f7ff-47da-b7c1-995eeb958879": {
+"dt": "2027-01-22T20:30:00+00:00",
+"name": "CFTC S&P 500 NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"a5e9c7a9-21f4-490e-b0ea-2000b2734d54": {
+"dt": "2027-01-25T00:30:00+00:00",
+"name": "Jibun Bank Manufacturing PMI",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"6a72363a-9caf-46aa-b737-917870995364": {
+"dt": "2027-01-25T00:30:00+00:00",
+"name": "Jibun Bank Services PMI",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"75472fcd-dfde-4c44-8b6b-4237c02b9c7e": {
+"dt": "2027-01-25T13:30:00+00:00",
+"name": "Chicago Fed National Activity Index ",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"90ca71fd-b30b-4bef-b469-6bc239db08d2": {
+"dt": "2027-01-25T15:00:00+00:00",
+"name": "New Home Sales (MoM)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"6d2c0b25-9464-415b-92e8-0af92495dd66": {
+"dt": "2027-01-25T15:00:00+00:00",
+"name": "New Home Sales Change (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"ebeb2d8f-6edf-4277-a7eb-725bea6c7c1c": {
+"dt": "2027-01-25T16:30:00+00:00",
+"name": "3-Month Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"94c59ed7-f663-41c6-bd0d-1819af4c75ef": {
+"dt": "2027-01-25T16:30:00+00:00",
+"name": "6-Month Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"d5b0bfab-ac03-4574-9226-4d495dbeba82": {
+"dt": "2027-01-25T23:50:00+00:00",
+"name": "Corporate Service Price Index (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"a0c4dbeb-d628-4c55-91df-344098c11ef0": {
+"dt": "2027-01-26T13:15:00+00:00",
+"name": "ADP Employment Change 4-week average",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"1024ec3c-b638-46eb-abe8-1d412754a94f": {
+"dt": "2027-01-26T13:55:00+00:00",
+"name": "Redbook Index (YoY)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"771a3317-dce5-40ca-b335-a3ce06ddb90d": {
+"dt": "2027-01-26T14:00:00+00:00",
+"name": "Housing Price Index (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"128d0061-99f5-4782-927a-e013f8aa63d7": {
+"dt": "2027-01-26T14:00:00+00:00",
+"name": "S&P/Case-Shiller Home Price Indices (YoY)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"136a40fa-ca98-4d10-8bca-826edfc36221": {
+"dt": "2027-01-26T15:00:00+00:00",
+"name": "Consumer Confidence",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"857d91b5-90d9-40d2-963f-bd29a55d177f": {
+"dt": "2027-01-26T15:00:00+00:00",
+"name": "Richmond Fed Manufacturing Index",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"6e10396e-485e-42b6-ae4c-3c4263e48087": {
+"dt": "2027-01-26T15:30:00+00:00",
+"name": "Dallas Fed Manufacturing Business Index",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"683c8914-f091-4dbb-9336-4f2e66c4635e": {
+"dt": "2027-01-26T18:00:00+00:00",
+"name": "2-Year Note Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"2d35b0ca-2066-473f-973d-9fc11ddbd7f7": {
+"dt": "2027-01-26T18:00:00+00:00",
+"name": "5-Year Note Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"7a7e0dbe-fe38-4386-8579-c16e33e43e89": {
+"dt": "2027-01-26T21:30:00+00:00",
+"name": "API Weekly Crude Oil Stock",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"efe71c11-46aa-4805-89d8-965bf2bee172": {
+"dt": "2027-01-26T23:50:00+00:00",
+"name": "BoJ Monetary Policy Meeting Minutes",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"27b7b214-72da-4ec6-9059-386ef1ea81ea": {
+"dt": "2027-01-27T05:00:00+00:00",
+"name": "Coincident Index",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"ddb77061-5990-4ecc-98c1-0c4bbf3ab26c": {
+"dt": "2027-01-27T05:00:00+00:00",
+"name": "Leading Economic Index",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"555a055f-c589-4394-9ad8-fd33b0127148": {
+"dt": "2027-01-27T12:00:00+00:00",
+"name": "MBA Mortgage Applications",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"96520e4b-4b96-4603-87e5-d216ecd4b6af": {
+"dt": "2027-01-27T13:30:00+00:00",
+"name": "Durable Goods Orders",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"639a7f76-eb08-4d6f-b129-c5fb681eaf7d": {
+"dt": "2027-01-27T13:30:00+00:00",
+"name": "Durable Goods Orders ex Defense",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"3c0bc89d-e887-47bd-9ce7-a163eff48673": {
+"dt": "2027-01-27T13:30:00+00:00",
+"name": "Durable Goods Orders ex Transportation",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"906f12fc-06b2-4f93-8348-de9e1a702d58": {
+"dt": "2027-01-27T13:30:00+00:00",
+"name": "Nondefense Capital Goods Orders ex Aircraft",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"fe59b6e3-1682-497e-b6d5-dc5df75de4b4": {
+"dt": "2027-01-27T15:30:00+00:00",
+"name": "EIA Crude Oil Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"6e677d95-0785-4480-918f-3f31ff23da8e": {
+"dt": "2027-01-27T15:30:00+00:00",
+"name": "EIA Distillate Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"1665bf60-65c6-4f30-aec3-b914201d73d6": {
+"dt": "2027-01-27T15:30:00+00:00",
+"name": "EIA Gasoline Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"bb6aeea8-1b0e-4e0b-8ebc-04df13be9211": {
+"dt": "2027-01-27T15:30:00+00:00",
+"name": "EIA Heating Oil Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"9f28fc24-a9af-411c-b751-3569ff16ba74": {
+"dt": "2027-01-27T18:00:00+00:00",
+"name": "7-Year Note Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"57ee874c-f3c1-488e-9b0c-55a1d43d7de7": {
+"dt": "2027-01-27T19:00:00+00:00",
+"name": "Fed Interest Rate Decision",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"b60dfe46-3e2f-4257-a6d6-e275b061713d": {
+"dt": "2027-01-27T19:00:00+00:00",
+"name": "Fed Monetary Policy Statement",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"7ffe24b9-6acd-4ce3-8b46-ccc2967a9838": {
+"dt": "2027-01-27T19:30:00+00:00",
+"name": "FOMC Press Conference",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"5d863606-a3d1-46af-abc6-2ff33c93aefc": {
+"dt": "2027-01-27T23:50:00+00:00",
+"name": "Foreign Bond Investment",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"48d7001e-ae31-4e1a-9b5a-e1cf47558f88": {
+"dt": "2027-01-27T23:50:00+00:00",
+"name": "Foreign Investment in Japan Stocks",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"db2750d8-cf68-450a-814e-f1bfa156837a": {
+"dt": "2027-01-28T13:30:00+00:00",
+"name": "Continuing Jobless Claims",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"5dfd3332-32dc-4866-a2ea-d84d10d158ee": {
+"dt": "2027-01-28T13:30:00+00:00",
+"name": "Core Personal Consumption Expenditures (QoQ)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"4b958ea6-7709-4aa9-9611-0b15fb57be47": {
+"dt": "2027-01-28T13:30:00+00:00",
+"name": "Goods Trade Balance",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"c4528d7a-d67b-498b-bfce-64ae1a54c4e1": {
+"dt": "2027-01-28T13:30:00+00:00",
+"name": "Gross Domestic Product Annualized",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"f533417f-1fdf-4cc6-b9b3-d741ae04d349": {
+"dt": "2027-01-28T13:30:00+00:00",
+"name": "Gross Domestic Product Price Index",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"c4c34d87-a982-4480-a94a-b4c0f2844be4": {
+"dt": "2027-01-28T13:30:00+00:00",
+"name": "Initial Jobless Claims",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"ceac2937-4679-463a-8d65-8757104746fd": {
+"dt": "2027-01-28T13:30:00+00:00",
+"name": "Initial Jobless Claims 4-week average",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"4a37df80-7f25-43ab-9ca5-61e2d1e2b5ba": {
+"dt": "2027-01-28T13:30:00+00:00",
+"name": "Personal Consumption Expenditures Prices (QoQ)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"a0eead0f-6672-4d8c-9989-75052e750ffb": {
+"dt": "2027-01-28T13:30:00+00:00",
+"name": "Wholesale Inventories",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"797e505e-918e-455a-b0c7-7483c132e586": {
+"dt": "2027-01-28T15:30:00+00:00",
+"name": "EIA Natural Gas Storage Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"eafb4c3a-bb53-4f11-b4bb-e98d0d742002": {
+"dt": "2027-01-28T16:30:00+00:00",
+"name": "4-Week Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"f4b2a93a-43c3-47c9-9897-aa697c490f56": {
+"dt": "2027-01-28T23:00:00+00:00",
+"name": "Industrial Output (YoY)",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"c6ed15bf-adc4-443f-9edb-8fd1ac9442ca": {
+"dt": "2027-01-28T23:00:00+00:00",
+"name": "Industrial Output Growth",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"510554fe-6515-4274-bc07-2d9a5f2c2fa6": {
+"dt": "2027-01-28T23:00:00+00:00",
+"name": "Service Sector Output",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"780ae02f-bdd3-4390-87ab-9c44e97aa788": {
+"dt": "2027-01-28T23:30:00+00:00",
+"name": "Jobs / Applicants Ratio",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"fe780d87-d12e-43d8-ae59-5bd8743933d8": {
+"dt": "2027-01-28T23:30:00+00:00",
+"name": "Tokyo Consumer Price Index (YoY)",
+"impact": "HIGH",
+"cur": "JPY",
+"tentative": false
+},
+"a721756f-be0a-4843-9e42-91e5177cbd61": {
+"dt": "2027-01-28T23:30:00+00:00",
+"name": "Tokyo CPI ex Food, Energy (YoY)",
+"impact": "HIGH",
+"cur": "JPY",
+"tentative": false
+},
+"dc1bd909-368f-4884-a5fd-dea04b673669": {
+"dt": "2027-01-28T23:30:00+00:00",
+"name": "Tokyo CPI ex Fresh Food (YoY)",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"054b5efe-84e2-4cc2-a453-7022e170d210": {
+"dt": "2027-01-28T23:30:00+00:00",
+"name": "Unemployment Rate",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"ab14c54f-c36f-49d0-a39e-2a53f6371955": {
+"dt": "2027-01-28T23:50:00+00:00",
+"name": "Industrial Production (MoM)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"b195a60f-2914-4805-95b3-a943f2f58c02": {
+"dt": "2027-01-28T23:50:00+00:00",
+"name": "Industrial Production (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"95668a72-d1a3-4257-a518-936c00d859ea": {
+"dt": "2027-01-29T05:00:00+00:00",
+"name": "Annualized Housing Starts",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"38e77f2c-74c7-442b-a562-2ecbdd8692d2": {
+"dt": "2027-01-29T05:00:00+00:00",
+"name": "Construction Orders (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"123bc18d-26a3-4544-b79c-52d2d80a91bf": {
+"dt": "2027-01-29T05:00:00+00:00",
+"name": "Housing Starts (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"19522570-11f3-46b1-b198-d3fd9fc4ab4b": {
+"dt": "2027-01-29T13:30:00+00:00",
+"name": "Core Personal Consumption Expenditures - Price Index (MoM)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"f9ed2f83-9c52-4096-83d6-e79f61bfe4ea": {
+"dt": "2027-01-29T13:30:00+00:00",
+"name": "Core Personal Consumption Expenditures - Price Index (YoY)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"5f95f1dc-f21f-48a3-a23f-c79e5fd071d8": {
+"dt": "2027-01-29T13:30:00+00:00",
+"name": "Employment Cost Index",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"f2f88849-79db-41ae-b45c-2c420d8f5e93": {
+"dt": "2027-01-29T13:30:00+00:00",
+"name": "Personal Consumption Expenditures - Price Index (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"a6be6618-5c33-4c16-ba1a-9a022191687f": {
+"dt": "2027-01-29T13:30:00+00:00",
+"name": "Personal Consumption Expenditures - Price Index (YoY)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"777da7ae-a4aa-4be2-8cbd-65f84c3c21bb": {
+"dt": "2027-01-29T13:30:00+00:00",
+"name": "Personal Income (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"75d0a76c-db0b-4f2b-acd8-6b892d2aca46": {
+"dt": "2027-01-29T13:30:00+00:00",
+"name": "Personal Spending",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"1f4a3fff-939e-4e4a-9329-32ba67b982e4": {
+"dt": "2027-01-29T14:45:00+00:00",
+"name": "Chicago PMI",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"797c137e-3637-4b79-b24f-f502015f4773": {
+"dt": "2027-01-29T18:00:00+00:00",
+"name": "Baker Hughes US Oil Rig Count",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"9811796b-4acf-46b2-9497-ffa3e231419e": {
+"dt": "2027-01-29T20:30:00+00:00",
+"name": "CFTC JPY NC Net Positions",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"4b301edd-f941-4c68-bb7f-359b4b8ade1d": {
+"dt": "2027-01-29T20:30:00+00:00",
+"name": "CFTC Gold NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"e8e2aed6-0284-41bc-bb8b-5df5fb0e8368": {
+"dt": "2027-01-29T20:30:00+00:00",
+"name": "CFTC Oil NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"ce7917e9-346e-4f2d-bf7f-a3965c93f053": {
+"dt": "2027-01-29T20:30:00+00:00",
+"name": "CFTC S&P 500 NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"ce03aab3-3308-40d4-9c56-0e1c0e02afe7": {
+"dt": "2027-01-31T23:50:00+00:00",
+"name": "BoJ Summary of Opinions",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"10ea9cd5-3d40-48f6-8c1a-339b2dc23bfa": {
+"dt": "2027-01-31T23:50:00+00:00",
+"name": "Large Retailer Sales",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"cbdbe3e0-d55b-44d2-8c10-ceb06276beba": {
+"dt": "2027-01-31T23:50:00+00:00",
+"name": "Retail Trade (YoY)",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"1a750efa-d116-4f2d-9e9b-f9c4ab47dbba": {
+"dt": "2027-01-31T23:50:00+00:00",
+"name": "Retail Trade s.a (MoM)",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"a040d732-dfdb-49e3-a722-596664677de3": {
+"dt": "2027-02-01T00:00:00+00:00",
+"name": "Trade Balance",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"1424fcbf-38ee-4dce-8e39-a0349b7329b3": {
+"dt": "2027-02-01T00:30:00+00:00",
+"name": "Jibun Bank Manufacturing PMI",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"5108b697-5c39-454d-8be4-4fb022bfdb51": {
+"dt": "2027-02-01T00:30:00+00:00",
+"name": "S&P Global Manufacturing PMI",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"ecabc8f1-6d75-4adc-84fe-e14ebcfe7823": {
+"dt": "2027-02-01T14:45:00+00:00",
+"name": "S&P Global Manufacturing PMI",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"0eedb38d-f2d7-49d4-8e72-a6bd0bc9b4ff": {
+"dt": "2027-02-01T15:00:00+00:00",
+"name": "Construction Spending (MoM)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"06652b90-2b30-49a6-9b9b-cb81d1b0420c": {
+"dt": "2027-02-01T15:00:00+00:00",
+"name": "ISM Manufacturing Employment Index",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"9bb0074e-2868-45e7-ae1f-307e5821e03f": {
+"dt": "2027-02-01T15:00:00+00:00",
+"name": "ISM Manufacturing New Orders Index",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"fd1d7305-43da-470c-b1ca-4685e54d4822": {
+"dt": "2027-02-01T15:00:00+00:00",
+"name": "ISM Manufacturing PMI",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"da24e5c4-b22a-41e4-8b58-ba5b55f806a9": {
+"dt": "2027-02-01T15:00:00+00:00",
+"name": "ISM Manufacturing Prices Paid",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"965308ae-b151-4def-87ae-ec49eb35686e": {
+"dt": "2027-02-01T16:30:00+00:00",
+"name": "3-Month Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"9bae3a96-e9db-4f52-ba4d-8f5809ead647": {
+"dt": "2027-02-01T16:30:00+00:00",
+"name": "6-Month Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"a03e3c0c-5fac-4890-8b71-017e9ac06932": {
+"dt": "2027-02-01T19:00:00+00:00",
+"name": "Loan Officer Survey",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"c65afb61-f968-4cac-8c40-d1d8c7129980": {
+"dt": "2027-02-01T23:50:00+00:00",
+"name": "Monetary Base (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"e9e9f700-f239-4d8f-ac96-78ef95a857b3": {
+"dt": "2027-02-02T03:35:00+00:00",
+"name": "10-y Bond Auction",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"aea0f3ac-60e5-4b11-aed5-8f56c833c45c": {
+"dt": "2027-02-02T13:55:00+00:00",
+"name": "Redbook Index (YoY)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"019fecc7-0cb1-4ce8-957b-cd12b1e13d29": {
+"dt": "2027-02-02T15:00:00+00:00",
+"name": "Factory Orders (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"d9144b95-8e48-4a33-93ee-6dadde3996df": {
+"dt": "2027-02-02T15:00:00+00:00",
+"name": "JOLTS Job Openings",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"457d7161-561a-4134-8801-1980087a9ffd": {
+"dt": "2027-02-02T15:00:00+00:00",
+"name": "RealClearMarkets/TIPP Economic Optimism (MoM)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"1d1ab309-b795-45fb-be54-8c7d6715ac56": {
+"dt": "2027-02-02T20:30:00+00:00",
+"name": "Total Vehicle Sales",
+"impact": "LOW",
+"cur": "USD",
+"tentative": true
+},
+"84e813e9-433a-4b8d-b0e8-008497e7e8fb": {
+"dt": "2027-02-02T21:00:00+00:00",
+"name": "FX Reserves",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"1e87714f-149a-4689-ad2a-8d37ffcf69b5": {
+"dt": "2027-02-02T21:30:00+00:00",
+"name": "API Weekly Crude Oil Stock",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"18bc3524-d841-4812-af95-b707492b02ca": {
+"dt": "2027-02-02T23:00:00+00:00",
+"name": "Consumer Price Index Growth (MoM)",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"bd9d47af-6fb1-4f70-a50f-80b0c64b3da4": {
+"dt": "2027-02-02T23:00:00+00:00",
+"name": "Consumer Price Index Growth (YoY)",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"7069ed78-b7ef-488e-9bf9-7fa4dd63793e": {
+"dt": "2027-02-03T00:30:00+00:00",
+"name": "Jibun Bank Services PMI",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"3a227394-3f42-4570-a6e4-6b485c0586ba": {
+"dt": "2027-02-03T12:00:00+00:00",
+"name": "MBA Mortgage Applications",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"9156fc30-bbb8-4ed4-94b9-938e02d94af0": {
+"dt": "2027-02-03T13:15:00+00:00",
+"name": "ADP Employment Change",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"c4bbbd29-e2bd-4f16-a98a-f7710f0176c1": {
+"dt": "2027-02-03T13:30:00+00:00",
+"name": "Goods and Services Trade Balance",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"b3a56652-45df-496f-8d9e-4ad5869bb6bd": {
+"dt": "2027-02-03T13:30:00+00:00",
+"name": "Goods Trade Balance",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"8b38fb8a-46f7-4195-a5f9-e1c7f14a539d": {
+"dt": "2027-02-03T14:45:00+00:00",
+"name": "S&P Global Composite PMI",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"aa79292a-a689-4c73-8113-41ed392a657a": {
+"dt": "2027-02-03T14:45:00+00:00",
+"name": "S&P Global Services PMI",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"3907b4b7-f1c3-479d-bfbb-55788db71b4d": {
+"dt": "2027-02-03T15:00:00+00:00",
+"name": "ISM Services Employment Index",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"3fe6bf70-c1e3-4f14-b1c2-f3810fff9006": {
+"dt": "2027-02-03T15:00:00+00:00",
+"name": "ISM Services New Orders Index",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"fea55812-d24b-459b-81be-57b6668d0801": {
+"dt": "2027-02-03T15:00:00+00:00",
+"name": "ISM Services PMI",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"848d7dc3-7d95-4023-b55e-bd39e7ccd235": {
+"dt": "2027-02-03T15:00:00+00:00",
+"name": "ISM Services Prices Paid",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"7c98407c-ee03-46a3-8f54-082e4cdca49d": {
+"dt": "2027-02-03T15:30:00+00:00",
+"name": "EIA Crude Oil Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"67d8dde5-a89c-4feb-b4af-9b201171dd61": {
+"dt": "2027-02-03T15:30:00+00:00",
+"name": "EIA Distillate Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"4e7de999-3065-42c4-82da-7a0d33a66942": {
+"dt": "2027-02-03T15:30:00+00:00",
+"name": "EIA Gasoline Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"5c42d917-a7bb-43dc-8549-de714b3b0a2f": {
+"dt": "2027-02-03T15:30:00+00:00",
+"name": "EIA Heating Oil Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"61a096d3-e622-4a40-9054-5b7a4c84efe6": {
+"dt": "2027-02-03T23:50:00+00:00",
+"name": "Foreign Bond Investment",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"ca854d38-4bd4-4242-939f-7e57a608c6a1": {
+"dt": "2027-02-03T23:50:00+00:00",
+"name": "Foreign Investment in Japan Stocks",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"75e93e28-77d7-4544-9369-f222884a9df7": {
+"dt": "2027-02-04T05:00:00+00:00",
+"name": "Consumer Confidence Index",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"3956d342-5b34-4770-92f7-d120d3699301": {
+"dt": "2027-02-04T10:30:00+00:00",
+"name": "Challenger Job Cuts",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"d08bc0c1-8314-4af4-a642-f7b59c6790b5": {
+"dt": "2027-02-04T13:30:00+00:00",
+"name": "Continuing Jobless Claims",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"6aa83fc7-722b-48bd-817c-03e0f3a87e69": {
+"dt": "2027-02-04T13:30:00+00:00",
+"name": "Initial Jobless Claims",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"18cf3231-c806-43f7-b183-f19379b4c8cd": {
+"dt": "2027-02-04T13:30:00+00:00",
+"name": "Initial Jobless Claims 4-week average",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"bbb1724c-b9d6-4f7d-aa8d-67aceae51b94": {
+"dt": "2027-02-04T13:30:00+00:00",
+"name": "Nonfarm Productivity",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"653e32f7-3dc0-4979-9499-cf3f7c8e1eca": {
+"dt": "2027-02-04T13:30:00+00:00",
+"name": "Unit Labor Costs",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"0d5d034e-3b23-4be0-a294-d50f5ffd4011": {
+"dt": "2027-02-04T15:30:00+00:00",
+"name": "EIA Natural Gas Storage Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"a9713257-851a-4cee-8b60-472cb8bafbbe": {
+"dt": "2027-02-04T16:30:00+00:00",
+"name": "4-Week Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"4273432e-a374-4fa6-a959-9cc19cc0a2af": {
+"dt": "2027-02-04T23:00:00+00:00",
+"name": "Current Account Balance",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"c4b6f69b-d323-4cd6-8def-c945f1d23c89": {
+"dt": "2027-02-04T23:50:00+00:00",
+"name": "JP Foreign Reserves",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"b1c5058b-ee96-4346-97c4-437e82cc2dc7": {
+"dt": "2027-02-05T05:00:00+00:00",
+"name": "Coincident Index",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"8c5cd029-1318-4014-9c42-23a70d081634": {
+"dt": "2027-02-05T05:00:00+00:00",
+"name": "Leading Economic Index",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"2220cceb-ea93-4426-9855-6e88a75e9c38": {
+"dt": "2027-02-05T13:30:00+00:00",
+"name": "Average Hourly Earnings (MoM)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"aa89e6ff-6250-474d-b527-f01c1d2f65ce": {
+"dt": "2027-02-05T13:30:00+00:00",
+"name": "Average Hourly Earnings (YoY)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"5b99e778-7575-41a8-8308-be6894b14294": {
+"dt": "2027-02-05T13:30:00+00:00",
+"name": "Average Weekly Hours",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"728397b8-325b-40fe-b8a2-96d7e686c9dd": {
+"dt": "2027-02-05T13:30:00+00:00",
+"name": "Labor Force Participation Rate",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"1511ff9d-e3a7-42a7-8f19-b6d31640d020": {
+"dt": "2027-02-05T13:30:00+00:00",
+"name": "Nonfarm Payrolls",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"cf6cc1c9-b129-448d-92c0-49b347a222c8": {
+"dt": "2027-02-05T13:30:00+00:00",
+"name": "U6 Underemployment Rate",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"11aedfb4-c073-49bf-8dbe-25f35967bfb3": {
+"dt": "2027-02-05T13:30:00+00:00",
+"name": "Unemployment Rate",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"fe7901a4-0a7a-448a-a1b6-785c73c19384": {
+"dt": "2027-02-05T18:00:00+00:00",
+"name": "Baker Hughes US Oil Rig Count",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"3b8de452-7f71-4050-b97d-e95f917da3f2": {
+"dt": "2027-02-05T20:00:00+00:00",
+"name": "Consumer Credit Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"4449dd7f-6e1e-498b-ad6d-90672c46cb45": {
+"dt": "2027-02-05T20:30:00+00:00",
+"name": "CFTC JPY NC Net Positions",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"52a11c4d-b083-42d5-8f23-a209d00c2da5": {
+"dt": "2027-02-05T20:30:00+00:00",
+"name": "CFTC Gold NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"1521822b-2dce-4f0c-b640-419746c2671d": {
+"dt": "2027-02-05T20:30:00+00:00",
+"name": "CFTC Oil NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"55a6edf6-1eef-462f-9026-4ea731f455d6": {
+"dt": "2027-02-05T20:30:00+00:00",
+"name": "CFTC S&P 500 NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"4b67e58b-0008-4272-bbbd-f5501ee39e07": {
+"dt": "2027-02-06T15:00:00+00:00",
+"name": "Korean New Year ",
+"impact": "NONE",
+"cur": "KRW",
+"tentative": false
+},
+"ab552533-a7b7-4b0c-9c2a-27e26cae87a9": {
+"dt": "2027-02-07T15:00:00+00:00",
+"name": "Korean New Year ",
+"impact": "NONE",
+"cur": "KRW",
+"tentative": false
+},
+"8fbbafdf-91b2-453e-beba-09b136c0a9a7": {
+"dt": "2027-02-07T23:30:00+00:00",
+"name": "Labor Cash Earnings (YoY)",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"21a7fb54-f07f-4531-acf4-f675d6bb71e3": {
+"dt": "2027-02-07T23:50:00+00:00",
+"name": "Bank Lending (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"410399e8-a706-481c-ae84-3cc92b3099fb": {
+"dt": "2027-02-07T23:50:00+00:00",
+"name": "Current Account n.s.a.",
+"impact": "MEDIUM",
+"cur": "JPY",
+"tentative": false
+},
+"2c4e6272-30c1-4a8c-bdc0-5f09a1abb11e": {
+"dt": "2027-02-07T23:50:00+00:00",
+"name": "Trade Balance - BOP Basis",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"08aeed46-883e-4eb4-bb55-5ace4a9e01c6": {
+"dt": "2027-02-08T05:00:00+00:00",
+"name": "Eco Watchers Survey: Current",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"7abdfdb0-8127-4d12-b673-8463dc58e5ca": {
+"dt": "2027-02-08T05:00:00+00:00",
+"name": "Eco Watchers Survey: Outlook",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"8a90f85c-f8de-4c8e-957b-8e2397a9f741": {
+"dt": "2027-02-08T16:30:00+00:00",
+"name": "3-Month Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"13769ea3-1d61-4afa-99de-360e912626ec": {
+"dt": "2027-02-08T16:30:00+00:00",
+"name": "6-Month Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"98c123ca-dd3f-4c25-a319-def0ece2c62a": {
+"dt": "2027-02-08T23:30:00+00:00",
+"name": "Overall Household Spending (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"d41943ae-148a-4784-9c17-fffa672c0c84": {
+"dt": "2027-02-08T23:50:00+00:00",
+"name": "Money Supply M2+CD (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"8557bd90-8eaf-418d-8130-b8105cab3738": {
+"dt": "2027-02-09T06:00:00+00:00",
+"name": "Machine Tool Orders (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"6a8b60b7-0f4e-498b-b72e-f337d45a96ae": {
+"dt": "2027-02-09T11:00:00+00:00",
+"name": "NFIB Business Optimism Index",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"8cb153b9-cb58-4b13-98ee-1a28963006cf": {
+"dt": "2027-02-09T13:15:00+00:00",
+"name": "ADP Employment Change 4-week average",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"accaadc1-a988-4a15-9e3f-6ad3c64b9861": {
+"dt": "2027-02-09T13:55:00+00:00",
+"name": "Redbook Index (YoY)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"325c2819-938c-4576-9f07-b048ee727c03": {
+"dt": "2027-02-09T18:00:00+00:00",
+"name": "3-Year Note Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"bb81207d-0def-469c-860e-1f04feb25870": {
+"dt": "2027-02-09T21:30:00+00:00",
+"name": "API Weekly Crude Oil Stock",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"f2fd4772-4ff0-4347-aeac-153d37b22131": {
+"dt": "2027-02-09T23:50:00+00:00",
+"name": "Producer Price Index (MoM)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"faf3edb2-0804-4107-96cf-964bf434e092": {
+"dt": "2027-02-09T23:50:00+00:00",
+"name": "Producer Price Index (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"65810e6d-bf5d-4135-86ab-31f223b05441": {
+"dt": "2027-02-10T12:00:00+00:00",
+"name": "MBA Mortgage Applications",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"b11cccd2-3411-49f5-ac50-6ef10751d6b7": {
+"dt": "2027-02-10T15:00:00+00:00",
+"name": "National Foundation Day",
+"impact": "NONE",
+"cur": "JPY",
+"tentative": false
+},
+"c5df3857-71e0-43f4-8718-a2c4b360cf95": {
+"dt": "2027-02-10T15:00:00+00:00",
+"name": "Business Inventories",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"3f4c7ac3-79f1-47f8-8225-667635c7498b": {
+"dt": "2027-02-10T15:30:00+00:00",
+"name": "EIA Crude Oil Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"49aa4d72-3e6c-48b1-be05-fd2a1fe70b8b": {
+"dt": "2027-02-10T15:30:00+00:00",
+"name": "EIA Distillate Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"c930dffa-2a47-4fda-9981-fe01e4d1beb8": {
+"dt": "2027-02-10T15:30:00+00:00",
+"name": "EIA Gasoline Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"b9763f11-8df0-44cc-afd6-ef93dae5f77d": {
+"dt": "2027-02-10T15:30:00+00:00",
+"name": "EIA Heating Oil Stocks Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"4d3138ce-e4a1-4a0e-9abd-17c03f5b01a7": {
+"dt": "2027-02-10T17:00:00+00:00",
+"name": "USDA WASDE Report",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"a3f05b05-dbd2-4956-b12f-08c0e929c6d0": {
+"dt": "2027-02-10T18:00:00+00:00",
+"name": "10-Year Note Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"12072493-ce29-48f2-967c-a90f42a54a8d": {
+"dt": "2027-02-10T23:50:00+00:00",
+"name": "Foreign Bond Investment",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"97169113-ad7d-4821-9f8e-cec50db7eff1": {
+"dt": "2027-02-10T23:50:00+00:00",
+"name": "Foreign Investment in Japan Stocks",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"51d66c91-5359-4583-82a4-6400f9463f30": {
+"dt": "2027-02-11T13:30:00+00:00",
+"name": "Consumer Price Index (MoM)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"3a3d2bb2-1ffa-41f2-9689-21a7a871b85d": {
+"dt": "2027-02-11T13:30:00+00:00",
+"name": "Consumer Price Index (YoY)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"81bb5ef2-7507-4f5d-9379-56c91e3ab7e8": {
+"dt": "2027-02-11T13:30:00+00:00",
+"name": "Consumer Price Index Core s.a",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"c244c128-615f-4838-b409-2bc9985af794": {
+"dt": "2027-02-11T13:30:00+00:00",
+"name": "Consumer Price Index ex Food & Energy (MoM)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"83022d4a-d90a-4fcd-ab52-adaac854f669": {
+"dt": "2027-02-11T13:30:00+00:00",
+"name": "Consumer Price Index ex Food & Energy (YoY)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"66c26d50-d0c0-4bed-bcd5-830b996ce3de": {
+"dt": "2027-02-11T13:30:00+00:00",
+"name": "Consumer Price Index n.s.a (MoM)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"694357b4-2c75-4fd2-9570-ef796e17e25c": {
+"dt": "2027-02-11T13:30:00+00:00",
+"name": "Continuing Jobless Claims",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"43c4180a-989b-47bc-b8c6-2c3cc67687d9": {
+"dt": "2027-02-11T13:30:00+00:00",
+"name": "Initial Jobless Claims",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"b8fb7887-0304-47c6-9f15-a87a07bb34c4": {
+"dt": "2027-02-11T13:30:00+00:00",
+"name": "Initial Jobless Claims 4-week average",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"ebb70058-aacf-4fa4-90f8-4a96136c8aec": {
+"dt": "2027-02-11T15:00:00+00:00",
+"name": "Wholesale Inventories",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"451be686-1553-40fd-9c47-1c263ddee08a": {
+"dt": "2027-02-11T15:30:00+00:00",
+"name": "EIA Natural Gas Storage Change",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"f6a905a0-3645-49a8-b219-6d1922fc464e": {
+"dt": "2027-02-11T16:30:00+00:00",
+"name": "4-Week Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"f38eddc5-9e7b-4a99-922b-5a47b98768e5": {
+"dt": "2027-02-11T18:00:00+00:00",
+"name": "30-Year Bond Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"37fa2c8d-ce7f-4544-8afd-59c161353740": {
+"dt": "2027-02-11T19:00:00+00:00",
+"name": "Monthly Budget Statement",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"b81e7893-c37e-4ae6-9a35-b81ab35bd4f2": {
+"dt": "2027-02-12T04:30:00+00:00",
+"name": "Capacity Utilization",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"7140eb92-0a60-4288-b57f-1a9b9c911739": {
+"dt": "2027-02-12T04:30:00+00:00",
+"name": "Industrial Production (MoM)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"de84e380-dd21-44ce-84e8-9f2540b3cee2": {
+"dt": "2027-02-12T04:30:00+00:00",
+"name": "Industrial Production (YoY)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"a524d18b-803f-4de2-be84-9af6a64cfe3e": {
+"dt": "2027-02-12T13:30:00+00:00",
+"name": "Export Price Index (MoM)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"3cf3eeb7-750a-47b9-914f-20f9c5c4ba0b": {
+"dt": "2027-02-12T13:30:00+00:00",
+"name": "Export Price Index (YoY)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"8ef5f232-1a8b-4b95-b1c7-58567a429a6f": {
+"dt": "2027-02-12T13:30:00+00:00",
+"name": "Import Price Index (MoM)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"7f1d4538-db5b-47c0-a9e1-ab2cc3bc3f31": {
+"dt": "2027-02-12T13:30:00+00:00",
+"name": "Import Price Index (YoY)",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"245eb830-dd32-46d2-8dcb-249f2753463d": {
+"dt": "2027-02-12T13:30:00+00:00",
+"name": "Producer Price Index (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"f9ae11a6-6e57-48ea-aa14-a6cf519e02d6": {
+"dt": "2027-02-12T13:30:00+00:00",
+"name": "Producer Price Index (YoY)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"f9898fb5-c2cf-4e46-91fa-2683c4ace34d": {
+"dt": "2027-02-12T13:30:00+00:00",
+"name": "Producer Price Index ex Food & Energy (MoM)",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"65e1d11f-ac3e-4c6e-b062-559d84e1c400": {
+"dt": "2027-02-12T13:30:00+00:00",
+"name": "Producer Price Index ex Food & Energy (YoY)",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"65684363-3cff-4430-ba07-283badd1e44f": {
+"dt": "2027-02-12T15:00:00+00:00",
+"name": "Michigan Consumer Expectations Index",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"711e7c80-db0f-4453-a4d1-9305d99d8991": {
+"dt": "2027-02-12T15:00:00+00:00",
+"name": "Michigan Consumer Sentiment Index",
+"impact": "HIGH",
+"cur": "USD",
+"tentative": false
+},
+"69dbcbf7-bb23-4ebe-a3c3-ca26e3dee50f": {
+"dt": "2027-02-12T15:00:00+00:00",
+"name": "UoM 1-year Consumer Inflation Expectations",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"c4686b67-dabc-4786-902e-db0b4b409d43": {
+"dt": "2027-02-12T15:00:00+00:00",
+"name": "UoM 5-year Consumer Inflation Expectation",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"ae9c383b-4605-4bc2-9831-fe76e22409d7": {
+"dt": "2027-02-12T18:00:00+00:00",
+"name": "Baker Hughes US Oil Rig Count",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"51481386-2faa-43e1-aabc-038ebe531b2b": {
+"dt": "2027-02-12T20:30:00+00:00",
+"name": "CFTC JPY NC Net Positions",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"0c880099-d332-4a92-8659-cbdd8d0b66f0": {
+"dt": "2027-02-12T20:30:00+00:00",
+"name": "CFTC Gold NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"df1f95ba-1196-44b3-be5a-8953047fbae2": {
+"dt": "2027-02-12T20:30:00+00:00",
+"name": "CFTC Oil NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"8a1fd077-ebf1-4405-ba86-330bcf03912c": {
+"dt": "2027-02-12T20:30:00+00:00",
+"name": "CFTC S&P 500 NC Net Positions",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"bc4cffb0-cd97-4042-8da1-9814dab77d9d": {
+"dt": "2027-02-14T23:00:00+00:00",
+"name": "Unemployment Rate",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"ce033e79-edd1-4ff3-a813-a7ac5c02e3b4": {
+"dt": "2027-02-14T23:55:00+00:00",
+"name": "Trade Balance",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+}
+}
+}

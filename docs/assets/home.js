@@ -13,9 +13,15 @@
      var q=t && panel.querySelector('.qtab[data-t="'+t+'"]'); if(q) q.click(); }
    var nw=document.querySelector('.navwrap'); if(nw) window.scrollTo(0, nw.offsetTop);
  });
+ function failed(message){
+   root.querySelector('#hmAsof').textContent=message+' 새로고침해 주세요.';
+   root.querySelector('#hmTm').hidden=true;
+   root.querySelector('.hm-lg').hidden=true;
+   if(!DATA) root.querySelector('#hmIx').hidden=true;
+ }
  function d3ready(cb){ if(window.d3) return cb();
    var s=document.createElement('script'); s.src='https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js';
-   s.onload=cb; s.onerror=function(){ var a=document.getElementById('hmAsof'); if(a) a.textContent='히트맵을 불러오지 못했습니다.'; };
+   s.onload=cb; s.onerror=function(){ failed('히트맵을 불러오지 못했습니다.'); };
    document.head.appendChild(s); }
  function num(x){ var a=Math.abs(x); return a>=1000?Math.round(x).toLocaleString('en-US'):a>=100?x.toFixed(1):x.toFixed(2); }
  function chips(){ var el=document.getElementById('hmIx'); if(!el||!DATA.idx) return;
@@ -51,14 +57,14 @@
    });
  }
  fetch('/stock_news_mailer/treemap.json?t='+Date.now()).then(function(r){ if(!r.ok) throw 0; return r.json(); })
-  .then(function(d){ DATA=d; chips();
+  .then(function(d){ if(!d || !d.rows || !d.rows.length) throw 0; DATA=d; chips();
     // 'HH:MM 갱신 · 시세 HH:MM 기준' — 장이 닫혀 있으면 시세 시각은 마지막 거래 시각에 머문다
     var s=d.asof||'', b=d.built||'', a=document.getElementById('hmAsof');
     function md(x){ return (+x.slice(5,7))+'/'+(+x.slice(8,10)); }
     if(a&&b) a.textContent=md(b)+' '+b.slice(11,16)+' 갱신 · 시세 '+(s.slice(0,10)===b.slice(0,10)?'':md(s)+' ')+s.slice(11,16)+' 기준';
     else if(a&&s) a.textContent=md(s)+' '+s.slice(11,16)+' 기준 · 매시 갱신';
     d3ready(function(){ draw(true); }); })
-  .catch(function(){ var a=document.getElementById('hmAsof'); if(a) a.textContent='히트맵 데이터를 불러오지 못했습니다.'; });
+  .catch(function(){ failed('시세 데이터를 불러오지 못했습니다.'); });
  var tm; window.addEventListener('resize',function(){ clearTimeout(tm); tm=setTimeout(function(){ draw(false); },150); });
  document.addEventListener('click',function(ev){       // 홈 탭으로 돌아오거나 테마를 바꾸면 다시 그림
    if(ev.target.closest('.nav-t,#theme')) setTimeout(function(){ draw(true); },0); });

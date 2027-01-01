@@ -57,14 +57,14 @@
 | `sec.py` | SEC EDGAR 접근 헬퍼(CIK 조회, 8-K 보도자료 본문) | 사람 |
 | `news_brief.py` + `topic_briefing.py`/`realestate_briefing.py`/`trump_briefing.py` | 뉴스 수집·요약 공통 엔진(`news_brief.py`) + 주제별 설정 3종(쿼리·피드·문구만 다름) | 사람 |
 | `fundamentals.py` | SEC XBRL 기반 성장주 스코어 산출, 10-K 정성 분석 | 사람 |
-| `econ_results.py` | FXStreet 경제지표 실제/예상/이전 수집 | 사람 |
+| `econ_results.py` | FXStreet 경제지표 일정 및 실제/예상/이전 수집 | 사람 |
 | `rwa.py` | Ostium 온체인 포지션(주식·지수·원자재) 집계 | 사람 |
 | `whales.py` | Hyperliquid 고래 포지션 집계 | 사람 |
 | `publish_site.py` | 호환 파사드. 실제 구현은 `render/` 패키지이며, 기존 `import publish_site` 경로를 유지하기 위해 재노출만 한다 | 사람 |
 | `render/` | 정적 사이트 렌더링 구현(`publish_site.py`가 위임). `config.py`(경로·상수) · `common.py`(공용 헬퍼) · `parse.py`(본문 파싱) · `files.py`(저장/로드) · `layout.py`(페이지 셸·CSS·`render_html`) · `schedule.py`(경제지표 일정) · `earnings.py`(실적 탭) · `news.py`(뉴스 카드) · `growth.py`(성장주 탭) · `rwamap.py`(지도 탭) · `archive.py`(아카이브 인덱스) · `assets.py`(정적 자산 기록) · `clock.py`(현재 시각) · `publish.py`(발행/재렌더링) | 사람 |
 | `notify.py` | 브리핑 완료 알림(앱 푸시 + 선택 이메일) | 사람 |
 | `push_send.py` | Firestore 구독자에게 Web Push 발송 | 사람 |
-| `data/` | 수집 원문(`*.txt`)·시세(`*.quotes.json`)·재무(`fundamentals.json`)·경제지표(`econ_results.json`) | **생성물**, 봇이 커밋(직접 편집하지 않음). 단 `data/econ/YYYY-MM.csv`(캘린더 원본)는 사람이 월별로 추가 |
+| `data/` | 수집 원문(`*.txt`)·시세(`*.quotes.json`)·재무(`fundamentals.json`)·경제지표(`econ_results.json`) | **생성물**, 봇이 커밋(직접 편집하지 않음). `econ_calendar.json`은 브리핑 발행 시 갱신하며 기존 월별 CSV는 과거 일정 보완용 |
 | `docs/` | GitHub Pages 산출물(`index.html`, `whales.json`, `rwamap.json`, `prices.json` 등) + 수작업 자산(`goal-app.js`, `push.js`, `sw.js`, `manifest.webmanifest`, `flags/`, `assets/`) | 산출물은 **생성물**(봇이 커밋, 직접 편집하지 않음). `goal-app.js`·`push.js`·`sw.js`·`manifest.webmanifest`·`flags/`·`assets/`만 사람이 직접 관리 |
 | `docs/archive/` | 회차 스냅샷(`YYYY-MM-DD-am.html` 등)과 날짜 캘린더 | **생성물**, 봇이 커밋(직접 편집하지 않음) |
 | `.github/workflows/` | `briefing.yml`(뉴스 브리핑) · `earnings-refresh.yml`(실적) · `map-refresh.yml`(지도) | 사람 |
@@ -89,7 +89,7 @@ DRY_RUN=1 python main.py     # 발송·발행 없이 본문만 콘솔에 출력�
 python main.py refresh                    # LLM 없이 실적·시세·보고서만 갱신 후 재렌더
 python rwa.py refresh                     # 주식·지수·원자재 포지션 스냅샷
 python whales.py refresh                  # Hyperliquid 고래 스냅샷
-python econ_results.py                    # 경제지표 실제/예상/이전 수집
+python econ_results.py                    # 경제지표 일정 및 실제/예상/이전 수집
 python tools/store.py stats               # 브리핑 SQLite 색인 현황
 python tests/golden_render.py <out_dir>   # 골든 렌더(회귀 확인용, 아래 "검증 방법" 참고)
 ```
@@ -142,7 +142,7 @@ python tests/golden_render.py <out_dir>   # 골든 렌더(회귀 확인용, 아�
 | 하고 싶은 것 | 건드릴 곳 |
 |---|---|
 | 주식/코인 티커 추가 | `settings.py`의 `STOCK_TICKERS`/`CRYPTO_TICKERS` 기본값과 `TICKER_NAMES`; 배지 색은 `render/config.py`의 `TICKER_COLORS`, 한글명은 `_TICKER_KO` |
-| 경제지표 캘린더 월 추가 | `data/econ/YYYY-MM.csv` 새로 추가; 이벤트명 한글 번역은 `render/schedule.py`의 `_ECON_KO` |
+| 경제지표 캘린더 갱신 | `econ_results.refresh()` 자동 실행. 번역과 설명은 `render/schedule.py`의 `_ECON_KO`와 `_GUIDE` |
 | 지표 노출 국가 변경 | `render/config.py`의 `_ECON_CCY`(현재 미국·한국·일본만 화이트리스트) |
 | 뉴스 파트/탭 추가 | `render/config.py`의 `PARTS`, `TABS`, `HERO_PARTS` |
 | 화면 스타일 변경 | `render/layout.py`의 `CSS`(빌드 시 `docs/assets/site.css`로 기록됨) |
@@ -213,7 +213,7 @@ flowchart LR
 | `sec.py` | SEC EDGAR 공개 API | CIK 조회, 최근 8-K(Item 2.02) 보도자료 본문 추출 | CIK, 8-K 본문 |
 | `news_brief.py` (+ `topic_briefing.py`, `realestate_briefing.py`, `trump_briefing.py`) | Google News RSS + 언론사 RSS | 발견(폭넓은 쿼리) → 근거(언론사 리드 문단) → 2단계 요약. 주제 모듈은 **설정만** 담고 로직은 공유 | 섹션 텍스트 |
 | `fundamentals.py` | SEC XBRL companyfacts, 10-K | 태그 드리프트 보정, Q4 유도(연간−3분기), TTM, 성장 스코어 | `data/fundamentals.json`, `data/qual_cache.json` |
-| `econ_results.py` | FXStreet 캘린더 API | 높음(HIGH) 지표만, CSV `Id`와 API `id` **정확 매칭**, 단위(`%`,`$`)·배수(`K/M/B`) 조립 | `data/econ_results.json` |
+| `econ_results.py` | FXStreet 캘린더 API | 미국·한국·일본 일정을 저장하고 HIGH 발표 결과를 이벤트 ID로 연결 | `data/econ_calendar.json`, `data/econ_results.json` |
 | `whales.py` | Hyperliquid leaderboard · clearinghouseState | 상위 90 지갑 선별(자산+누적 PnL) → 코인별 롱/숏/레버 집계 | `docs/whales.json` |
 | `rwa.py` | Ostium 서브그래프(Arbitrum) | 1,000건 페이지네이션, `USD = collateral/1e6 × leverage/100`, 카테고리 분류(주식·지수·원자재·암호화폐), 외환·채권 제외 | `docs/rwamap.json` |
 | `publish_site.py` (→ `render/`) | `data/*` | 호환 파사드(`publish_site.py`)가 실제 구현체인 `render/` 패키지로 위임해 서버사이드 HTML 렌더(UTC→KST, 탭·아카이브·일정·지도·성장주) | `docs/**/*.html` |
@@ -360,3 +360,12 @@ diff -rq /tmp/golden/before /tmp/golden/after       # 비어 있으면 회귀 �
 ---
 
 개인 학습·사용 목적의 프로젝트입니다. 뉴스 요약과 수치는 투자 조언이 아닙니다.
+
+
+## 일정 자동 갱신과 브리핑 읽기
+
+- 기존 Daily Briefing 작업이 사이트 발행 전에 FXStreet API에서 지난 9일과 향후 45일을 주 단위로 조회한다. 별도 인증 키나 월별 CSV 추가는 필요 없다. 일정만 수집하려면 `python econ_results.py`를 실행한다. 사이트 화면에는 다음 발행이나 재빌드 때 반영된다.
+- 기간 경계는 UTC 자정이며 달력 표시는 한국 시간이다. 성공한 구간에서는 취소된 일정을 제거한다. 실패한 구간은 이전 데이터를 유지하고 홈과 일정 탭에 경고한다. 자동 수집 기록이 없는 구간에서는 기존 CSV를 읽는다. NYSE 휴장·조기 폐장 표는 `render/config.py`에서 별도로 관리한다.
+- 홈의 주간 경제 흐름은 발행일을 포함한 최근 7일을 집계한다. 날짜별 요약이 2일 이상이고 AI를 사용할 수 있으면 회차당 한 번 주간 요약을 요청한다. 응답이 없으면 주요 주제의 첫 기사와 마지막 기사 제목, 날짜별 요약을 보여준다. 경제·코인시장·부동산의 쉬운 설명은 기존 기사 요약 요청에 포함한다.
+- `render/insights.py`의 연결 규칙은 기사에 나온 용어와 해당 회차의 해외주식 티커를 비교해 관련 종목으로 이동하는 버튼을 만든다. 종목을 추가할 때 필요하면 연결 규칙도 확장한다.
+- 브라우저 검증은 시스템 Chromium과 Python Playwright가 있는 환경에서 `python -m pytest -q tests/test_briefing_browser.py`로 실행한다. API 응답을 대체하고 로컬 자산만 사용한다.

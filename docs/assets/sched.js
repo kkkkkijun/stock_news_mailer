@@ -17,9 +17,9 @@ document.querySelectorAll('.cal').forEach(function(cal){
     return (t.getMonth()+1)+'월 '+t.getDate()+'일 ('+WD[t.getDay()]+')'; }
   function pick(d){
     sel=d;
-    cal.querySelectorAll('.cal-c.sel').forEach(function(x){ x.classList.remove('sel'); });
+    cal.querySelectorAll('.cal-c.sel').forEach(function(x){ x.classList.remove('sel'); x.setAttribute('aria-pressed','false'); });
     var c=cal.querySelector('.cal-c[data-d="'+d+'"]');
-    if(c) c.classList.add('sel');
+    if(c){ c.classList.add('sel'); c.setAttribute('aria-pressed','true'); }
     var shown=false;
     dets.forEach(function(x){
       var on=x.getAttribute('data-d')===d;
@@ -52,11 +52,15 @@ document.querySelectorAll('.cal').forEach(function(cal){
   navs.forEach(function(b){ b.addEventListener('click', function(){
     show(idx+parseInt(b.getAttribute('data-dir'),10)); }); });
   cal.querySelectorAll('.cal-c[data-d]').forEach(function(c){
+    c.setAttribute('aria-pressed','false');
+    c.setAttribute('aria-label',label(c.dataset.d)+' '+c.textContent.slice(String(+c.dataset.d.slice(-2)).length));
     c.addEventListener('click', function(){ pick(c.getAttribute('data-d')); });
   });
   cal.querySelectorAll('.imp-chip[data-k]').forEach(function(ch){
+    ch.setAttribute('aria-pressed','false');
     ch.addEventListener('click', function(){
       ch.classList.toggle('on');
+      ch.setAttribute('aria-pressed',String(ch.classList.contains('on')));
       cal.classList.toggle('s-'+ch.getAttribute('data-k'), ch.classList.contains('on'));
       mark(); if(sel) pick(sel);
     });
