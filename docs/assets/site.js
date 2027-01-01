@@ -2,8 +2,6 @@
 (function(){
   var t=document.getElementById('top');
   if(!t)return;
-  var nav=document.querySelector('.navwrap');
-  if(nav) nav.appendChild(t);
   function s(){ t.classList.toggle('show', window.pageYOffset>200); }
   window.addEventListener('scroll',s,{passive:true}); s();
   t.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
@@ -12,8 +10,6 @@
 
 (function(){
   var b=document.getElementById('theme'); if(!b)return;
-  var links=document.querySelector('.hd-links');
-  if(links) links.appendChild(b);
   function ic(){ b.textContent =
     document.documentElement.getAttribute('data-theme')==='dark' ? '☀️' : '🌙'; }
   ic();

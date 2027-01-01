@@ -5,14 +5,10 @@ document.querySelectorAll('.nav-t').forEach(function(b){
   b.addEventListener('click', function(){
     document.querySelectorAll('.nav-t').forEach(function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false');});
     b.setAttribute('aria-pressed','true');
-    var bar=b.parentElement;
-    if(bar.scrollWidth>bar.clientWidth) bar.scrollLeft+=b.getBoundingClientRect().left-bar.getBoundingClientRect().left-(bar.clientWidth-b.offsetWidth)/2;
-    var wasSticky=bar.closest('.navwrap').getBoundingClientRect().top<=1;
     document.querySelectorAll('.panel').forEach(function(x){x.classList.remove('on');});
     b.classList.add('on');
     var panel=document.getElementById(b.getAttribute('data-p'));
     panel.classList.add('on');
-    if(wasSticky) window.scrollBy(0,panel.getBoundingClientRect().top-bar.parentElement.offsetHeight);
   });
 });
 document.querySelectorAll('.sub-tab').forEach(function(b){

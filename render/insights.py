@@ -127,6 +127,6 @@ def weekly(asof, sections=()):
         first, last = min(trend), max(trend)
         comparison = (f'<p>{first:%m/%d}  {_e(trend[first])}</p>'
                       f'<p>{last:%m/%d}  {_e(trend[last])}</p>')
-    return (f'<details class="weekly"><summary><span>주간 경제 흐름</span>'
+    return (f'<details class="hm-card weekly"><summary><span>주간 경제 흐름</span>'
             f'<small>{label} · {len(daily)}일 집계</small><b>{lead}</b></summary>'
             + comparison + '<h3>날짜별 한 줄 요약</h3><ol>' + timeline + '</ol></details>')

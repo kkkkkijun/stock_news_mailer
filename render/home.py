@@ -145,7 +145,7 @@ def render_home(sections: list[tuple[str, list[str]]], qmap: dict[str, Any], now
           '<span class="hm-lg-x">크기 = 시가총액 · 매시 갱신</span></div></section>')
     return ('<div class="part hm">'
             '<div id="hmIx" class="hm-ix" aria-label="주요 지표"></div>'
-            + today + week + f'<div class="hm-two">{my}{sched}</div>' + tm + '</div>')
+            + tm + f'<div class="hm-two">{my}{sched}</div>' + today + week + '</div>')
 
 
 _HOME_JS = """<script>
