@@ -422,15 +422,6 @@
 "act_n": 0.1,
 "cons_n": null
 },
-"29611bc0-b129-4936-95b4-cf2d08478b8e": {
-"name": "ADP Employment Change",
-"dt": "2026-09-02T12:15:00Z",
-"act": "38K",
-"cons": "47K",
-"prev": "46K",
-"act_n": 38.0,
-"cons_n": 47.0
-},
 "7ac62fc5-13ab-4771-ace3-3d50ed33effe": {
 "name": "S&P Global Manufacturing PMI",
 "dt": "2026-10-23T13:45:00Z",
