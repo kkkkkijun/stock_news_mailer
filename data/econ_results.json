@@ -1155,10 +1155,10 @@
 "name": "Nonfarm Payrolls",
 "dt": "2027-01-08T13:30:00Z",
 "act": null,
-"cons": "70K",
+"cons": "-79K",
 "prev": "-6K",
 "act_n": null,
-"cons_n": 70.0
+"cons_n": -79.0
 },
 "129d2c8d-fb91-431f-9ef6-1e99bd4d723f": {
 "name": "BoJ Governor Ueda speech",
