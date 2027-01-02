@@ -1,0 +1,326 @@
+2027-01-02T17:04:31.774148+09:00
+
+[오늘의 뉴스 요약] 2027-01-02 17:00 KST
+
+💹 경제 PART
+
+[오늘 한눈에]
+오늘 한국은 지난해 수출액이 사상 최고치를 기록하며 글로벌 무역에서 4위에 오르는 성과를 달성했다.
+
+[핵심 뉴스]
+1. (성장) 작년 수출 1조2천억달러·세계 4위 반열…12월 역대 최대로 마감
+   → 지난해 한국의 수출액이 1조1천931억달러로 역대 최대를 기록했으며, 특히 반도체는 208.1% 증가하여 5천342억달러에 달하였다.
+   즉: 한국의 올해 수출 규모가 매우 커졌고, 반도체가 큰 역할을 했다.
+   (연합뉴스 · 01/01 11:54)
+2. (기타) 다음주 경제 수출 호황에 외환보유액 4천500억달러 넘었나
+   → 다음 주 한국의 외환보유액이 발표되며, 지난해 수출 호조로 11월 경상수지 흑자 기조가 이어질 것으로 보인다.
+   즉: 한국의 외환보유액이 많이 늘었고 다음 주에 자세히 알려질 것이다.
+   (연합뉴스 · 01/02 07:49)
+3. (성장) 한국 올해 수출도 청신호 …'반도체 쏠림' 극복은 과제로 떠올라
+   → 올해 한국의 수출은 강세를 지속할 것으로 보이나 반도체 의존도가 높아 우려도 있으며, 기존 주력산업의 경쟁력을 키울 필요성이 대두되고 있다.
+   즉: 한국의 수출이 계속 증가할 것으로 예상되지만, 반도체에 너무 의존하는 것은 걱정이다.
+   (매일경제 · 01/01 17:25)
+
+[흐름·전망]
+• 수출 증가세가 지속될지 지켜보아야 하며, 특히 반도체 시장 변동성이 한국 경제에 미치는 영향을 주목해야 한다.
+• 글로벌 AI 인프라 투자 확대가 한국 수출에 긍정적인 영향을 미칠 것으로 예상된다.
+• 기존 주력산업의 경쟁력 강화 및 새로운 수출 동력 확보가 필요하며, 이에 대한 정책 방향이 중요하다.
+
+주간 흐름: 2026년 말부터 2027년 초까지의 경제 이슈는 한국의 수출 증가에 집중되어 있습니다. 특히 반도체와 IT 제품의 수출이 크게 늘어나 지난해 1조2천억 달러의 수출 실적을 달성했습니다. 하지만 내수 부진과 고용 문제는 여전히 해결되지 않은 채로 남아 경제 전반에는 개선과 우려가 함께 존재하고 있습니다.
+
+📈 해외주식 PART
+🧭 [TSLA] 테슬라 자율주행 및 모델 Y 경쟁력 강화 소식
+
+📰 [TSLA] Watch Tesla FSD v15.2.1 handle LA downpours in nearly zero visibility
+   (Teslarati · 01/02 16:44)
+🏷 호재 | 텍사스 FSD, LA 폭우 대응 | 자율주행 기술 발전 긍정적 | 0
+🔗 https://news.google.com/rss/articles/CBMiZkFVX3lxTFBybHdqN0cyQVZyd3pwZFZVdVFtOExtNDZIUkYzckwwdWNZb3B0bDNULTZNUUpsclhFVkFSWVN5YzRMWTB6eE54RFZXdTFSYnVFNktBc2Q3SWdIMGl1dXVsa1hBX01yQQ?oc=5
+→ Tesla의 FSD v15.2.1이 LA에서 폭우 속에서도 안전하게 주행하는 모습을 보여줬습니다. 이는 자율주행 기술의 발전을 의미하며, Tesla의 경쟁력을 강화할 수 있습니다.
+
+📰 [TSLA] Tesla Model Y Overshadows Ford Mustang Mach-E, Everything Else In Q3 2026
+   (Ford Authority · 01/02 14:36)
+🏷 호재 | 테슬라 모델 Y, 포드 마하-E 압도 | 모델 Y가 경쟁차 압도 | 0
+🔗 https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdTlGdUI0MzVEMFNTRDJETml4TjhfcVdNd29qMUFqM085RlAwS0FJTFJaTWx2NENfUmRCY2pCMlFzTTM2QkRLeGJWaE90cDhkb25MZ2VyQjJjMm1PRkxuRVlZUFBtOHYzVXBuWUtuNWlBOWJyOTZaNHJmem1kYTdFaG1ha1JHUUg2TWNfSUhYZVYxS1A0V3hoUWFBMlRCMVlYbzYxcFh5NjBseVE?oc=5
+→ 테슬라 모델 Y가 2026년 3분기 동안 포드 Mustang Mach-E 및 다른 차량들을 압도하며 판매 성과를 선보였습니다. 이는 테슬라의 브랜드 경쟁력과 시장 점유율을 강하게 드러냅니다.
+
+📰 [TSLA] Tesla Optimus Latency: 55ms Action, 110ms Vision
+   (shattered.io · 01/02 13:10)
+🏷 호재 | 테슬라 옵티머스 지연 시간 공개 | 기술 발전 기대감 증대 | 0
+🔗 https://news.google.com/rss/articles/CBMihgFBVV95cUxNMXY4bXVSOW5iY29adUJ2cG9icjZXMkFJWHFCaXMyQ0gzZTNkbkd5eUZ6eTgyUXNVcktzMlNOYkxUYVF3Z0lIN2duLVNYdjBzbktFb0FXMFhWUXE2dzRDaUZmQ3E3STZBZ0ZabDV0UjBzNExlQ3RIMmVBMzFsREsxZ25jX3lsZw?oc=5
+→ 테슬라가 옵티머스 로봇의 작업 지연 시간을 공개했습니다. 이는 향후 기술 발전에 긍정적인 영향을 미칠 것으로 예상됩니다.
+
+🧭 [RDW] RDW, ESA와의 협력으로 성장 기대감 부각
+
+📰 [RDW] Can Redwire's ESA Selection Expand Its In-Orbit Servicing Business?
+   (Yahoo Finance · 12/31 20:33)
+🏷 호재 | RDW, ESA 미션으로 위성 서비스 확장 | 위성 서비스 역할 확장 | 0
+🔗 https://finance.yahoo.com/technology/articles/redwires-esa-selection-expand-orbit-113300041.html?.tsrc=rss
+→ RDW가 ESA의 RISE 미션을 위한 온보드 컴퓨터를 선정하여 위성 서비스 역할을 확장합니다. 이는 위성 생명 연장 기술을 지원하여 RDW의 비즈니스 전망에 긍정적 영향을 미칠 것으로 보입니다.
+
+📰 [RDW] SpaceX Shoots For The Moon In 2026’s Final Weekly Space Race — SPCX Slips But Beats ECHO, RDW, RKLB, FLY, LUNR And ASTS
+   (Yahoo Finance · 12/31 14:09)
+🏷 호재 | SpaceX, RDW 보유자에게 긍정적 | 우주 산업 성장과 기회 | 0
+🔗 https://stocktwits.com/news-articles/markets/equity/spacex-shoots-for-moon-2026-final-weekly-space-race-spcx-slips-beats-echo-rdw-rklb-fly-lunr-asts/cN3GvtdRaX1?.tsrc=rss
+→ Rocket Lab이 2026년에 모든 미션을 성공적으로 마치고 2027년에 100건 이상의 발사를 예약했습니다. 이는 우주 산업의 성장과 RDW의 기회를 의미합니다.
+
+📰 [RDW] Redwire Selected to Provide Onboard Computer for ESA’s First Commercial In-Orbit Servicing Mission
+   (Yahoo Finance · 12/28 21:00)
+🏷 호재 | RDW, ESA 상업 미션 컴퓨터 제공 | 계약 소식으로 회사 신뢰도 상승 | 0
+🔗 https://finance.yahoo.com/technology/articles/redwire-selected-onboard-computer-esa-120000291.html?.tsrc=rss
+→ Redwire가 유럽우주국의 첫 상업 우주 서비스 미션에 onboard 컴퓨터를 공급하게 되었다. 이 계약은 RDW의 기술력과 시장 신뢰성을 강화할 것으로 기대된다.
+
+🧭 [IREN] IREN의 전망이 부정적으로 바뀌고 있다
+
+📰 [IREN] IREN’s Bitcoin Mining Era Is Set To Wind Down Today— Can Its $6B AI Funding Gamble Pay Off?
+   (Stocktwits · 01/02 07:24)
+🏷 중립 | IREN 비트코인 채굴 시대 종료 | 비트코인 채굴 종료, AI 기대 | 0
+🔗 https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWnBFQjJjZEd4ay1xVTJLaUVnZlBwRnpiQmp6WGF1SVRpQlRxdl9UeFdrdWtYWkZfUi1xRTZOWmtJWnpzS2RVYldoQnl3cWIwRFczaVc4eW9JTWRxUHo1UTBXMldaWjlPTmxWRnZLOC1KbkpZaGp1bWV2WWFYNS11UXdlMjRRVFZTVEJlZnJpSlBKa0ZnWnBKa1BFZlNqZXp5Z2xHNlpodDNmdUVTVGpIQjk5SERiMlIycDhVOGRTS3VVMWZ0eml0Q2NmSE5FVUhqOUtfYm5pS0o0RzdyN1lmM2RB?oc=5
+→ IREN의 비트코인 채굴 시대가 오늘로 종료된다. 대신, 60억 달러 규모의 AI 자금 지원에 대한 기대가 커지고 있다.
+
+📰 [IREN] IREN Plunges 70% in 2026 — Here’s Why Analysts Are Still Backing the Stock
+   (TipRanks · 01/02 04:02)
+🏷 악재 | IREN, 2026년 70% 급락 전망 | 70% 하락 전망으로 악화 | 0
+🔗 https://news.google.com/rss/articles/CBMiogFBVV95cUxORGpBUnY0eDZEX2h4MnhtcXkxbXJYaWR5bmFyZG5vcXg0eGtWYWNYMXFZTXNwaHdSS3BtU2t2SFBxaWhmaFpuN2taeW5qYnZPVlBqWHZOdVdUZW80d2RPZWV6WWJlR3Z4dHduZlNGd1B0WGZIaWxvZXpzaUZXYjI0QWFrRUk3UWtlRlpKQXZIMkw2eGU2V0o3ZlplY2N3Wm9HeVE?oc=5
+→ IREN 주식이 2026년 70% 하락할 것이라는 예측이 나왔습니다. 그러나 일부 애널리스트들은 여전히 이 주식을 지지하고 있습니다.
+
+📰 [IREN] IREN (IREN) Challenges 150 MW Texas Grid Ruling With Formal Complaint
+   (Yahoo Finance · 01/02 03:06)
+🏷 중립 | IREN, 텍사스 grid 규정에 이의 제기 | 이의 제기 정보는 한정적이다. | 1
+🔗 https://finance.yahoo.com/energy/articles/iren-iren-challenges-150-mw-180642250.html?.tsrc=rss
+→ IREN이 텍사스 공공위원회에 ERCOT의 결정에 대한 공식 이의 제기를 했다. 이번 이의 제기는 IREN의 Childress 데이터 센터 확장의 150 MW가 기존 기준에서 제외된 것과 관련이 있다.
+
+🧭 [RKLB] 로켓랩, 이리듐 인수와 신제품으로 경쟁력 강화
+
+📰 [RKLB] Rocket Lab Stock 2027: Mar 4, Iridium Accounts Deadline
+   (FourWeekMBA · 01/02 10:34)
+🏷 중립 | RKLB 2027년 계획 관련 소식 | 직접적인 영향 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XZ0dqVWRYQUYtSXIweG1TeWdwVlNhNlRBWE80UnU5NGJncVdoZFdTb0VpakMzelB3M3lINlFpdmZHUG4xVXRHTFBzcmhBNzlvV1JwdkFkdzhzM0xaZnlLanVB?oc=5
+→ Rocket Lab의 2027년 Iridium 프로젝트 관련 기한에 대한 정보가 발표되었습니다. 이는 RKLB 보유자에게 관련 사업의 전망을 알려주는 중요한 내용입니다.
+
+📰 [RKLB] Rocket Lab Completes Iridium Acquisition, Plans Next-Generation Satellite Constellation
+   (CompositesWorld · 01/02 10:05)
+🏷 호재 | 로켓랩, 이리듐 인수 완료 | 이리듐 인수와 새로운 위성 계획 | 0
+🔗 https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM0NyZzZvT04xMTVheWhFMW1qTEZadUVpcmNoNkpZY2pXX2h0R20tdWc0NVkwbWhxVDNjX09qSzFneGg5ZGNVS3NDdUhRV2FqQ3hHVlZsNnZuSkF3TDJfdmZwOExLZXctUlZoMnJBbXQ2dE1Mc1oyV0F2eWctemtkb05DQW9IYThzajJXYUFlMmZpZS0tSTdkWW5PYTVrU2VRbzJTazRCQ1ZrOXpRd1ZVM0trRjFDSjVTTmxZVk9DZ2E?oc=5
+→ 로켓랩이 이리듐 인수를 완료하고, 차세대 위성 군집 계획을 발표했습니다. 이는 RKLB의 성장 가능성을 높이는 긍정적인 소식으로 보입니다.
+
+📰 [RKLB] Rocket Lab unveils 31.5%-efficient solar cell that cuts germanium out of the equation
+   (Energies Media · 01/02 07:14)
+🏷 호재 | 로켓랩, 31.5% 효율 태양전지 공개 | 신제품 출시로 시장 경쟁력 강화 | 0
+🔗 https://news.google.com/rss/articles/CBMifkFVX3lxTFBUSnFBZlBicnNhZ2NsdkkwZVJSZVMxYWE2WDdMdV9PNmJJelFLOENocWNFMUJaMVB0R29kQzMyY2w1TnhERUZEaDJBSVcySHN6ZVI0ODRlSE5ZQWZNdkUyZWprQU5fdVluN05TOTN1TWdMak1FbkdRaVVlMEdIZw?oc=5
+→ 로켓랩이 독일산 재료를 사용하지 않고 31.5% 효율의 태양전지를 공개했습니다. 이는 에너지 효율성을 높이고 생산비용 절감에 기여할 것으로 기대됩니다.
+
+🧭 [COHR] COHR 주가 하락과 대규모 계약 체결 혼재
+
+📰 [COHR] Coherent (COHR) Dropped, So What Is Driving Attention Now?
+   (Yahoo Finance · 01/02 03:07)
+🏷 악재 | COHR 주가 하락에 대한 우려 | 주가 하락과 규제 우려 | 1
+🔗 https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-dropped-driving-attention-180723413.html?.tsrc=rss
+→ Coherent의 주가가 5일 동안 12.8% 하락하며 주목받고 있다. 미국의 반도체 수출 규제 우려와 제조 투자 확대가 겹치면서 시장의 시선이 집중되고 있다.
+
+📰 [COHR] Coherent signs a $601 million wafer-supply deal...
+   (Pluang · 01/02 00:46)
+🏷 호재 | Coherent, 6억 달러 계약 체결 | 대규모 수주 계약 체결 | 0
+🔗 https://news.google.com/rss/articles/CBMihwFBVV95cUxQbzdwX1Y0cVlPLUVqakppR3Qtel80dTlGRFdSbUFzX2dscnBscWpHOTI0TVRKMlRjV1RDd254WjJrQWdURnRXN29sWk1qWTJRUi1WRXFQSTU5ODlhQ1VhcUhseUw1ejRqb05PNlZMQ1JOQk5SN0lOLWpPY0pXeVFpTnpBZEFOck0?oc=5
+→ Coherent가 6억 달러 규모의 웨이퍼 공급 계약을 체결했습니다. 이 계약은 향후 매출 증가에 긍정적인 영향을 미칠 것으로 예상됩니다.
+
+📰 [COHR] Coherent Is Betting $601 Million on a Chinese Supplier for Its AI Lasers
+   (Yahoo Finance · 01/02 00:18)
+🏷 중립 | COHR, 中 공급업체와 계약 체결 | 계약의 일부만 확정됨 | 1
+🔗 https://247wallst.com/investing/2027/01/01/coherent-is-betting-601-million-on-a-chinese-supplier-for-its-ai-lasers/?.tsrc=rss
+→ Coherent가 중국 공급업체와 6억 달러 규모의 레이저 웨이퍼 계약을 체결했습니다. 그러나 계약의 일부만 확정되어 향후 불확실성이 존재합니다.
+
+🧭 [AAOI] AAOI 주가 하락 지속, 희석 우려 커져
+
+📰 [AAOI] Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide
+   (Yahoo Finance · 01/01 04:53)
+🏷 악재 | AAOI, 주식 발행 확대 요청 | 주식 희석 우려로 주가 하락 | 0
+🔗 https://247wallst.com/investing/2026/12/31/applied-optoelectronics-falls-4-as-it-sets-a-shareholder-vote-to-raise-its-authorized-share-count-extending-a-31-monthly-slide/?.tsrc=rss
+→ Applied Optoelectronics가 주식 발행 확대를 요청하며 주가가 4% 하락했습니다. 이로 인해 한 달간 31%의 감소세를 보이고 있습니다.
+
+📰 [AAOI] Applied Optoelectronics Is Down 30% in a Month. What Will It Take to Get AAOI Stock Back to $42?
+   (Yahoo Finance · 01/01 00:12)
+🏷 악재 | AAOI, 한 달간 30% 하락 | 수익 하락 및 신저가 기록 | 0
+🔗 https://www.tikr.com/blog/applied-optoelectronics-is-down-28-in-a-month-what-will-it-take-to-get-aaoi-stock-back-to-42?ref=yahoofinance&tlnk=yf-261231-9q6fr5vj&.tsrc=rss
+→ Applied Optoelectronics는 지난 한 달 동안 30% 하락하여 52주 신저가를 기록했습니다. 이는 AI 하드웨어 주식의 판매 감소와 관련이 있습니다.
+
+📰 [AAOI] Lumentum's Component Business Accelerates: Can It Beat AAOI and FN?
+   (Yahoo Finance · 12/31 23:04)
+🏷 중립 | Lumentum, AI로 매출 급증 | 다른 회사 이야기라 영향 작음 | 0
+🔗 https://finance.yahoo.com/markets/stocks/articles/lumentums-component-business-accelerates-beat-140400526.html?.tsrc=rss
+→ Lumentum의 컴포넌트 사업이 AI 수요로 매출이 거의 두 배로 증가했다. AAOI와 FN도 데이터 센터에서 강력한 성장을 기록하고 있다.
+
+
+🪙 코인 PART
+🧭 [BTC-USD] 지정학적 불안에 따른 비트코인 가치 하락 지속
+
+📰 [BTC-USD] Why Is Bitcoin Dropping? US-Israeli Strikes Hit Iran
+   (Bitcoin Foundation · 01/02 16:45)
+🏷 악재 | 비트코인 가치 하락 원인 분석 | 지정학적 불안으로 가치 하락 | 0
+🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxOLWlwOVZkSWMzUlNTWDBaa3R4SGlXYW1yQy1EQk1sRER5OEdVTWNya2h6OVMzLVdIMWdzRjZoV2RoQVpsVDhBR3hMSU9lTEU3UHFpdXpIbVlKSjlEMTdFUUJjWWlLR09ZZDRrSTVqUGxVbDBSdTNVZEYyS2pGTWZ4V3dvVllMSl9iM1FGOUZPSGh1elBlNWZ5b1QzalFhUGd3RXBLMjg0SzZTY1ZQ?oc=5
+→ 미국과 이스라엘의 이란 공격이 비트코인 가격에 부정적인 영향을 미치고 있습니다. 이러한 geopolitical 상황은 BTC-USD 보유자에게 위험 요소로 작용할 수 있습니다.
+
+📰 [BTC-USD] Peter Schiff Says Bitcoin's New Year's Plunge Is An 'Ominous Start' To 2027, Warns BTC Could Be Headed For 'Another Disastrous Year'
+   (Yahoo Finance · 01/02 16:44)
+🏷 악재 | 비트코인, 2027년 불길한 시작 | 비트코인 추가 하락 경고 | 1
+🔗 https://stocktwits.com/news-articles/markets/cryptocurrency/peter-schiff-bitcoin-new-year-plunge-2027-btc-another-disastrous-year/cAuXs76RaWW?.tsrc=rss
+→ 피터 쉬프가 비트코인의 새해 하락을 언급하며, 2027년에 또 다시 큰 손실이 이어질 수 있다고 경고했습니다. 이전 경고를 무시한 투자자들은 추가 손실 전에 탈출할 기회를 가질 수 있다고 주장했습니다.
+
+📰 [BTC-USD] Coinbase’s Bitcoin Premium Index logs record 100-day negative streak
+   (Cryptonews.net · 01/02 16:39)
+🏷 악재 | 코인베이스 비트코인 프리미엄 악화 | 비트코인 프리미엄 하락 | 0
+🔗 https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfMmZ0TFFtWkQyYnFndVlsdmN0QUJIN2lRTVVqaEs0U0JaNDV1MVlTa0dKQ0gtaUwta2FqalRqS19lbXU3MXNZVFZkMXpTcHlqdFdmOUVZX0c?oc=5
+→ 코인베이스의 비트코인 프리미엄 지수가 100일 연속으로 부정적인 흐름을 기록했습니다. 이는 BTC-USD 보유자에게 우려를 낳을 수 있는 상황입니다.
+
+🧭 [ETH-USD] 이더리움 하락 우려와 서비스 확장 기대 혼재
+
+📰 [ETH-USD] Ethereum price prediction: Bearish signals point to further downside risks
+   (Traders Union · 01/02 15:13)
+🏷 악재 | 이더리움 하락 신호 발표 | 하락 신호로 추가 하락 우려 | 0
+🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ3pOcW9yTUN0OG55Rk5BSm5PWUVyZGZEUktTZ3ZjNENYekVEQ3VkQ1RYbEVMYkVNdUd2M0tpSllicG5qNWZGZVp3QllsNXNGQ2gybG5wWXVkMlFDa2c2bmtKVjhBcFNLa3MxRGo5ZDNDQzdXYkN0bXdCd3A3aWNyYTRuaG9RRTBjRnZ4VFhneF9EZDdqTTZrTGRnRWdJZXQ4VThR?oc=5
+→ 이더리움의 가격이 추가 하락할 가능성이 있다는 분석이 나왔습니다. 투자자들은 하락 신호에 주의해야 할 것으로 보입니다.
+
+📰 [ETH-USD] ENSv2 Handles New .eth Registrations on Ethereum
+   (The Defiant · 01/02 15:03)
+🏷 호재 | ENSv2, Ethereum .eth 등록 지원 | 서비스 확장으로 거래 증가 기대 | 0
+🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxQUEFGZi10d0V2ckhST2xQMzFfNUNOMjhkcDRfSHd1cjUxM2ZXQzZ2T3lrMzRmT1NHeTR1WDZFMGRlYmhKXzd2ZGpHWjVOYkFGb2k1Ni1uY18wdFRSU29rQjNkX3NpaE5GNGpGUGhfclpycHlLa0o3X3d3NnZZTW1kQkRLelpWSEo2S2Z3ekxSSDNvQQ?oc=5
+→ ENSv2가 Ethereum에서 새로운 .eth 등록을 처리합니다. 이는 이더리움 생태계의 확장과 사용자 편의성을 높이는 긍정적인 소식입니다.
+
+📰 [ETH-USD] Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative?
+   (Forex.com · 01/02 14:20)
+🏷 중립 | 비트코인, 이더리움 전망 | 의견 제시나 새로운 사실 없음 | 0
+🔗 https://news.google.com/rss/articles/CBMirwFBVV95cUxNbE5fTmViN2dnMGRyRWdZRVE5QjZBNEFrUlNTYm9XdWw1alFUSTk3UGkyZXFVZ3RBek54a05WMEdQaHpWQWVxQTlxZ0w1NmlCSmJPWFJhS05CTFNCOENxc2lldzJlUC16dnpadzVwRzhNZThnWEZEckFTdFpMR2RmMDUxOU9xa2ZmLVNCeWhCSlpwQUdsYlFnRnJrY0lFQXBGZ3R6N1hEZEdqUncyMUow?oc=5
+→ 기사에서는 연말 저점이 비트코인과 이더리움의 시장 전망에 미칠 영향에 대해 논의합니다. 두 가상 자산의 추세 변화 가능성이 언급되고 있으나, 구체적인 결정적 요소는 제시되지 않아 예측이 어렵습니다.
+
+🧭 [SOL-USD] 솔라나, 반등 기대 속 장애물 여전해
+
+📰 [SOL-USD] Could $5,000 in Avalanche or Solana Become $25,000 by 2030?
+   (Yahoo Finance · 01/02 10:41)
+🏷 중립 | 솔라나 및 아발란체 2030년 전망 | 반등 가능성 논의 중립적 | 0
+🔗 https://247wallst.com/investing/cryptocurrency/2027/01/01/could-5000-in-avalanche-or-solana-become-25000-by-2030/?.tsrc=rss
+→ 솔라나와 아발란체가 2030년까지 큰 폭의 반등이 가능할 수 있다는 분석이 나왔습니다. 두 코인은 최근 90일 동안 가치를 반으로 잃었으나 앞으로의 잠재력은 평가되고 있습니다.
+
+📰 [SOL-USD] Gemini Predicts Where Solana Could Be by the End of January
+   (Yahoo Finance · 01/02 04:46)
+🏷 중립 | 솔라나, 1월 목표치 기대 | 반등 예측과 장애물 동시 존재 | 0
+🔗 https://247wallst.com/investing/cryptocurrency/2027/01/01/gemini-predicts-where-solana-could-be-by-the-end-of-january/?.tsrc=rss
+→ 솔라나가 최근 90일 간 절반의 가치를 잃었으나, 구글의 AI는 1월까지 소폭 반등을 예측하고 있다. 그러나 투자자금 유입 정체와 펀드 종료가 장애물로 작용하고 있다.
+
+📰 [SOL-USD] Security Breach Could Be A Game Changer For Coinbase Stock (COIN)
+   (Yahoo Finance · 01/01 11:09)
+🏷 악재 | 코인베이스 보안 문제 발생 | 코인베이스 손실과 법적 제한 | 0
+🔗 https://finance.yahoo.com/markets/crypto/articles/security-breach-could-game-changer-020933012.html?.tsrc=rss
+→ 코인베이스가 솔라나의 입금 취약점으로 8750만 달러 손실을 보았으며, 이는 회사 자금에만 영향을 미친다. 이와 함께 파생상품에 대한 법적 제한이 강화되며, 코인베이스의 재정적 복잡성이 증가할 수 있다.
+
+🧭 [BMNR] 새 재료가 없습니다
+
+📰 [BMNR] Should Post Quantum Ethereum Alliance Require Action From Bitmine Immersion Technologies (BMNR) Investors?
+   (Simply Wall St · 01/02 09:13)
+🏷 중립 | 양자 컴퓨팅과 BMNR의 관계 | BMNR에 직접 영향이 작음 | 0
+🔗 https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYTduaGN3ODNaWGVGRVl1bno4YnQzVHp4UEFsem1reXFnQ1E5Wll6XzRtbFBmcFE1V2lpbmVNdTRVQ21hRHdYTUV5aVJsU3lqVkxZenREdjIxd3FPR2Q3WXRoeXRhWVAzR2JFMmMzaEhKbVl1QW15X05oV25yNXZMdDZKQWczYVREdVVlc2FJaW5UdkdpLUFyWVhidlJoM2hoSk1MNTJuSmk1d2JyZThIQkNaT1lveWJlOU5rV2pwMnV3VjRzdzRoQUE2by1sa1VmdmNQYzNmSHpVc2NFVmdGNNIB5gFBVV95cUxQbkpCMElIMk1oUHZ2NExlZnBnNmc1TEo2R3M1UlYwTW9LbS1XSWtDRzBKUldxek5uSlFrckRyYnN0LWJUUnVRT1NZZS1HM1pGa3BCMVhPdmNfRE9fQlRVTk56NWpyMlJCX3QyLThsenRjRWZvQUZsUXloY3JuNURlUV85VlZIUkxOc21ia0FKVjJxU3p6bS1ldWZaTVd3bkVsNWNwRUJKOGpCQkVYeGx0YVJHY0pZS21HV3IwMDYwdFhnbHhjVVNMUk5pd3FUMUFJTmlXemFZN29uU0ZqcjJ4MEFRaE4yQQ?oc=5
+→ 양자 컴퓨팅 시대가 도래하면서 BMNR 투자자들이 주의해야 할 점들에 대한 논의가 이루어졌습니다. BMNR의 기술과 맞물린 미래 전망에 대한 언급이 있어, 상기시킬 필요성이 강조되고 있습니다.
+
+📰 [BMNR] Bitmine Immersion Technologies, Inc. (BMNR) options chain
+   (Yahoo Finance Australia · 01/02 00:38)
+🏷 중립 | BMNR 옵션 체인 정보 공개 | 기본적인 정보 제공에 그침 | 0
+🔗 https://news.google.com/rss/articles/CBMikgFBVV95cUxNcHhPUnR0eURhV3Z5c2g2M0tLZ0NQVmhIaUE2SnR6WDREQzNkYzlRWlQtSkd2MkpmWVRzTnFwOTAzclFSaXFKUFo2dVFsZGl6VmRaWDByT1FkZUhhNkNET1h0N3V2NmxnSzU3cU1VXzZma1c4LUF1enpsaFlCNUpCUGtUa25QTXdoT1NSRi1Eb2tadw?oc=5
+→ BMNR의 옵션 체인이 공개되었습니다. 이는 투자자들에게 거래 전략 수립에 유용한 정보를 제공할 수 있습니다.
+
+📰 [BMNR] Bitmine Immersion Technologies (BMNR) Stock Price Today | Quotes & News
+   (Moomoo · 01/01 15:04)
+🏷 제외 | BMNR 주가 소식 전해져 | 상세한 내용 부족 | 0
+🔗 https://news.google.com/rss/articles/CBMingJBVV95cUxPQmU3WjVtOEpKdll0UHFxM3FpemxCWXFLT2w4LTRZaHlvLUgwaVJfcjNTc1FhWWVabFdaZ2I1b3RWUXE2am5EMnNrNExBZmJrWUR0dGlSQThIRTRacUxqR2Y2V0IwZ0hzUXJaVEdUck5veE9mRm5hSnh6MG5OTGNFa2hUcGo4ajFCS2IzZEg3SnVoZnFyQ2wwWGZ0U0lOZVlISUg5enN4QXJRTHg2Rkl3bEs4YUFRT0VlZmpnMXNSaFpfNUVQN2tpZklKd2NKSGRuQ2oxaGhKWWE1Y1R5M0FZaWdsZEplRi1jS2dIZzRIcjJreERDNVpNc3dvREJuWG5pMjlsb25ObmYxdUlBRkVFR2htcDVJMXB0OWZGX0lB?oc=5
+→ BMNR의 주가와 관련된 정보가 제공됩니다. 그러나 해당 정보는 BMNR 보유자에게 실질적인 영향을 미치지 않을 수 있습니다.
+
+
+🌐 코인시장 PART
+
+[오늘 한눈에]
+오늘 비트코인 가격은 미국과 이스라엘의 이란 공습으로 하락세를 보이고 있으며, 전반적으로 시장은 불안정한 분위기이다.
+
+[핵심 뉴스]
+1. (시세) 美 이란 공습 재개에 비트코인 약세…6300만원대 거래
+   → 비트코인이 미국과 이스라엘의 이란 공습에 따라 하락하며 6300만원대에서 거래되고 있다.
+   즉: 비트코인이 하락하는 이유는 이란에 대한 공습이 있었기 때문이다.
+   (매일일보 · 01/02 16:26)
+2. (시세) Escalation ‘upended outlook’: oil surges, bitcoin tumbles after strikes on Iran
+   → 이란에 대한 공습 후 유가는 상승하고 비트코인은 하락하는 상황이다.
+   즉: 이란 공습으로 유가가 오르고 비트코인 가격이 떨어졌다.
+   (South China Morning Post · 01/02 15:17)
+3. (시세) Bitcoin falls below $47,000 after US-Israeli strikes on Iran
+   → 비트코인이 미-이스라엘의 이란 공습 이후 47,000달러 이하로 떨어졌다.
+   즉: 이란에 대한 공격으로 비트코인 가격이 47,000달러 이하로 떨어졌다.
+   (Aju Press · 01/02 16:11)
+4. (기타) Mt. Gox moves $1.66B, Korea blocks Upbit deal, US sets stablecoin rules | Weekly recap
+   → 다양한 사건이 발생한 주간 요약으로, 특히 한국에서 업비트 거래 정지 조치가 있었다.
+   즉: 한국에서 업비트 거래 정지가 이뤄졌다는 내용이다.
+   (Crypto News · 01/02 14:50)
+
+[흐름·전망]
+• 비트코인 가격 하락의 원인으로 지정학적 리스크가 작용하고 있어 주목해야 한다.
+• 거래소와 관련된 조치가 확대되면서 시장에 미치는 영향이 클 것으로 예상된다.
+• 향후 글로벌 안정성이 회복될 경우 비트코인 가격에도 긍정적인 영향을 줄 수 있다.
+※ 일부 뉴스 출처를 불러오지 못해 확인된 기사만 표시합니다.
+
+📊 공포탐욕지수
+  - CNN 기준: 41 (Fear)
+  - 크립토 기준: 12 (Extreme Fear)
+
+
+🏘️ 부동산 PART
+
+[오늘의 부동산 한눈에]
+부동산 시장에서는 서울 강서구, 구로구, 강동구 등의 아파트가 최근 3년 간 신고가를 기록하며 일부 지역에서 상승 분위기를 보이고 있다.
+
+[핵심 뉴스]
+1. (매매) 구로구 럭키 59.98㎡ 6억9천만원 거래… 최근 3년 신고가
+   → 서울 구로구 구로동 럭키 아파트가 최근 3년 내 최고가인 6억 9천만 원에 거래되었다. 이 거래는 2026년 12월 9일 계약되었고, 이전 최고가는 6억 7천만 원이었다.
+   즉: 구로구의 아파트 가격이 올라서 최근 3년 중 제일 비싼 가격에 거래됐다는 뜻이다.
+   (매일경제 · 01/02 09:39)
+2. (매매) 강서구 등촌동 우성 66.9㎡ 8억 6300만원 거래… 최근 3년 신고가
+   → 서울 강서구 등촌동 우성아파트가 8억 6,300만 원에 거래되어 최근 3년 신고가를 기록했다. 거래는 2026년 12월 11일 이루어졌으며, 이전 최고가는 8억 5,000만 원이었다.
+   즉: 강서구의 아파트 가격이 상승하여 가장 비싼 가격에 팔렸다는 의미이다.
+   (매일경제 · 01/02 09:39)
+3. (매매) 강동구 천호동삼성아파트 114.65㎡ 14억 8500만원 거래…최근 3년 신고가
+   → 강동구 천호동 삼성아파트가 14억 8,500만 원에 거래되며 최근 3년 신고가를 기록했다. 이 거래는 2026년 12월 23일 계약된 것이다.
+   즉: 강동구 아파트의 가격이 오르면서 최근 3년 중 가장 비싼 가격에 거래됐다는 것을 나타낸다.
+   (매일경제 · 01/02 09:39)
+4. (매매) 영등포구 문래힐스테이트 137.82㎡ 21억 5500만원 거래… 최근 3년 신고가
+   → 영등포구 문래힐스테이트가 21억 5,500만 원에 거래되어 최근 3년 신고가를 경신했다. 이 거래는 2026년 12월 17일 계약되었으며, 이전 최고가는 21억 원이었다.
+   즉: 영등포구의 아파트 가격이 상승하여 최근 3년 중 가장 비싼 가격으로 팔렸다는 뜻이다.
+   (매일경제 · 01/02 09:39)
+5. (매매) 강동구 천호롯데아파트 59.99㎡ 7억 6500만원… 최근 3년 신고가
+   → 서울 강동구 천호롯데아파트가 59.99㎡ 기준으로 7억 6,500만 원에 거래되어 최근 3년 신고가를 기록했다. 이 거래는 2026년 12월 21일 계약되었다.
+   즉: 강동구 아파트 가격이 올라서 최근 3년 중 가장 비싼 가격에 거래됐다는 의미이다.
+   (매일경제 · 01/02 09:39)
+6. (분양청약) 새해 첫주 디에이치 반포124 등 전국 2천83가구 청약
+   → 2027년 1월 1일 기준으로, 서울에서 4개 단지에서 1,921가구의 청약이 진행될 예정이다. 전체물량의 92.2%가 서울에서 공급된다.
+   즉: 서울에서 아파트 청약이 활발해지고 있다는 뜻이다.
+   (연합뉴스 · 01/02 06:05)
+
+[흐름·전망]
+• 각 구의 아파트값 상승 흐름의 지속성을 주목할 필요가 있다.
+• 신규 청약 물량의 공급이 가격에 미치는 영향을 고려할 필요가 있다.
+• 앞으로 거래량 변화와 가격 변동을 면밀히 지켜볼 계획이다.
+※ 일부 뉴스 출처를 불러오지 못해 확인된 기사만 표시합니다.
+
+💬 트럼프 PART
+
+[오늘 한눈에]
+트럼프는 이란에 대한 군사 공격을 언급하며, 이전 대통령들이 하지 않았던 결단력을 칭송하고 있습니다. 또한, 내일 주요 군 관계자들과 함께 이란 공격에 대해 논의할 예정이라고 밝혔습니다.
+
+[주요 발언]
+1. (외교) 트럼프는 미국이 이란에 대한 미사일, 공중 및 드론 공격을 감행했다고 발표하며, 이는 역사적으로 보기 드문 사건으로 평가했습니다.
+   (Truth Social · 01/02 08:17)
+2. (외교) 트럼프는 내일 마라라고에서 이란 공격에 대한 회견을 열어 주요 군 관계자들과 함께 그 성과를 논의할 것이라고 전했습니다.
+   (Truth Social · 01/02 10:23)
+3. (경제) 트럼프는 새해를 맞이하여 미국의 경제 상황이 그 어느 때보다 강하다고 언급하며, 양당의 협력 필요성을 강조했습니다.
+   (Truth Social · 01/01 23:26)
+4. (사법) 그의 지지자들은 트럼프의 이란 공격 결정을 높이 평가하며 역사에 남을 일이라고 주장했습니다.
+   (Truth Social · 01/02 05:33)
+
+[흐름·전망]
+• 트럼프의 발언은 미국의 외교 정책에 큰 변화를 암시할 가능성이 있으며, 이란과의 관계가 어떤 방향으로 나아갈지 주목할 필요가 있습니다.
+• 경제적 측면에서 양당의 협력이 이루어질 경우, 예상치 못한 경제 성장이 있을 수 있으므로 그 과정을 지켜봐야 할 것입니다.
+• 앞으로 군사적 대응에 대한 논의가 활발히 이루어질 경우, 이는 국제 정세에 중대한 영향을 미칠 것으로 보입니다.
+
+※ 트럼프 본인의 소셜미디어 발언으로, 사실 여부는 별도 확인이 필요합니다.

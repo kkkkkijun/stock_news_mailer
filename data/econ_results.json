@@ -1,13 +1,4 @@
 {
-"a41fb50c-f9c4-490b-8e84-2d2e1dd86ffd": {
-"name": "ISM Services PMI",
-"dt": "2026-09-03T14:00:00Z",
-"act": "55.4",
-"cons": "54.3",
-"prev": "54.1",
-"act_n": 55.4,
-"cons_n": 54.3
-},
 "6d68c541-24aa-45d8-b7c7-ec7451dce531": {
 "name": "Average Hourly Earnings (MoM)",
 "dt": "2026-09-04T12:30:00Z",

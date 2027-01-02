@@ -1,8 +1,7 @@
 {
-"checked": "2027-01-01T21:34:17.275749+00:00",
+"checked": "2027-01-02T08:04:31.238471+00:00",
 "failed": [],
 "covered": [
-"2026-12-23",
 "2026-12-24",
 "2026-12-25",
 "2026-12-26",
@@ -55,234 +54,11 @@
 "2027-02-11",
 "2027-02-12",
 "2027-02-13",
-"2027-02-14"
+"2027-02-14",
+"2027-02-15"
 ],
-"success": "2027-01-01T21:34:17.275749+00:00",
+"success": "2027-01-02T08:04:31.238471+00:00",
 "events": {
-"8d6be8ff-ddc3-42e9-966c-de29d94a0a08": {
-"dt": "2026-12-23T12:00:00+00:00",
-"name": "MBA Mortgage Applications",
-"impact": "LOW",
-"cur": "USD",
-"tentative": false
-},
-"9d4f728e-3549-4cc4-9c64-a3abe7dcf231": {
-"dt": "2026-12-23T13:30:00+00:00",
-"name": "Continuing Jobless Claims",
-"impact": "LOW",
-"cur": "USD",
-"tentative": false
-},
-"bd94bae2-28e0-4140-8fc9-19bee4ac9692": {
-"dt": "2026-12-23T13:30:00+00:00",
-"name": "Core Personal Consumption Expenditures - Price Index (MoM)",
-"impact": "HIGH",
-"cur": "USD",
-"tentative": false
-},
-"8333849d-bc3a-4ad4-ba4f-53ce6a3ba79c": {
-"dt": "2026-12-23T13:30:00+00:00",
-"name": "Core Personal Consumption Expenditures - Price Index (YoY)",
-"impact": "HIGH",
-"cur": "USD",
-"tentative": false
-},
-"c3bc9b8a-4219-458f-86c8-97d354b79904": {
-"dt": "2026-12-23T13:30:00+00:00",
-"name": "Core Personal Consumption Expenditures (QoQ)",
-"impact": "MEDIUM",
-"cur": "USD",
-"tentative": false
-},
-"d535e2ae-4931-4332-8ff1-6b51025fc98d": {
-"dt": "2026-12-23T13:30:00+00:00",
-"name": "Durable Goods Orders",
-"impact": "MEDIUM",
-"cur": "USD",
-"tentative": false
-},
-"bce888bc-c6d4-45c8-8333-52d4674613e7": {
-"dt": "2026-12-23T13:30:00+00:00",
-"name": "Durable Goods Orders ex Defense",
-"impact": "MEDIUM",
-"cur": "USD",
-"tentative": false
-},
-"9786df41-2ce7-4775-86bf-bba1577eeed4": {
-"dt": "2026-12-23T13:30:00+00:00",
-"name": "Durable Goods Orders ex Transportation",
-"impact": "MEDIUM",
-"cur": "USD",
-"tentative": false
-},
-"a35881ea-8f95-4f27-99d1-fd78893eeb66": {
-"dt": "2026-12-23T13:30:00+00:00",
-"name": "Gross Domestic Product Annualized",
-"impact": "MEDIUM",
-"cur": "USD",
-"tentative": false
-},
-"0016bbcc-9425-4899-a1be-efe70ea4ea15": {
-"dt": "2026-12-23T13:30:00+00:00",
-"name": "Gross Domestic Product Price Index",
-"impact": "MEDIUM",
-"cur": "USD",
-"tentative": false
-},
-"c4bcf9ed-5d44-499d-9d65-df4cc6d7857d": {
-"dt": "2026-12-23T13:30:00+00:00",
-"name": "Initial Jobless Claims",
-"impact": "MEDIUM",
-"cur": "USD",
-"tentative": false
-},
-"ab5b3a5b-c5b6-4bf5-8dfd-d610d9d81fb9": {
-"dt": "2026-12-23T13:30:00+00:00",
-"name": "Initial Jobless Claims 4-week average",
-"impact": "LOW",
-"cur": "USD",
-"tentative": false
-},
-"91152470-fd35-419c-b663-4415c9548ef4": {
-"dt": "2026-12-23T13:30:00+00:00",
-"name": "Nondefense Capital Goods Orders ex Aircraft",
-"impact": "MEDIUM",
-"cur": "USD",
-"tentative": false
-},
-"aae3d45c-d716-42f0-8c67-463b2b45625a": {
-"dt": "2026-12-23T13:30:00+00:00",
-"name": "Personal Consumption Expenditures - Price Index (MoM)",
-"impact": "MEDIUM",
-"cur": "USD",
-"tentative": false
-},
-"c6b0b6ab-4bc5-486c-8d1d-244c220d7aca": {
-"dt": "2026-12-23T13:30:00+00:00",
-"name": "Personal Consumption Expenditures - Price Index (YoY)",
-"impact": "MEDIUM",
-"cur": "USD",
-"tentative": false
-},
-"89ad942e-db7b-4982-a8d8-7ca656665e22": {
-"dt": "2026-12-23T13:30:00+00:00",
-"name": "Personal Consumption Expenditures Prices (QoQ)",
-"impact": "MEDIUM",
-"cur": "USD",
-"tentative": false
-},
-"04962c5f-cd9c-495b-8c2c-aca2f1afa8e4": {
-"dt": "2026-12-23T13:30:00+00:00",
-"name": "Personal Income (MoM)",
-"impact": "MEDIUM",
-"cur": "USD",
-"tentative": false
-},
-"0ab24b97-55ed-45ff-92c4-d47e3a925b60": {
-"dt": "2026-12-23T13:30:00+00:00",
-"name": "Personal Spending",
-"impact": "MEDIUM",
-"cur": "USD",
-"tentative": false
-},
-"5c0d46a7-ee7f-4ba1-8995-7f04f92b8ef1": {
-"dt": "2026-12-23T15:00:00+00:00",
-"name": "New Home Sales (MoM)",
-"impact": "LOW",
-"cur": "USD",
-"tentative": false
-},
-"eedbe494-c11f-478f-ba23-71b839182400": {
-"dt": "2026-12-23T15:00:00+00:00",
-"name": "New Home Sales Change (MoM)",
-"impact": "MEDIUM",
-"cur": "USD",
-"tentative": false
-},
-"d38ffc7f-4385-43cd-9c52-86141a22f5af": {
-"dt": "2026-12-23T15:30:00+00:00",
-"name": "EIA Crude Oil Stocks Change",
-"impact": "LOW",
-"cur": "USD",
-"tentative": false
-},
-"cb4eae3a-6dfc-41f4-98b2-42bb28e2f663": {
-"dt": "2026-12-23T15:30:00+00:00",
-"name": "EIA Distillate Stocks Change",
-"impact": "LOW",
-"cur": "USD",
-"tentative": false
-},
-"f4a707b7-c87c-4b0a-b112-b21329dd2b05": {
-"dt": "2026-12-23T15:30:00+00:00",
-"name": "EIA Gasoline Stocks Change",
-"impact": "LOW",
-"cur": "USD",
-"tentative": false
-},
-"4eb0e847-d939-4fb5-95e6-d8e4f5147566": {
-"dt": "2026-12-23T15:30:00+00:00",
-"name": "EIA Heating Oil Stocks Change",
-"impact": "LOW",
-"cur": "USD",
-"tentative": false
-},
-"0cce440a-270e-44b4-8dd3-772e5cfa2d7d": {
-"dt": "2026-12-23T15:30:00+00:00",
-"name": "EIA Natural Gas Storage Change",
-"impact": "LOW",
-"cur": "USD",
-"tentative": false
-},
-"cba09b8d-9c27-4cea-9c92-18fab5057394": {
-"dt": "2026-12-23T18:00:00+00:00",
-"name": "20-Year Bond Auction",
-"impact": "LOW",
-"cur": "USD",
-"tentative": false
-},
-"e848f502-e72a-4c19-829b-5c8388026f00": {
-"dt": "2026-12-23T18:00:00+00:00",
-"name": "5-year TIPS Auction",
-"impact": "LOW",
-"cur": "USD",
-"tentative": false
-},
-"d1e546be-0734-45f0-b9cb-e11a2bedc79c": {
-"dt": "2026-12-23T18:00:00+00:00",
-"name": "Baker Hughes US Oil Rig Count",
-"impact": "LOW",
-"cur": "USD",
-"tentative": false
-},
-"b53bd8d3-5d87-4f90-9775-2ea0b71fa387": {
-"dt": "2026-12-23T21:00:00+00:00",
-"name": "Consumer Sentiment Index",
-"impact": "LOW",
-"cur": "KRW",
-"tentative": false
-},
-"ec52750d-878b-403b-9c23-575d7f07b77c": {
-"dt": "2026-12-23T23:50:00+00:00",
-"name": "Corporate Service Price Index (YoY)",
-"impact": "LOW",
-"cur": "JPY",
-"tentative": false
-},
-"9d93b22a-d793-4e55-9c1f-05b84a686972": {
-"dt": "2026-12-23T23:50:00+00:00",
-"name": "Foreign Bond Investment",
-"impact": "LOW",
-"cur": "JPY",
-"tentative": false
-},
-"fa3adea9-d5aa-4f22-b158-2f296f8a76a1": {
-"dt": "2026-12-23T23:50:00+00:00",
-"name": "Foreign Investment in Japan Stocks",
-"impact": "LOW",
-"cur": "JPY",
-"tentative": false
-},
 "f78e4046-819e-4add-9fd6-c2561aaaff16": {
 "dt": "2026-12-24T03:30:00+00:00",
 "name": "BoJ Governor Ueda speech",
@@ -3646,6 +3422,62 @@
 "ce033e79-edd1-4ff3-a813-a7ac5c02e3b4": {
 "dt": "2027-02-14T23:55:00+00:00",
 "name": "Trade Balance",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"83b74b9e-7fff-47e8-bc34-87974363a01b": {
+"dt": "2027-02-15T03:00:00+00:00",
+"name": "Money Supply Growth",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"3d88a341-bf77-46fc-aa3f-c220b3a25f80": {
+"dt": "2027-02-15T04:30:00+00:00",
+"name": "Tertiary Industry Index (MoM)",
+"impact": "LOW",
+"cur": "JPY",
+"tentative": false
+},
+"9a3217cf-b769-4dea-b083-39ee1c5de4ae": {
+"dt": "2027-02-15T05:00:00+00:00",
+"name": "Presidents' Day",
+"impact": "NONE",
+"cur": "USD",
+"tentative": false
+},
+"ae936c45-e234-4638-aa49-3e4758f32a4d": {
+"dt": "2027-02-15T13:30:00+00:00",
+"name": "NY Empire State Manufacturing Index",
+"impact": "MEDIUM",
+"cur": "USD",
+"tentative": false
+},
+"9683e5cb-91a5-458d-b905-3bab7bfec062": {
+"dt": "2027-02-15T16:30:00+00:00",
+"name": "3-Month Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"00083edb-81e9-4e85-9ad1-e9e246150793": {
+"dt": "2027-02-15T16:30:00+00:00",
+"name": "6-Month Bill Auction",
+"impact": "LOW",
+"cur": "USD",
+"tentative": false
+},
+"f2f6f09b-6c47-447d-aea6-dc566eb1d67f": {
+"dt": "2027-02-15T21:00:00+00:00",
+"name": "Export Price Growth (YoY)",
+"impact": "LOW",
+"cur": "KRW",
+"tentative": false
+},
+"051d9c96-fac7-49f4-a92c-abed8fecb4a0": {
+"dt": "2027-02-15T21:00:00+00:00",
+"name": "Import Price Growth (YoY)",
 "impact": "LOW",
 "cur": "KRW",
 "tentative": false
